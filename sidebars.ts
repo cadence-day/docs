@@ -42,6 +42,7 @@ const sidebars: SidebarsConfig = {
         "features/trackers",
         "features/analytics",
         "features/extensions",
+        "features/guest-mode",
         "features/privacy-security",
       ],
     },
