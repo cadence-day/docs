@@ -4,7 +4,7 @@ Draft for the owner (cadence-day/cadence-app#1933, epic #1638). This file is **n
 
 Checked against `cadence-app` branch `epic/1638-guest-mode` (see the PR body for the commit). English only. `docs/legal/**` was **not** changed; section 1 is text for you to paste into `docs/legal/privacy.md`.
 
-**Read section 5 first.** Two things in the code do not match "crash data only for guests".
+**Owner decision 2026-12-03:** PostHog and expo-observe stay ON for guests and are declared. Guests send crash, performance and usage data, not "crash data only". Open owner decisions are in section 5.
 
 ---
 
@@ -20,7 +20,7 @@ Suggested place: a new section "Using Cadence without an account (guest mode)" a
 > - **Activity names and note text are encrypted on your device**, with a key that is created on your iPhone and stored in its Keychain. The key is never sent to us. If you lose or replace your iPhone, or delete the app, we cannot recover your data or the key, because we never had them.
 > - **We hold no account for you.** The app does not contact our sign-in provider (Clerk) and does not sign you in to our database. We do not know who you are.
 > - **What the app still requests from our servers.** The app downloads public reference data: the list of module and moment types and the activity presets. This request contains no account information and none of your data. Like any internet request, it exposes your IP address to our server provider (Supabase).
-> - **What we may receive.** Crash and diagnostic reports (Sentry) and performance measurements (Expo), as described in the sections below, are not tied to an account for a guest. [Owner: finalise this bullet after the decision in section 5; it must list PostHog analytics if they stay on for guests.]
+> - **What we may receive.** Even without an account, the app can send three kinds of technical data: crash and diagnostic reports (Sentry), performance measurements such as start-up time (Expo), and usage events such as that the app was opened and which screens were viewed (PostHog, EU cloud, with a random identifier created on your device). They do not contain your name, email, account identifier, activity names or notes. Each is sent only when the build includes that service's configuration. We do not use them for advertising and do not track you across other apps.
 > - **Free-tier limits.** Free use is limited to 9 activities, 3 modules, 4 moments and 4 widgets. The limits are counted on your iPhone.
 > - **Not available to a guest.** Cloud sync, the web app, export, Location and Apple Health extensions, and Analytics.
 > - **Delete your data.** Settings > **Delete data on this iPhone** removes your activities, time slices, notes, modules and moments from your iPhone. It cannot be undone. The encryption key stays on your iPhone.
@@ -53,7 +53,7 @@ What a guest sends, as the code stands today (all "not linked to the user", no t
 | Email, name, user ID, photos, user content (activities, notes, times) | **No** | no Clerk, no sync | Verified in code |
 | Location, health | **No** | extensions hidden for guests | Verified in code |
 
-The issue asked for "crash data only for guests". The code does not support that today (section 5). Until the owner decides, answer for the union, and do not claim "crash data only".
+Owner decision 2026-12-03: guests are **not** crash-data-only; PostHog and expo-observe stay on for guests and are declared. Answer for the union of guests and accounts, and declare all three kinds below. Linked or not linked: for a guest none of these carries an account id, a name or an email, so they are **not linked to identity** (verified: no `setUser`/`identify` call, `sendDefaultPii: false`; PostHog still uses a random device-created id, which App Review may treat as Device ID: unverified).
 
 Tracking: **No.** Nothing in the code uses data to track across other companies' apps (existing policy statement, unchanged).
 
@@ -61,9 +61,9 @@ Tracking: **No.** Nothing in the code uses data to track across other companies'
 
 ## 3. App Store description paragraph (draft)
 
-> **No account needed on iPhone.** Start using Cadence right away and keep everything on your iPhone. Your activities and notes are encrypted on your device, and nothing is uploaded unless you choose to create an account later. Free use has limits (9 activities, 3 modules, 4 moments and 4 widgets). If you lose or replace your phone without an account, your data can't be recovered.
+> **No account needed on iPhone.** Start using Cadence right away and keep everything on your iPhone. Your activities and notes are encrypted on your device, and your content is not uploaded unless you choose to create an account later. The app does send crash reports, performance measurements and anonymous usage events, without your name, email, activities or notes. Free use has limits (9 activities, 3 modules, 4 moments and 4 widgets). If you lose or replace your phone without an account, your data can't be recovered.
 
-Claims removed because the code does not back them: "no data collected" (crash and usage SDKs, see section 5), "works offline from the first launch" (the public module list is downloaded once; logging works offline, but a first launch offline has no module list: the PRD says Modules shows "Connect once to load modules", unverified in the final UI).
+Claims removed because the code does not back them: "no data collected" and "crash data only" (guests send crash, performance and usage data, see section 5), "works offline from the first launch" (the public module list is downloaded once; logging works offline, but a first launch offline has no module list: the PRD says Modules shows "Connect once to load modules", unverified in the final UI).
 
 ---
 
@@ -73,7 +73,7 @@ Claims removed because the code does not back them: "no data collected" (crash a
 >
 > **Reviewer path:** open the app, tap **Start using Cadence** (no sign-up). Pick a few activities, finish the short setup, and use the **Log** and **Calendar** tabs. **Settings** has **Delete data on this iPhone** and **Create an account**.
 >
-> **Guest data:** stored only on the device, in an on-device database. Activity names and notes are encrypted with a key kept in the Keychain. The app makes no sign-in or account request in guest mode. It downloads public module and activity reference data.
+> **Guest data:** stored only on the device, in an on-device database. Activity names and notes are encrypted with a key kept in the Keychain. The app makes no sign-in or account request in guest mode. It downloads public module and activity reference data. Guests still send crash reports (Sentry), performance measurements (expo-observe) and usage events (PostHog), none tied to an account, name or email; this is declared in App Privacy.
 >
 > **Free limits:** 9 activities, 3 modules, 4 moments, 4 widgets. In this version a limit shows an informational message and does not block the action. There is no in-app purchase yet.
 >
@@ -87,7 +87,7 @@ Claims removed because the code does not back them: "no data collected" (crash a
 
 ## 5. Owner decisions and things that do not match the code
 
-1. **Guests are not "crash data only".** `app/_layout.tsx` mounts `PostHogProvider` and `expo-observe` for guests as well (only `ClerkProvider` is skipped). Telemetry consent (`features/experiments/telemetryConsent.ts`) gates only the A/B experiments, not the PostHog SDK itself. Options: (a) gate PostHog and Observe off for guests in the app (then the label can be crash data only, and a code change is needed: filed as a cadence-app issue, linked in the PR); or (b) keep them on and declare crash data, performance data and usage data in App Privacy and in section 1.
+1. **Decided 2026-12-03: guests are not "crash data only".** `app/_layout.tsx` mounts `PostHogProvider` and `expo-observe` for guests (only `ClerkProvider` is skipped), and the owner keeps them on and declares them (cadence-app#1967 closed, not planned, no app change). So the description, App Review notes, App Privacy answers and the privacy text say guests send crash, performance and usage data. Still unverified: whether production builds have the Sentry DSN and PostHog key set, and what the PostHog SDK captures by default.
 2. **Sentry for guests (OQ5, ruled 2026-12-02: crash reports with no user id).** Verified: no `Sentry.setUser` call anywhere, `sendDefaultPii: false`, events scrubbed of user ids. Unverified: what Sentry's server stores, such as the sender IP. Also the PRD's wording "as for a signed-out user today" conflicts with the live policy sentence in section 1.
 3. **Existing policy text** about Sentry and OS-level crash reporting is out of date (section 1). Needs counsel and you.
 4. **Backup and restore.** The guest key is stored with `WHEN_UNLOCKED` accessibility (`identityStore.ts`), not "this device only". Whether it returns on restore to a new iPhone was **not tested** (unverified). This page says only "we have not confirmed" and "can't be recovered"; do not promise restore.
