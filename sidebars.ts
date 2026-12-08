@@ -54,6 +54,18 @@ const sidebars: SidebarsConfig = {
       items: [
         "developers/getting-started",
         "developers/error-handling",
+        {
+          type: "category",
+          label: "Build an extension",
+          items: [
+            "developers/extensions/overview",
+            "developers/extensions/quick-start",
+            "developers/extensions/manifest",
+            "developers/extensions/primitives",
+            "developers/extensions/worked-example-calendar",
+            "developers/extensions/contributing-and-release",
+          ],
+        },
         // Add more API docs here as they are completed
       ],
     },
