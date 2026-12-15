@@ -20,7 +20,7 @@ This device doesn't have the key the text was encrypted with. Link it to a devic
 
 ## I can't sign in
 
-- Use the same method you signed up with (Apple or email).
+- Use the same method you signed up with (Apple, Google or email).
 - For email, ask for a code and enter the code we email you.
 - Check your connection: signing in always needs one.
 

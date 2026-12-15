@@ -51,7 +51,7 @@ Even in local mode, the App uses our servers for:
 
 ### Account information
 
-When you create an account, our authentication provider Clerk processes your email address, your name (if you provide one or it comes from Sign in with Apple), your username, your profile photo (if you add one), and the identifier of the Apple account you sign in with. You can sign in with **Sign in with Apple** or with **your email address**: we email you a one-time code to sign in (accounts that already have a password can also use it). We also store small account settings with Clerk, such as whether you finished onboarding, the App version you last used, and whether you use the web app.
+When you create an account, our authentication provider Clerk processes your email address, your name (if you provide one, or it comes from Apple or Google when you sign in with them), your username, your profile photo (if you add one, or the one Google provides when you sign in with Google), and the identifier of the Apple or Google account you sign in with. You can sign in with **Sign in with Apple**, **Sign in with Google**, or **your email address**: we email you a one-time code to sign in (accounts that already have a password can also use it). Sign in with Apple lets you hide your email address from us. We do not receive your Apple or Google password. We also store small account settings with Clerk, such as whether you finished onboarding, the App version you last used, and whether you use the web app.
 
 ### Your time-tracking content
 
@@ -85,7 +85,7 @@ Extensions add information next to the hours you log. Each one is **off until yo
 - The App **reads** these types from Apple Health, as hourly totals: heart rate, resting heart rate, heart rate variability, steps, walking and running distance, cycling distance, flights climbed, exercise minutes, stand hours, active energy, sleep, workouts and mindful minutes. You choose which ones in the iOS permission sheet. It reads nothing else, and no clinical health records.
 - **It never writes anything to Apple Health.** iOS requires the App to include a description for writing to Health because the App holds the HealthKit entitlement, but the App does not use it.
 - **Health data is stored only on your iPhone**, in the database that is excluded from backups. It is **never uploaded** to our servers and is not part of Cloud sync.
-- Health data is **not used for advertising or marketing, not sold, not shared with any third party**, and not used for any purpose other than showing it to you in the App.
+- Health data is **not used for advertising, marketing or data mining, not sold, not shared with any third party**, and not used for any purpose other than showing it to you in the App.
 - **Settings > Extensions > Health > Delete health history** deletes it. You can also withdraw access at any time in the Health app (Sharing > Apps > Cadence). Health readings are kept until you delete them or delete the App.
 
 ### Camera and photos
@@ -101,7 +101,7 @@ The optional daily reminder is scheduled on your iPhone. The App does not use pu
 
 ### Product analytics (PostHog)
 
-To understand how the App is used and improve it, the iPhone App sends usage events to PostHog: for example that the App was installed, updated, opened or moved to the background, and which screens were viewed, together with device and app information (device model, operating system and version, app version, language, and a random identifier created by PostHog on your device). The App does not send your name, email, Cadence account identifier, activity names, notes, pictures, calendar events, location, Health data or any content you record, and it does not record your screen. Links that open the App are stripped of their private parts before any event is sent. These analytics are not used in the web app. We use PostHog's EU cloud, which stores this data in the EU (Frankfurt, Germany).
+To understand how the App is used and improve it, the iPhone App sends usage events to PostHog whenever it runs, with or without an account: for example that the App was installed, updated, opened or moved to the background, and which screens were viewed, together with device and app information (device model, operating system and version, app version, language, and a random identifier created by PostHog on your device). This random identifier is **not linked to your account or your identity**: the App never tells PostHog who you are, and the events are not used to track you across other companies' apps or websites or for advertising. The App does not send your name, email, Cadence account identifier, activity names, notes, pictures, calendar events, location, Health data or any content you record, and it does not record your screen. Links that open the App are stripped of their private parts before any event is sent. These analytics are not used in the web app. We use PostHog's EU cloud, which stores this data in the EU (Frankfurt, Germany).
 
 ### Crash reports and diagnostics (Sentry)
 
@@ -134,12 +134,13 @@ Under the EU General Data Protection Regulation (GDPR), we rely on these legal b
 
 We rely on the following providers to run Cadence. Each processes data only to provide its service to us, under its own privacy policy:
 
-- **Clerk**: sign-in and account management (email, name, username, profile photo, Apple account identifier, account settings). [Clerk Privacy Policy](https://clerk.com/privacy)
+- **Clerk**: sign-in and account management (email, name, username, profile photo, Apple or Google account identifier, account settings). [Clerk Privacy Policy](https://clerk.com/privacy)
 - **Supabase**: our database, file storage and server functions (your account's synced data and encrypted pictures when Cloud sync is on, encryption public keys, account deletion). [Supabase Privacy Policy](https://supabase.com/privacy)
 - **PostHog**: product analytics, as described above, in its EU cloud. [PostHog Privacy Policy](https://posthog.com/privacy)
 - **Sentry**: crash reports and diagnostics, as described above. [Sentry Privacy Policy](https://sentry.io/privacy/)
 - **Expo**: app updates and performance measurements, as described above. [Expo Privacy Policy](https://expo.dev/privacy)
 - **Apple**: the App Store, Sign in with Apple, Calendar, Apple Health, Apple Maps and iCloud Backup, under your agreement with Apple.
+- **Google**: Sign in with Google, if you use it, under your agreement with Google.
 
 ## International data transfers
 
@@ -212,7 +213,7 @@ This Privacy Policy is governed by the laws of Germany. All disputes shall be su
 
 We update this policy when the App changes how it handles data. The "Last updated" date at the top shows when it last changed. When a change is significant (for example, a new kind of data or a new service provider), we will tell you in the App or by email before it takes effect. Earlier versions are available on request at [admin@cadence.day](mailto:admin@cadence.day).
 
-**What changed on 15.12.2026:** this version adds the Calendar, Location and Apple Health extensions as they ship in Cadence 0.12.0 (Location now reads your position once when you log an hour, While Using the App only; Apple Health reads the listed types; location and Health history are excluded from backups); pictures in notes, their encryption and their place in your export and in account deletion; using Cadence without an account; sign-in with an emailed code; crash reports through Sentry; and an export that is created on your iPhone and includes your pictures.
+**What changed on 15.12.2026:** this version adds the Calendar, Location and Apple Health extensions as they ship in Cadence 0.12.0 (Location now reads your position once when you log an hour, While Using the App only; Apple Health reads the listed types; location and Health history are excluded from backups); pictures in notes, their encryption and their place in your export and in account deletion; using Cadence without an account; sign-in with an emailed code and with Google; usage analytics through PostHog described as they run; crash reports through Sentry; and an export that is created on your iPhone and includes your pictures.
 
 **What changed on 14.11.2026:** this version describes local storage and Cloud sync, Location and Apple Health, camera and photo access, PostHog, Sentry and Expo, which data is end-to-end encrypted, account deletion, the legal bases we rely on and international data transfers; and removes RevenueCat, which the App does not use.
 
