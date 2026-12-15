@@ -52,6 +52,7 @@ When you create an account, our authentication provider Clerk processes your ema
 - **Activities**: name, color and order. **Activity names are encrypted on your device.**
 - **Time slices**: the start and end time of each logged hour and which activity it belongs to. These are **not** end-to-end encrypted.
 - **Notes**: **note text is encrypted on your device.** The time a note belongs to is not.
+- **Pictures in notes** (up to four per note): **encrypted on your device before they leave it**, with a key only your linked devices hold. The location and camera details stored inside a photo are removed first. The App uploads the encrypted file to a private storage area in your Cadence account only when Cloud sync is on; we cannot open it. What we can see is technical: the file sizes, the picture's width and height, its position in the note and when it was added. The picture's description (alt text) is encrypted like note text.
 - **Trackers and tracker entries**, including modules (for example mood or energy) and moments (for example a film title, rating and what you wrote about it): **not** end-to-end encrypted.
 
 This content stays on your iPhone unless Cloud sync is on (or you use the web app, which reads it from your account).
@@ -80,7 +81,7 @@ Health is an optional extension that is off until you turn it on in **Settings >
 ### Camera and photos
 
 - **Camera**: to scan the QR code when you link a new device to your encryption keys, and to take a profile photo if you choose to.
-- **Photo library**: to choose a profile photo, and to save a profile photo you took.
+- **Photo library**: to choose a profile photo and to add pictures to your notes. The App only reads the pictures you pick; it does not save anything to your photo library.
 
 The App does not access your contacts or microphone, and it does not record audio.
 
@@ -158,7 +159,7 @@ You can:
 - **Turn off Location or Health** in Settings > Extensions, and withdraw permission in iOS Settings or the Health app.
 - **Delete** individual entries, your location history or your health history in the App.
 - **Export** your data:
-  - **Settings > General > Export all data** downloads the data stored in your Cadence account as a JSON file (encrypted fields stay encrypted). In local mode, this file contains only what is in your account, not what is only on your iPhone.
+  - **Settings > General > Export all data** downloads the data stored in your Cadence account as a JSON file (encrypted fields stay encrypted). **Pictures in notes are not part of this file yet.** In local mode, this file contains only what is in your account, not what is only on your iPhone.
   - **Settings > Extensions > Export data** saves your location and Health history to a file protected with a passphrase you choose, which you can import on another iPhone.
 - **Delete your account** (see below).
 - **Ask us** to access, correct, export or delete your data, or to restrict or object to its use. You also have the right to lodge a complaint with a data protection authority.
@@ -173,6 +174,7 @@ You can delete your account in the App: **Settings > Account > Delete account**.
 
 1. Your sign-in account is deleted from our servers and from Clerk **immediately**, so you can no longer sign in.
 2. The data stored in your Cadence account is **scheduled for permanent deletion 7 days later**.
+   Pictures you added to notes are removed from storage as part of the request, not 7 days later, and cannot be recovered.
 3. The App signs you out.
 
 Account deletion cannot be undone from the App. Data stored only on your iPhone (including location and Health history) is not on our servers; to remove it from your iPhone, delete the App. Copies in your own iPhone backups are managed by Apple under your Apple account.
