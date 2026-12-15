@@ -20,14 +20,14 @@ This device doesn't have the key the text was encrypted with. Link it to a devic
 
 ## I can't sign in
 
-- Use the same method you signed up with (Apple, Google, or email and password).
-- For email, use **Forgot password** to reset it.
+- Use the same method you signed up with (Apple or email).
+- For email, ask for a code and enter the code we email you.
 - Check your connection: signing in always needs one.
 
 ## The map or Health readings are empty
 
-- Check that **Location**, **Heart rate** or **Steps** are on in Settings → Extensions.
-- For location gaps, allow **Always** access and avoid force-quitting Cadence.
+- Check that **Location** or **Health** is on in Settings → Extensions.
+- Location is saved only for hours you log while it is on and allowed.
 - For Health, check **Health → Sharing → Apps → Cadence**.
 
 See [Location & Health](/docs/faq/location-health).
@@ -42,7 +42,7 @@ Delete it in **Settings → Account → Delete account**, with a connection. If 
 
 ## Export doesn't contain everything
 
-**Export all data** (Settings → General) exports your Cadence account. If Cloud sync is off, data that is only on your iPhone isn't in it. Location and Health history are exported separately from **Settings → Extensions → Export data**.
+**Export all data** (Settings → General) exports what is on this iPhone. With Cloud sync on, history that is still downloading may be missing; the file says which tables are incomplete. Location and Health history are exported separately from **Settings → Extensions → Export all extension data**.
 
 ## What do the errors in the app mean?
 

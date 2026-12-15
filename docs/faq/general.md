@@ -16,7 +16,7 @@ Cadence is an **iPhone** app. A web version is in early development. There is no
 
 ## Do I need an account?
 
-Yes. You sign up with **Sign in with Apple**, **Google**, or your **email and a password**. Your account is used for sign-in and for your encryption keys. Your data itself stays on your iPhone unless you turn on [Cloud sync](/docs/faq/sync-and-devices).
+No. You can choose **Continue without account**: your data then stays only on this iPhone. With an account you sign in with **Sign in with Apple** or your **email address** (we email you a code). An account adds Cloud sync, the web app and extensions, and holds your encryption keys. Your data itself stays on your iPhone unless you turn on [Cloud sync](/docs/faq/sync-and-devices).
 
 ## How do I get started?
 

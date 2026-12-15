@@ -18,7 +18,7 @@ Each account can store 200 MB of pictures. During the first 7 days an account ca
 
 ## Are my pictures in "Export all data"?
 
-Not yet. The export file covers your activities, hours, notes and trackers. Pictures in notes are not included.
+Yes. **Settings → General → Export all data** creates the file on your iPhone. If you have pictures in notes, it is a ZIP with your data, the pictures (decrypted on your iPhone) and a list of any picture that could not be included, for example one not yet downloaded to this iPhone. Pictures are also deleted, at once, when you delete your account.
 
 ## How long can a note be?
 

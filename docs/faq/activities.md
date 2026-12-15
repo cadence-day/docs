@@ -34,4 +34,4 @@ Yes. Activity names are encrypted on your device. Colors and icons are not. See 
 
 ## Can I export my activity data?
 
-**Settings → General → Export all data** downloads the data in your Cadence account as a JSON file. With Cloud sync off, that's only what was synced before. See [Cloud Sync & Devices](/docs/faq/sync-and-devices).
+**Settings → General → Export all data** creates a file on your iPhone with your activities, hours, notes and trackers, readable, plus your note pictures if you have any. See [Cloud Sync & Devices](/docs/faq/sync-and-devices).
