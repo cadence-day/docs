@@ -11,6 +11,11 @@ Welcome to the Cadence API documentation. This section is currently a work in pr
 
 Here you'll find guides, API references, and integration instructions for developers working with Cadence.
 
+## Guides
+
+- [Build an extension](./extensions/overview.md): write a widget and detail sheet for Cadence, test it, and get it into the app.
+- [Error handling, logs and Sentry](./error-handling.md): what the app logs, and what reaches Sentry, for each user flow.
+
 Stay tuned for updates!
 
 ---

@@ -99,6 +99,12 @@ const config: Config = {
           label: "Features",
         },
         {
+          type: "docSidebar",
+          sidebarId: "developersSidebar",
+          position: "left",
+          label: "Developers",
+        },
+        {
           to: "/blog",
           label: "Blog",
           position: "left",
