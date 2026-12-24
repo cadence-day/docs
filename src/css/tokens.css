@@ -1,0 +1,103 @@
+/*
+ * The design rules of docs.cadence.day, in one place.
+ *
+ * The docs share one look with the website (cadence-day/landing) and the app
+ * (cadence-day/cadence-app). Every value below names where it comes from:
+ *   [web]  landing `app/globals.css` and the page or component named
+ *   [app]  cadence-app `shared/theme.ts`
+ *   [docs] chosen here, because a reference site needs it; the reason is given
+ * Change a value there first, then here. Nothing else in `src/` hard-codes a
+ * colour, a radius or a font.
+ *
+ * Header    60px, no line under it; "Cadence" in Marmelad goes to cadence.day,
+ *           "Docs" next to it goes to the docs home, as "Journal" does on the
+ *           website. The white App Store button closes the row. [web] Chrome.tsx
+ * Footer    hairline on top, 12px text, the website's city line. [web] The
+ *           docs add link columns above it, because this is where people look
+ *           for the legal pages.
+ * Buttons   white pill, 44px high, 600 weight, rises 1px with a blue glow.
+ *           [web] .appstore. One white button per view; the rest are quiet.
+ * Cards     module grey, 1px inset line, 20px radius, blue line on hover.
+ *           [web] .support-card
+ * Links     in text: header white with a blue underline, so colour is never
+ *           the only sign. [web] .journal-prose a. In menus: body grey, white
+ *           when current, plus a shape (underline, filled row or side bar).
+ * Colour    the interface is grey; blue marks links, focus and the current
+ *           item. Activity colours appear only in code highlighting and the
+ *           five bars of the mark.
+ * Mode      dark only, like the website.
+ */
+:root {
+  /* Surfaces and lines */
+  --bg-app: rgb(24, 24, 27); /* [web] [app] bg */
+  --bg-module: rgb(31, 31, 35); /* [web] [app] card */
+  --bg-raised: rgb(48, 48, 54); /* [app] bgLight: pressed, inline code edge */
+  --border-subtle: rgb(48, 48, 54); /* [web] */
+  --border-strong: rgb(79, 79, 100); /* [app] border */
+
+  /* Text. Contrast on --bg-app / --bg-module, WCAG AA needs 4.5 */
+  --text-header: rgb(242, 242, 242); /* [web] 15.8 / 14.7 */
+  --text-body: rgb(204, 204, 204); /* [web] 11.0 / 10.2 */
+  /* [docs] The website's --text-muted, rgb(102,102,102), is 3.1 and fails AA
+     for text. This is the lighter grey the website uses for its select arrow
+     (#999). 6.2 / 5.8 */
+  --text-quiet: rgb(153, 153, 153);
+
+  --accent: rgb(108, 149, 239); /* [web] [app] accent, 6.1 / 5.6 */
+  --glow: 0 4px 28px rgba(108, 149, 239, 0.45); /* [web] .appstore:hover */
+
+  /* Notes and warnings. [app] success, warning, error */
+  --tone-info: var(--accent);
+  --tone-success: rgb(0, 184, 148);
+  --tone-warning: rgb(255, 179, 71);
+  --tone-danger: rgb(255, 107, 92); /* [app] chartCoral: error #EF4444 is 4.4 on a card */
+
+  /* Activity colours, the light end of each gradient. [web] lib/data.ts */
+  --act-work: rgb(242, 103, 97);
+  --act-meals: rgb(244, 160, 140);
+  --act-create: rgb(167, 131, 207);
+  --act-meditate: rgb(130, 161, 221);
+  --act-friends: rgb(118, 186, 176);
+  --act-family: rgb(236, 152, 196);
+
+  /* Type */
+  --font-display: "Marmelad", "Inter", Georgia, serif; /* [web] */
+  --font-text: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif; /* [web] */
+  --font-code: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas,
+    "Liberation Mono", monospace; /* [docs] system fonts, the website has no code */
+
+  --size-hero: clamp(40px, 6vw, 68px); /* [web] support h1 */
+  --size-title: clamp(34px, 4.2vw, 48px); /* [docs] smaller than the website's 68px: many doc titles are long */
+  --size-h2: clamp(25px, 2.6vw, 30px); /* [web] .journal-prose h2, a step down for density */
+  --size-h3: 19px; /* [docs] Inter 600 from here down: reads better with code in it */
+  --size-h4: 16px;
+  --size-text: 17px; /* [web] .journal-prose p */
+  --size-ui: 14px; /* [web] .support-card-sub */
+  --size-nav: 13px; /* [web] site header nav */
+  --size-small: 12px; /* [web] footer, "All notes" */
+  --size-eyebrow: 11px; /* [web] .eyebrow is 10px; 11 here, it labels navigation */
+
+  --leading-text: 1.7; /* [web] .journal-prose p */
+  --track-hero: -0.045em; /* [web] h1 */
+  --track-h2: -0.03em; /* [web] .journal-prose h2 */
+  --track-brand: -0.07em; /* [web] header wordmark */
+  --track-ui: -0.01em; /* [web] .support-card-title */
+  --measure: 680px; /* [web] support page column, about 78 characters */
+
+  /* Shape */
+  --radius-pill: 999px; /* [web] .pill, .waitlist */
+  --radius-card: 20px; /* [web] .support-card */
+  --radius-block: 16px; /* [docs] code, tables, notes: between card and row */
+  --radius-row: 12px; /* [web] journal thumbnails */
+  --radius-chip: 6px; /* [web] focus ring */
+  --line: inset 0 0 0 1px var(--border-subtle); /* [web] cards, pills, chips */
+
+  /* Spacing */
+  --gutter: clamp(16px, 3vw, 40px); /* [web] header padding */
+  --page: 1120px; /* [web] page width */
+
+  /* Motion */
+  --ease: cubic-bezier(0.42, 0, 0.58, 1); /* [web] */
+  --quick: 0.25s var(--ease); /* [web] */
+}
