@@ -20,7 +20,7 @@ No. You can choose **Continue without account**: your data then stays only on th
 
 ## How do I get started?
 
-1. [Download Cadence](https://apps.apple.com/app/cadence-day/id6745115112) and create an account.
+1. [Download Cadence](https://apps.apple.com/app/cadence-hourly-life-tracker/id6763489182) and create an account.
 2. Onboarding asks for a username and lets you pick up to 9 starter activities.
 3. Log a few hours of today or yesterday.
 4. Open **Log** each day to record your hours. See [Logging Your Time](/docs/features/activity-tracking).
