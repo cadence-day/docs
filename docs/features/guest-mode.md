@@ -8,9 +8,8 @@ Guest mode is iPhone only. The web app still needs an account.
 
 - Log hours, add notes, and see them in the **Calendar**.
 - Pick a starting set of activities during setup, then add, rename and remove your own.
-- Turn modules and moments on, in **Settings → Tracking**.
 
-A guest has three tabs: **Log**, **Calendar** and **Settings**.
+A guest has the **Log**, **Calendar** and **Settings** tabs, plus an **Analytics** tab that only shows a locked preview.
 
 ## Free limits
 
@@ -21,7 +20,8 @@ Free use is limited to 9 activities, 3 modules, 4 moments and 4 analytics widget
 - **No sync.** Nothing is copied to a server and nothing reaches the web app or other devices.
 - **No export.** The export in Settings is for accounts.
 - **No extensions.** Location and Apple Health are off for guests.
-- **No Analytics and no Profile tab.**
+- **No modules or moments.**
+- **No Analytics charts and no Profile tab.**
 - **No recovery.** Your data exists only on this iPhone. If you lose or replace the phone, or delete the app, it can't be brought back. Cadence can't recover it for you, because it never had a copy.
 
 ## Where your data is

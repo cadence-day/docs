@@ -7,7 +7,8 @@ Notes let you add a few words to an hour: what happened, how it felt, what you w
 Every note belongs to an hour. You can write one:
 
 - **In Log, swipe up** on the wheel of hours. A **Note** sheet opens for the hour in the center.
-- **In Log, tap +** in the toolbar.
+- **In Log, tap +** on an hour.
+- **In Log, open the ... menu** and choose **New note**: the day's notes open, where you can add one to the hour in the center.
 - **In the Calendar's Day scale, swipe left** on an hour.
 - **In an hour's details**, tap **Write a note**.
 
@@ -17,7 +18,7 @@ A note can be up to 3,000 characters.
 
 ## Reading your notes
 
-Notes appear in the details of their hour: tap the hour in the Calendar's Day scale. There is no separate list of all notes yet, and notes can't be searched yet.
+Notes appear in the details of their hour: tap the hour in the Calendar's Week or Day scale. To see every note, grouped by month and week, open the **...** menu in **Log** and choose **Notes**. To find one, choose **Search** there, or tap the search button in the Calendar.
 
 ## Are notes private?
 

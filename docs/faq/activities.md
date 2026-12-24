@@ -6,11 +6,11 @@ Activities are what you log your hours into: Work, Sleep, Exercise, Friends, and
 
 ## How do I log an activity?
 
-Open **Log**, scroll the wheel so the hour is in the center, and tap an activity under **"What did you do at …?"**. See [Logging Your Time](/docs/features/activity-tracking).
+Open **Log**, scroll the wheel so the hour is in the center, and tap an activity under the question, such as **"What did you do at 3 PM?"**. See [Logging Your Time](/docs/features/activity-tracking).
 
 ## Can I log hours in the past?
 
-Yes. In **Log**, tap the date at the top and pick an earlier day. You can't log hours that haven't happened yet.
+Yes. In **Log**, tap the date at the top and pick an earlier day. You can't log days after today.
 
 ## How do I create, edit or reorder activities?
 
