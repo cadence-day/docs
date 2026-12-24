@@ -2,9 +2,9 @@
 
 # Privacy Policy for Cadence Visual Time Tracking App
 
-<!-- Owner, before publishing: set the effective date on the next line, and change 24.12.2026 ("Last updated" and "What changed") if you publish on another day. This comment is not shown on the page. -->
+<!-- Owner: change this date, "Last updated" and "What changed" if this is published on another day. -->
 
-_Effective Date: [EFFECTIVE DATE]_
+_Effective Date: 24.12.2026_
 
 _Last updated: 24.12.2026_
 
