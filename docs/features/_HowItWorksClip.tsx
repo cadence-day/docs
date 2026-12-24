@@ -65,7 +65,7 @@ export default function HowItWorksClip({scene, label, children}: Props) {
             loop
             controls
             preload="none"
-            style={{display: 'block', width: '100%', height: '100%'}}
+            style={{display: 'block', width: '100%', height: '100%', borderRadius: 'var(--radius-card)'}}
           />
         )}
       </div>

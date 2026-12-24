@@ -2,7 +2,7 @@
 
 # Privacy Policy for Cadence Visual Time Tracking App
 
-_Effective Date: [EFFECTIVE DATE]_
+_Effective Date: 24.12.2026_
 
 _Last updated: 15.12.2026_
 

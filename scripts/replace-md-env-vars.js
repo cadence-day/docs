@@ -4,6 +4,29 @@
 const fs = require("fs");
 const path = require("path");
 
+// The values the pages need. A page with one left unfilled stops the build with
+// "CONTACT_EMAIL is not defined", because MDX reads `${NAME}` as code.
+const previewValues = {
+  CONTACT_EMAIL: "contact-email-not-set@example.com",
+  CADENCE_DOCS_BASE_URL: "http://localhost:3000",
+  OFFICE_ADDRESS: "(office address not set)",
+};
+
+// Vercel previews of pull requests don't have these values. They get obvious
+// stand-ins, so the preview can be read. The live site never does: there, a
+// missing value stops the build.
+const missing = Object.keys(previewValues).filter((name) => process.env[name] === undefined);
+if (missing.length > 0) {
+  if (process.env.VERCEL_ENV !== "preview") {
+    console.error(`Missing environment variables: ${missing.join(", ")}`);
+    process.exit(1);
+  }
+  console.warn(`Preview: using stand-ins for ${missing.join(", ")}`);
+  missing.forEach((name) => {
+    process.env[name] = previewValues[name];
+  });
+}
+
 // Get all environment variable names from process.env
 const envVars = Object.keys(process.env);
 

@@ -1,11 +1,17 @@
 import type * as Preset from "@docusaurus/preset-classic";
 import type { Config } from "@docusaurus/types";
-import { themes as prismThemes } from "prism-react-renderer";
+import codeTheme from "./src/prismTheme";
+
+// The website's own links (cadence-day/landing lib/site.ts)
+const WEBSITE = "https://cadence.day";
+const APP_STORE =
+  "https://apps.apple.com/app/cadence-hourly-life-tracker/id6763489182";
+const DISCORD = "https://discord.gg/cW9gCRA6Kn";
 
 const config: Config = {
   title: "Cadence Docs",
   tagline: "Track your time, understand your rhythms, live intentionally",
-  favicon: "img/favicon.ico",
+  favicon: "img/icon.png",
 
   future: {
     v4: true,
@@ -20,6 +26,8 @@ const config: Config = {
 
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "warn",
+
+  plugins: ["./src/plugins/sections.ts"],
 
   presets: [
     [
@@ -50,6 +58,7 @@ const config: Config = {
   themeConfig: {
     image: "img/cadence-social-card.png",
     metadata: [
+      { name: "theme-color", content: "rgb(24,24,27)" },
       {
         name: "keywords",
         content:
@@ -79,13 +88,22 @@ const config: Config = {
     },
 
     navbar: {
-      title: "CADENCE",
+      title: "Cadence",
       logo: {
-        alt: "Cadence Logo",
-        src: "img/logo.png",
-        srcDark: "img/logo.png",
+        // The header shows the wordmark only; this sets where it goes
+        alt: "",
+        src: "img/mark.svg",
+        href: WEBSITE,
+        target: "_self",
       },
       items: [
+        {
+          to: "/",
+          label: "Docs",
+          position: "left",
+          className: "nav-docs",
+          activeBaseRegex: "^/$",
+        },
         {
           type: "docSidebar",
           sidebarId: "faqSidebar",
@@ -110,14 +128,19 @@ const config: Config = {
           position: "left",
         },
         {
-          href: "https://apps.apple.com/app/cadence-day/id6745115112",
-          label: "Download App",
-          position: "right",
-        },
-        {
           href: "https://github.com/cadence-day-dev",
           label: "GitHub",
           position: "right",
+        },
+        {
+          type: "search",
+          position: "right",
+        },
+        {
+          href: APP_STORE,
+          label: "Download on iOS",
+          position: "right",
+          className: "appstore",
         },
       ],
     },
@@ -128,39 +151,28 @@ const config: Config = {
         {
           title: "Documentation",
           items: [
-            {
-              label: "Getting Started",
-              to: "/docs/intro",
-            },
-            {
-              label: "FAQ",
-              to: "/docs/faq/general",
-            },
-            {
-              label: "Features",
-              to: "/docs/features/activity-tracking",
-            },
+            { label: "Getting Started", to: "/docs/intro" },
+            { label: "Features", to: "/docs/features/activity-tracking" },
+            { label: "FAQ", to: "/docs/faq/general" },
+            { label: "Developers", to: "/docs/developers/getting-started" },
+          ],
+        },
+        {
+          title: "Cadence",
+          items: [
+            { label: "Website", href: WEBSITE },
+            { label: "Journal", href: `${WEBSITE}/journal` },
+            { label: "Support", href: `${WEBSITE}/support` },
+            { label: "Download App", href: APP_STORE },
           ],
         },
         {
           title: "Community",
           items: [
-            {
-              label: "Discord",
-              href: "https://discord.gg/",
-            },
-            {
-              label: "Instagram",
-              href: "https://instagram.com/cadencedotday",
-            },
-            {
-              label: "X (Twitter)",
-              href: "https://x.com/cadencedotday",
-            },
-            {
-              label: "GitHub",
-              href: "https://github.com/cadence-day-dev",
-            },
+            { label: "Discord", href: DISCORD },
+            { label: "Instagram", href: "https://instagram.com/cadencedotday" },
+            { label: "X (Twitter)", href: "https://x.com/cadencedotday" },
+            { label: "GitHub", href: "https://github.com/cadence-day-dev" },
             {
               label: "LinkedIn",
               href: "https://www.linkedin.com/company/cadence-day",
@@ -168,39 +180,20 @@ const config: Config = {
           ],
         },
         {
-          title: "More",
+          title: "Legal",
           items: [
-            {
-              label: "Download App",
-              href: "https://apps.apple.com/app/cadence-day/id6745115112",
-            },
-            {
-              label: "Support",
-              href: `mailto:${process.env.CONTACT_EMAIL}`,
-            },
-            {
-              label: "Privacy Policy",
-              to: "/docs/legal/privacy",
-            },
-            {
-              label: "Terms of Service",
-              to: "/docs/legal/terms",
-            },
-            {
-              label: "EULA",
-              to: "/docs/legal/eula",
-            },
+            { label: "Privacy Policy", to: "/docs/legal/privacy" },
+            { label: "Terms of Service", to: "/docs/legal/terms" },
+            { label: "EULA", to: "/docs/legal/eula" },
           ],
         },
       ],
-      copyright: `© ${
-        new Date().getFullYear()
-      } Cadence.day. All rights reserved.<br/><span style="opacity: 0.7; font-size: 0.875rem;">Based in Berlin · Copenhagen · New York</span>`,
+      copyright: `© ${new Date().getFullYear()} Cadence · Berlin, New York, Copenhagen, Singapore`,
     },
 
     prism: {
-      theme: prismThemes.duotoneDark,
-      darkTheme: prismThemes.duotoneDark,
+      theme: codeTheme,
+      darkTheme: codeTheme,
       additionalLanguages: ["bash", "json", "typescript", "javascript"],
     },
   } satisfies Preset.ThemeConfig,

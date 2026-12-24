@@ -1,0 +1,91 @@
+/*
+ * The two Cadence typefaces, self-hosted. Both are SIL OFL 1.1; the licence
+ * files sit next to them. Source: cadence-day/landing `public/fonts`
+ * (Marmelad-Regular.ttf 1.110, Inter-VariableFont.ttf 4.001), the same files
+ * the app ships in `assets/fonts`. Cut into woff2 subsets with pyftsubset.
+ * Inter keeps its weight axis; the optical size is fixed at 14, its text cut.
+ *
+ * A browser only downloads a subset when a page uses its characters, so the
+ * extra ones cost nothing until the docs are translated. Scripts neither face
+ * has (Arabic, Hebrew, Chinese, Japanese, Korean) fall back to the system font.
+ */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("./fonts/inter-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2199,
+    U+21B5, U+2212, U+2215, U+2318, U+2713, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("./fonts/inter-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+02BD-02C5,
+    U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("./fonts/inter-vietnamese.woff2") format("woff2");
+  unicode-range: U+0300-0301, U+0303, U+0309, U+0323, U+1EA0-1EF1;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("./fonts/inter-cyrillic.woff2") format("woff2");
+  unicode-range: U+0400-052F, U+1C80-1C88, U+2116, U+2DE0-2DFF, U+A640-A69F;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("./fonts/inter-greek.woff2") format("woff2");
+  unicode-range: U+0370-03FF, U+1F00-1FFF;
+}
+
+@font-face {
+  font-family: "Marmelad";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("./fonts/marmelad-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "Marmelad";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("./fonts/marmelad-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+02BD-02C5,
+    U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF,
+    U+20A0-20AB, U+20AD-20C0, U+2113;
+}
+@font-face {
+  font-family: "Marmelad";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("./fonts/marmelad-vietnamese.woff2") format("woff2");
+  unicode-range: U+0300-0301, U+0303, U+0309, U+0323, U+1EA0-1EF1;
+}
+@font-face {
+  font-family: "Marmelad";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("./fonts/marmelad-cyrillic.woff2") format("woff2");
+  unicode-range: U+0400-052F, U+2116;
+}

@@ -1,0 +1,54 @@
+/* The website's support cards, holding a list */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 12px;
+}
+
+/* Title and list are rows shared by all cards, so the lists start level even
+   when one title takes two lines */
+.card {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  row-gap: 12px;
+  align-items: start;
+  padding: 24px 24px 16px;
+  border-radius: var(--radius-card);
+  background: var(--bg-module);
+  box-shadow: var(--line);
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: var(--track-h2);
+  line-height: 1.15;
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list li + li {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 8px;
+  color: var(--text-body);
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.link:hover {
+  color: var(--text-header);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 4px;
+}
