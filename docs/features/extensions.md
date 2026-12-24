@@ -77,7 +77,7 @@ You connect with your own Strava app, which needs a Strava subscription. The ext
 
 ### Linear
 
-**Reads:** issues assigned to you that you started or completed: identifier, title, link, times, points, project and team.
+**Reads:** issues assigned to you that you started or completed: identifier, title, link and the times they were started and completed.
 
 ### GitHub
 
