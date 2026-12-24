@@ -49,7 +49,7 @@ If you skip linking (**Continue without linking**), encrypted names and notes fr
 
 ## Location and Health
 
-Both are optional, **stay on your iPhone, and are never uploaded**. Cadence reads heart rate and steps from Apple Health and never writes to it. See [Location & Apple Health](/docs/features/extensions).
+Both are optional, **stay on your iPhone, and are never uploaded**. Cadence reads the Apple Health data you allow, for example heart rate, steps and sleep, and never writes to it. See [Location & Apple Health](/docs/features/extensions).
 
 ## Analytics and diagnostics
 
@@ -63,7 +63,7 @@ We don't sell your data, show ads, or track you across other apps.
 
 - **Cloud sync**: on or off, any time (Settings → General).
 - **Location and Health**: turn off or delete their history (Settings → Extensions).
-- **Export**: **Export all data** (Settings → General) downloads what's in your Cadence account as JSON. **Export data** (Settings → Extensions) saves your location and Health history to a passphrase-protected file.
+- **Export**: **Export all data** (Settings → General) downloads what's in your Cadence account as JSON. **Export all extension data** (Settings → Extensions) saves your location and Health history to a passphrase-protected file.
 - **Delete your account**: Settings → Account → **Delete account**. Your sign-in is removed immediately and the data in your Cadence account is permanently deleted 7 days later. This can't be undone. Data on your iPhone is removed when you delete the app.
 
 ## Reporting a security issue
