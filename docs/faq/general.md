@@ -4,7 +4,7 @@ Common questions about Cadence.day and getting started.
 
 ## What is Cadence.day?
 
-Cadence.day is an iPhone app that helps you see how you spend your time. You log each hour of your day into an activity, and Cadence shows your days, weeks and year in color, so you can notice your rhythms without pressure or judgment.
+Cadence.day is an iPhone app that helps you see how you spend your time. You log each hour of your day into an activity, and Cadence shows your days, weeks and months in color, so you can notice your rhythms without pressure or judgment.
 
 ## Is Cadence free?
 
@@ -27,14 +27,14 @@ No. You can choose **Continue without account**: your data then stays only on th
 
 ## What are the tabs in the app?
 
-- **Calendar** (labelled **Year**, **Week** or **Day**): your history at three scales. See [Calendar](/docs/features/timeline-calendar).
+- **Calendar** (labelled **Month**, **Week** or **Day**): your history at three scales. See [Calendar](/docs/features/timeline-calendar).
 - **Log**: record your day, hour by hour.
 - **Analytics**: charts of your time. See [Analytics](/docs/features/analytics).
 - **Profile**: your stats and [moments](/docs/features/trackers), and the way into Settings.
 
 ## Can I plan my day ahead?
 
-No. Cadence records what happened. Today is always the newest day, and you can only log hours that have passed.
+No. Cadence records what happened. Today is always the newest day, and you can't log days after today.
 
 ## Is my data private?
 

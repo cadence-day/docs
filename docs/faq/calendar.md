@@ -2,15 +2,15 @@
 
 ## What does the Calendar show?
 
-Every hour you've logged, colored by activity, at three scales: **Year**, **Week** and **Day**. The tab is labelled with the scale you're on. See [Calendar](/docs/features/timeline-calendar).
+Every hour you've logged, colored by activity, at three scales: **Month**, **Week** and **Day**. The tab is labelled with the scale you're on. See [Calendar](/docs/features/timeline-calendar).
 
-## How do I switch between Year, Week and Day?
+## How do I switch between Month, Week and Day?
 
-Pinch to zoom in or out, or use the menu in the top-right corner. You can also tap a day and choose **View**.
+Pinch to zoom in or out, or use the menu in the top-right corner. In Week, you can also tap a date to open that day.
 
 ## Is there a Month view?
 
-No. The Calendar has Year, Week and Day. For monthly numbers, pick **Month** in the [Analytics](/docs/features/analytics) tab.
+Yes: **Month** is the most zoomed-out scale of the Calendar. For monthly numbers, pick **Month** in the [Analytics](/docs/features/analytics) tab.
 
 ## Why can't I see next week?
 
@@ -26,7 +26,11 @@ Tap **Today**.
 
 ## How do I see what I did in a given hour?
 
-In the Day scale, tap the hour. Its details show the activity, tracker entries, notes, and Health and map information if you turned them on.
+In the Week or Day scale, tap the hour. Its details show the activity, tracker entries, notes, and Health and map information if you turned them on.
+
+## How do I change a past day?
+
+In Month or Week, swipe right on the day and tap the pencil. It opens in **Log**.
 
 ## Does Cadence connect to my phone's calendar?
 

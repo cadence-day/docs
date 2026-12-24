@@ -13,11 +13,11 @@ Cadence is a mindful time-tracking app that helps you understand how you spend y
 Cadence is an iPhone app for seeing how you spend your time, one hour at a time:
 
 - **Log**: record each hour of your day as an activity
-- **Calendar**: see your days, weeks and year in color
+- **Calendar**: see your days, weeks and months in color
 - **Analytics**: charts and a 12-week heatmap of your time
 - **Local-first and private**: your data stays on your iPhone unless you turn on Cloud sync, and activity names and notes are encrypted on your device
 
-![Calendar in the Year scale: each day is a row of 24 colored hours](/img/app/calendar-year.webp)
+![Calendar with months at a glance: each day is a row of 24 colored hours](/img/app/calendar-year.webp)
 
 ## Quick Start
 
@@ -33,12 +33,12 @@ Get Cadence for iPhone:
 2. Choose a username and up to 9 starter activities
 3. Log a few hours of today or yesterday
 4. Open **Log** each day, scroll to an hour and tap what you did
-5. Watch your week and year fill with color in the **Calendar**
+5. Watch your weeks and months fill with color in the **Calendar**
 
 ### 3. Explore Features
 
-- **📝 Notes**: swipe up in Log to add a note to an hour
-- **📊 Modules & Moments**: track mood, sleep, films, books and more
+- **📝 Notes**: swipe up in Log to add a note to the hour in the center
+- **📊 Modules & Moments**: track mood, water, films, books and more
 - **📍 Location & Health**: optional, on-device context for each hour
 
 ## What Makes Cadence Different?
@@ -68,7 +68,7 @@ Your data lives on your iPhone first. Activity names and notes are end-to-end en
 ### Feature Guides
 
 - [Logging Your Time](/docs/features/activity-tracking) - The Log tab and activities
-- [Calendar](/docs/features/timeline-calendar) - Year, Week and Day
+- [Calendar](/docs/features/timeline-calendar) - Month, Week and Day
 - [Notes](/docs/features/note-taking) - Adding context to an hour
 - [Modules & Moments](/docs/features/trackers) - Tracking beyond activities
 - [Analytics](/docs/features/analytics) - Charts of your time

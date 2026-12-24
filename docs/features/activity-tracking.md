@@ -1,25 +1,35 @@
 # Logging Your Time
 
+import HowItWorksClip from './_HowItWorksClip';
+
 Cadence works in hours. For each hour of your day, you pick the activity that best describes it. Over time, those colored hours become a picture of how you actually live.
 
 ## The Log tab
 
 **Log** is where you record your day.
 
-![Log: the wheel of hours with the activity list below, asking "What did you do at 3?"](/img/app/log-select-hour.webp)
+<HowItWorksClip scene="log" label="How it works: logging hours and adding a note in Log">
+  Scroll to an hour and tap what you did. It fills in and the wheel moves to the next hour. Tap <strong>+</strong> on an hour to add a note.
+</HowItWorksClip>
 
-- At the top is the date. Tap it to pick another day (up to today).
+- At the top is the date. Tap it, or the calendar button, to pick another day (up to today).
 - In the middle is a wheel of the day's hours.
-- Below it, Cadence asks **"What did you do at 14:00?"** and lists your activities.
+- Below it, Cadence asks about the hour in the center, for example **"What did you do at 3 PM?"**, and lists your activities. The time is written as 12 or 24 hour, following **Settings → General → Time style**.
 
 To log an hour:
 
 1. Scroll the wheel so the hour you want is in the center.
 2. Tap an activity in the list.
 
-That's it. Cadence moves on to the next hour. When every hour of the day is filled, you'll see **Finish my day** and your current streak, and you can share an image of your day.
+That's it. Cadence moves on to the next hour.
 
-You can only log hours that have already happened. Cadence doesn't plan ahead.
+To add a note, tap **+** on an hour, or swipe up on the wheel for the hour in the center. You can also open the **...** menu at the top and choose **New note**. See [Notes](/docs/features/note-taking).
+
+If you use [modules](/docs/features/trackers), their cards come after the 11 PM column: keep scrolling to record the day's values.
+
+When every hour of the day is filled, and any module cards shown in Log are answered, you'll see **Finish my day** and your current streak, and you can share your day.
+
+Cadence doesn't plan ahead: you can't log a day after today.
 
 ## Activities
 
@@ -50,7 +60,7 @@ Tap an hour in the Calendar's Day scale to see everything about it:
 
 ## Where to go next
 
-- [Calendar](/docs/features/timeline-calendar): see your days, weeks and year.
+- [Calendar](/docs/features/timeline-calendar): see your months, weeks and days.
 - [Notes](/docs/features/note-taking): add context to an hour.
 - [Modules & Moments](/docs/features/trackers): track things beyond activities.
 - [Analytics](/docs/features/analytics): charts of your time.
