@@ -14,7 +14,7 @@ Cadence ("we", "our", or "us") is committed to protecting your privacy. This Pri
 - You can use the App **without an account**. With an account, your sign-in, account and encryption keys use our servers, even when Cloud sync is off.
 - **Activity names, note text and pictures in notes are encrypted on your device** before they are saved or uploaded. Other data, such as the times you log, is not end-to-end encrypted.
 - **Calendar, Location and Apple Health are optional extensions.** What they read stays on your iPhone and is **never uploaded** to us.
-- **You can connect Linear, if you want to.** Your iPhone then reads your issues there directly. Cadence can't change anything in Linear, and what it reads is **shown to you, never stored, and never sent to us**.
+- **You can connect GitHub, Linear, Spotify or Strava, if you want to.** Your iPhone then reads from your account there directly. Cadence can't change anything in it, and what it reads is **shown to you, never stored, and never sent to us**.
 - We use a small number of service providers (listed below). We do not sell your data, use it for advertising, or track you across other apps and websites.
 
 ## Where your data is stored
@@ -89,17 +89,24 @@ Extensions add information next to the hours you log. Each one is **off until yo
 - Health data is **not used for advertising, marketing or data mining, not sold, not shared with any third party**, and not used for any purpose other than showing it to you in the App.
 - **Settings > Extensions > Health > Delete health history** deletes it. You can also withdraw access at any time in the Health app (Sharing > Apps > Cadence). Health readings are kept until you delete them or delete the App.
 
-### Connected services: Linear (optional)
+### Connected services: GitHub, Linear, Spotify and Strava (optional)
 
-This extension shows what you did in Linear next to the hours you log. It works only after you **connect your own Linear account** in **Settings > Extensions**, on Linear's sign-in page. It is available in the iPhone App only.
+These extensions show what you did in another service next to the hours you log. They work only after you **connect your own account** in **Settings > Extensions**, on that service's sign-in page. They are available in the iPhone App only.
 
-- **What the App reads:** issues assigned to you that were started or completed in the hour you open: their identifier, title and link, and when they were started and completed.
-- **Reading only.** The App can't create, change or delete anything in Linear. Linear's permission covers everything you can read there, but the App asks only for what is listed above.
-- **Not stored.** The App reads this information when it shows it to you and never saves it. It is not part of Cloud sync, exports, analytics or crash reports, and we never receive it.
-- **Your sign-in** to Linear is kept in your iPhone's secure storage (the Keychain), only on that iPhone and not in backups.
-- **Signing in goes through our server.** Linear requires a secret that can't be kept in an app. Our server passes your sign-in on to Linear and back to your iPhone when you connect, when the sign-in is renewed and when you disconnect. It does not store it or write it to its logs, which note only which service it was and whether the step worked. We don't use it to read your account.
-- **What Linear learns.** Your iPhone contacts Linear directly, so Linear receives your IP address and sees which app asks for what. It handles this, and your account, under its own [privacy policy](https://linear.app/privacy).
-- **Disconnecting.** **Disconnect**, in Settings > Extensions > Linear, deletes the sign-in from your iPhone and asks Linear to cancel it. Signing out of Cadence and deleting your account also delete it from your iPhone.
+| Service | What the App reads | What it is for |
+| --- | --- | --- |
+| **GitHub** | Your account identifier and name; your commits (identifier, title and time); pull requests you opened, merged or reviewed (number, title, link and times); and their repository and organization, including whether the repository is private. **Never your code.** | The commits and pull requests of an hour |
+| **Linear** | Issues assigned to you: identifier, title, link, when they were started and completed, points, and the names of the project and team | The issues you started or completed in an hour or a day |
+| **Spotify** | The tracks you played most recently (up to 50): title, artist, link, length and when you played them | The music you played in an hour |
+| **Strava** | Your activities around the hour you open: name, sport, start time, moving time and distance. **Not your routes or heart rate.** | The activities you started in an hour |
+
+- **Reading only.** The App can't create, change or delete anything in these services.
+- **The permission can be wider than what the App reads.** GitHub's permission for commits also covers the files in the repositories you choose, and Linear's covers everything you can read there. The App asks these services only for what the table lists.
+- **Not stored.** The App reads this information when it shows it to you. It keeps it in your iPhone's memory while it is on screen and for up to two minutes, so that it doesn't have to ask twice, and never saves it. It is not part of Cloud sync, exports, analytics or crash reports, and we never receive it.
+- **Your sign-in** to each service is kept in your iPhone's secure storage (the Keychain), only on that iPhone and not in backups. For **Spotify and Strava** you use an app that you register with them yourself. Its Client ID and, for Strava, its Client Secret are kept in the same place and are sent only to that service.
+- **Signing in to GitHub and Linear goes through our server.** These services require a secret that can't be kept in an app. Our server passes your sign-in on to the service and back to your iPhone when you connect, when the sign-in is renewed and when you disconnect. It does not store it or write it to its logs, which note only which service it was and whether the step worked. We don't use it to read your account. Spotify and Strava sign-ins don't pass through our server.
+- **What the service learns.** Your iPhone contacts the service directly, so the service receives your IP address and sees which app asks for what. It handles this, and your account, under its own privacy policy: [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), [Linear](https://linear.app/privacy), [Spotify](https://www.spotify.com/legal/privacy-policy/), [Strava](https://www.strava.com/legal/privacy).
+- **Disconnecting.** **Settings > Extensions**, then the service, then **Disconnect** deletes the sign-in from your iPhone. For GitHub, Linear and Strava, the App also asks the service to cancel it. Spotify offers no way to do that from the App, so you can also remove the access in your Spotify account. **Disconnect and delete data** deletes the Client ID and Client Secret you entered as well. Signing out of Cadence deletes all of these from your iPhone, and so does deleting your account.
 
 ### Camera and photos
 
@@ -129,7 +136,7 @@ The App sends performance measurements to Expo, the platform it is built on: for
 We use your information to:
 
 - provide the App and your account, including sign-in, Cloud sync, the web app and device linking;
-- show your activities, time, notes, pictures, trackers, insights and, if you turn them on, your calendar events, map, Health readings and Linear issues;
+- show your activities, time, notes, pictures, trackers, insights and, if you turn them on, your calendar events, map, Health readings and information from the services you connect;
 - find and fix problems, and improve the App.
 
 We do not sell, rent or share your personal data for advertising or marketing, and we do not track you across other companies' apps or websites. We may disclose data only when legally required (for example, to comply with a valid court order).
@@ -141,7 +148,7 @@ Under the EU General Data Protection Regulation (GDPR), we rely on these legal b
 - **To provide the service you signed up for (performance of a contract):** your account and sign-in, encryption keys and device linking, Cloud sync, pictures in notes and the web app, data export, and account deletion.
 - **Our legitimate interest in keeping Cadence working and improving it:** crash reports and diagnostics (Sentry), product analytics (PostHog) and performance measurements (Expo). These never include the content you record.
 - **Your consent:** Calendar, Location and Apple Health. You turn them on yourself, iOS asks for your permission, and you can withdraw it at any time in Settings > Extensions, iOS Settings or the Health app. Withdrawing doesn't affect what was recorded before; use the delete options to remove it.
-- **Your consent, also for Linear:** you connect it yourself and can disconnect it at any time in Settings > Extensions.
+- **Your consent, also for connected services:** GitHub, Linear, Spotify and Strava. You connect each one yourself and can disconnect it at any time in Settings > Extensions.
 - **Legal obligations:** where we must keep or disclose information by law.
 
 ## Service providers
@@ -156,7 +163,7 @@ We rely on the following providers to run Cadence. Each processes data only to p
 - **Apple**: the App Store, Sign in with Apple, Calendar, Apple Health, Apple Maps and iCloud Backup, under your agreement with Apple.
 - **Google**: Sign in with Google, if you use it, under your agreement with Google.
 
-**Linear** is not our service provider. If you connect it, your iPhone reads from your account there, under your own agreement with Linear. We send Linear nothing you record in Cadence. Our server function for signing in to Linear runs at Supabase.
+**GitHub, Linear, Spotify and Strava** are not our service providers. If you connect one, your iPhone reads from your account there, under your own agreement with that service. We send them nothing you record in Cadence. Our server function for signing in to GitHub and Linear runs at Supabase.
 
 ## International data transfers
 
@@ -170,7 +177,7 @@ Where personal data from the EU is transferred outside the EU, our providers sta
 - **Expo**: the EU-U.S. Data Privacy Framework, and Standard Contractual Clauses or other appropriate mechanisms where required ([Expo Privacy Policy](https://expo.dev/privacy)).
 - **PostHog**: data is stored in its EU cloud ([PostHog GDPR guide](https://posthog.com/docs/privacy/gdpr-compliance)).
 
-If you connect Linear, your iPhone contacts it directly. Linear may process the request outside the EU, for example in the United States, under its own privacy policy.
+If you connect GitHub, Linear, Spotify or Strava, your iPhone contacts that service directly. It may process the request outside the EU, for example in the United States, under its own privacy policy.
 
 You can ask us for more information about these safeguards at [admin@cadence.day](mailto:admin@cadence.day).
 
@@ -189,7 +196,7 @@ You can:
 - **See and correct** your data in the App at any time.
 - **Keep your data on your iPhone** by leaving Cloud sync off, or stop syncing at any time.
 - **Turn off Calendar, Location or Health** in Settings > Extensions, and withdraw permission in iOS Settings or the Health app.
-- **Disconnect Linear** in Settings > Extensions, and remove Cadence's access in your Linear account.
+- **Disconnect GitHub, Linear, Spotify or Strava** in Settings > Extensions, and remove Cadence's access in your account there.
 - **Delete** individual entries and pictures, your location history or your health history in the App.
 - **Export** your data:
   - **Settings > General > Export all data** saves your activities, time slices, notes, trackers and tracker entries from your iPhone, readable (the App decrypts them on your iPhone for the file). If you have pictures in notes, the file is a ZIP that also holds the pictures, decrypted on your iPhone, and a list of any picture that could not be included (for example one not yet downloaded to this iPhone). The file is created on your iPhone and handed to the iOS share sheet; we do not receive a copy.
@@ -216,8 +223,8 @@ Account deletion cannot be undone from the App. Data stored only on your iPhone 
 
 - **Data on your iPhone** stays there until you delete it, delete the App, or erase the device.
 - **Data in your Cadence account** is kept while your account exists, and is deleted as described under Account deletion. A picture you delete in the App is removed from storage when the deletion reaches our servers.
-- **Calendar events** and **Linear issues** are not stored by the App at all.
-- **Your Linear sign-in** stays in your iPhone's Keychain until you disconnect, sign out or delete your account. If you delete the App without doing so, iOS may keep it on the iPhone; the App deletes it the first time it uses a connected service after you install it again.
+- **Calendar events** and what the App reads from **GitHub, Linear, Spotify and Strava** are not stored by the App at all.
+- **Your sign-ins to connected services** stay in your iPhone's Keychain until you disconnect, sign out or delete your account. If you delete the App without doing so, iOS may keep them on the iPhone; the App deletes them the first time it uses a connected service after you install it again.
 - **Analytics, crash reports and performance data** are kept by PostHog, Sentry and Expo for the retention period set for our account with each provider, and then deleted.
 - We may keep information longer where the law requires it.
 
