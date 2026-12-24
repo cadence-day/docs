@@ -2,8 +2,6 @@
 
 # Privacy Policy for Cadence Visual Time Tracking App
 
-<!-- Owner: change this date, "Last updated" and "What changed" if this is published on another day. -->
-
 _Effective Date: 24.12.2026_
 
 _Last updated: 24.12.2026_
@@ -15,8 +13,8 @@ Cadence ("we", "our", or "us") is committed to protecting your privacy. This Pri
 - Your time slices, activities, notes and trackers are stored **on your iPhone**. Copying them to your Cadence account ("Cloud sync") is **off by default** and you can turn it on or off at any time.
 - You can use the App **without an account**. With an account, your sign-in, account and encryption keys use our servers, even when Cloud sync is off.
 - **Activity names, note text and pictures in notes are encrypted on your device** before they are saved or uploaded. Other data, such as the times you log, is not end-to-end encrypted.
-- **Extensions are optional.** What Calendar, Location and Apple Health read stays on your iPhone and is **never uploaded** to us.
-- **Linear is an optional extension that connects your Linear account.** Your iPhone asks Linear for your issues directly. Signing in to Linear passes through our server, which does not store the sign-in.
+- **Calendar, Location and Apple Health are optional extensions.** What they read stays on your iPhone and is **never uploaded** to us.
+- **You can connect Linear, if you want to.** Your iPhone then reads your issues there directly. Cadence can't change anything in Linear, and what it reads is **shown to you, never stored, and never sent to us**.
 - We use a small number of service providers (listed below). We do not sell your data, use it for advertising, or track you across other apps and websites.
 
 ## Where your data is stored
@@ -29,7 +27,7 @@ If you turn them on, your **location history and Health readings** are kept in a
 
 ### Using Cadence without an account
 
-You can choose **Continue without account** when you start the App. Your data then stays on your iPhone only: nothing you record is sent to our servers, and there is no sign-in. If you lose or erase your iPhone, we cannot recover that data. The extensions (Calendar, Location, Apple Health and Linear) need an account. Crash reports, product analytics and performance measurements (described below) also apply without an account; they never contain the content you record. You can create an account later in Settings.
+You can choose **Continue without account** when you start the App. Your data then stays on your iPhone only: nothing you record is sent to our servers, and there is no sign-in. If you lose or erase your iPhone, we cannot recover that data. The extensions need an account. Crash reports, product analytics and performance measurements (described below) also apply without an account; they never contain the content you record. You can create an account later in Settings.
 
 ### In your Cadence account (Cloud sync)
 
@@ -48,7 +46,6 @@ Even in local mode, the App uses our servers for:
 - signing in and managing your account (through Clerk, see below);
 - your encryption **public keys**, which other devices you link need in order to read your encrypted data (private keys never leave your devices);
 - linking a new device to your encryption keys (we cannot read the keys);
-- connecting Linear, keeping the connection working and disconnecting it, if you use that extension (see "Linear" below);
 - account deletion requests.
 
 ## Information we collect
@@ -67,9 +64,9 @@ When you create an account, our authentication provider Clerk processes your ema
 
 This content stays on your iPhone unless Cloud sync is on (or you use the web app, which reads it from your account).
 
-### Extensions: Calendar, Location, Apple Health and Linear (optional)
+### Extensions: Calendar, Location and Apple Health (optional)
 
-Extensions add information next to the hours you log. Each one does nothing until you turn it on or connect it in **Settings > Extensions**, and needs an account. For Calendar, Location and Apple Health, iOS also asks for your permission the first time. Each extension's page in Settings shows what it can read, where its data is kept, and how to delete it. What Calendar, Location and Apple Health read stays on your iPhone and is **never uploaded** to our servers; it is not part of Cloud sync. Linear works differently, because it reads from your Linear account over the internet.
+Extensions add information next to the hours you log. Each one is **off until you turn it on** in **Settings > Extensions**, needs an account, and iOS asks for your permission the first time. Each extension's page in Settings shows what it can read, where its data is kept, and how to delete it. What the three built-in extensions read stays on your iPhone and is **never uploaded** to our servers; it is not part of Cloud sync.
 
 #### Calendar
 
@@ -90,18 +87,19 @@ Extensions add information next to the hours you log. Each one does nothing unti
 - **It never writes anything to Apple Health.** iOS requires the App to include a description for writing to Health because the App holds the HealthKit entitlement, but the App does not use it.
 - **Health data is stored only on your iPhone**, in the database that is excluded from backups. It is **never uploaded** to our servers and is not part of Cloud sync.
 - Health data is **not used for advertising, marketing or data mining, not sold, not shared with any third party**, and not used for any purpose other than showing it to you in the App.
-- **Settings > Extensions > Apple Health > Delete health history** deletes it. You can also withdraw access at any time in the Health app (Sharing > Apps > Cadence). Health readings are kept until you delete them or delete the App.
+- **Settings > Extensions > Health > Delete health history** deletes it. You can also withdraw access at any time in the Health app (Sharing > Apps > Cadence). Health readings are kept until you delete them or delete the App.
 
-#### Linear
+### Connected services: Linear (optional)
 
-- **What the App reads.** When you open an hour, the App asks Linear for the issues **assigned to you** that were started or completed in that hour: each issue's identifier (such as ABC-123), title, link, and the times it was started and completed. It does not ask for descriptions or comments.
-- **Read only.** The App asks Linear for read access only, and cannot create, change or delete anything in Linear. Read access as Linear grants it is wider than what the App asks for: it also covers, for example, your projects and teams.
-- **Directly between your iPhone and Linear.** These requests go from your iPhone to Linear. They contain your Linear sign-in and the start and end time of the hour. The issues do not pass through our servers. The App does not save them or sync them; it keeps them in memory while it shows them.
-- **Signing in.** You sign in on Linear's own page; the App does not see your Linear password. To finish signing in, the App sends the one-time code from Linear to a server function of ours, which exchanges it for your sign-in tokens using our app's secret and returns them to your iPhone. The tokens pass through the same function when they are renewed, and the access token passes through it when you disconnect. The function **does not store** the tokens or the code.
-- **What our server sees and records.** The function checks that the request comes from your Cadence account and, to limit abuse, keeps a count of these requests per account in memory. Its log entry for each request records the step (for example sign-in or renewal), that it was for Linear, the result, Linear's response status and how long it took. It does not record your account, the tokens or the code.
-- **Where the sign-in is kept.** On your iPhone, in the Keychain. It is not included in backups or iCloud Keychain and does not move to another iPhone.
-- **Disconnecting.** **Settings > Extensions > Linear > Disconnect** asks Linear to cancel the App's access and erases the sign-in from your iPhone, even if Linear cannot be reached. You can also remove Cadence's access in your Linear account settings. **Signing out** of Cadence erases the sign-in from your iPhone but does not cancel the access at Linear. **Deleting the App** can leave the sign-in in your iPhone's Keychain (the App erases it if you install it again and use extensions), so disconnect first.
-- **Linear's own terms.** Linear is a separate company. It receives these requests, and handles them under your (or your organisation's) agreement with Linear and [Linear's Privacy Policy](https://linear.app/privacy). Opening an issue from the App shows Linear's website.
+This extension shows what you did in Linear next to the hours you log. It works only after you **connect your own Linear account** in **Settings > Extensions**, on Linear's sign-in page. It is available in the iPhone App only.
+
+- **What the App reads:** issues assigned to you that were started or completed in the hour you open: their identifier, title and link, and when they were started and completed.
+- **Reading only.** The App can't create, change or delete anything in Linear. Linear's permission covers everything you can read there, but the App asks only for what is listed above.
+- **Not stored.** The App reads this information when it shows it to you and never saves it. It is not part of Cloud sync, exports, analytics or crash reports, and we never receive it.
+- **Your sign-in** to Linear is kept in your iPhone's secure storage (the Keychain), only on that iPhone and not in backups.
+- **Signing in goes through our server.** Linear requires a secret that can't be kept in an app. Our server passes your sign-in on to Linear and back to your iPhone when you connect, when the sign-in is renewed and when you disconnect. It does not store it or write it to its logs, which note only which service it was and whether the step worked. We don't use it to read your account.
+- **What Linear learns.** Your iPhone contacts Linear directly, so Linear receives your IP address and sees which app asks for what. It handles this, and your account, under its own [privacy policy](https://linear.app/privacy).
+- **Disconnecting.** **Disconnect**, in Settings > Extensions > Linear, deletes the sign-in from your iPhone and asks Linear to cancel it. Signing out of Cadence and deleting your account also delete it from your iPhone.
 
 ### Camera and photos
 
@@ -143,6 +141,7 @@ Under the EU General Data Protection Regulation (GDPR), we rely on these legal b
 - **To provide the service you signed up for (performance of a contract):** your account and sign-in, encryption keys and device linking, Cloud sync, pictures in notes and the web app, data export, and account deletion.
 - **Our legitimate interest in keeping Cadence working and improving it:** crash reports and diagnostics (Sentry), product analytics (PostHog) and performance measurements (Expo). These never include the content you record.
 - **Your consent:** Calendar, Location and Apple Health. You turn them on yourself, iOS asks for your permission, and you can withdraw it at any time in Settings > Extensions, iOS Settings or the Health app. Withdrawing doesn't affect what was recorded before; use the delete options to remove it.
+- **Your consent, also for Linear:** you connect it yourself and can disconnect it at any time in Settings > Extensions.
 - **Legal obligations:** where we must keep or disclose information by law.
 
 ## Service providers
@@ -150,14 +149,14 @@ Under the EU General Data Protection Regulation (GDPR), we rely on these legal b
 We rely on the following providers to run Cadence. Each processes data only to provide its service to us, under its own privacy policy:
 
 - **Clerk**: sign-in and account management (email, name, username, profile photo, Apple or Google account identifier, account settings). [Clerk Privacy Policy](https://clerk.com/privacy)
-- **Supabase**: our database, file storage and server functions (your account's synced data and encrypted pictures when Cloud sync is on, encryption public keys, account deletion, Linear sign-in). [Supabase Privacy Policy](https://supabase.com/privacy)
+- **Supabase**: our database, file storage and server functions (your account's synced data and encrypted pictures when Cloud sync is on, encryption public keys, account deletion). [Supabase Privacy Policy](https://supabase.com/privacy)
 - **PostHog**: product analytics, as described above, in its EU cloud. [PostHog Privacy Policy](https://posthog.com/privacy)
 - **Sentry**: crash reports and diagnostics, as described above. [Sentry Privacy Policy](https://sentry.io/privacy/)
 - **Expo**: app updates and performance measurements, as described above. [Expo Privacy Policy](https://expo.dev/privacy)
 - **Apple**: the App Store, Sign in with Apple, Calendar, Apple Health, Apple Maps and iCloud Backup, under your agreement with Apple.
 - **Google**: Sign in with Google, if you use it, under your agreement with Google.
 
-If you connect the Linear extension, your iPhone and our sign-in function also send requests to **Linear**, as described under "Linear" above.
+**Linear** is not our service provider. If you connect it, your iPhone reads from your account there, under your own agreement with Linear. We send Linear nothing you record in Cadence. Our server function for signing in to Linear runs at Supabase.
 
 ## International data transfers
 
@@ -170,6 +169,8 @@ Where personal data from the EU is transferred outside the EU, our providers sta
 - **Sentry**: the EU-U.S. Data Privacy Framework, with EU Standard Contractual Clauses as a fallback ([Sentry DPA](https://sentry.io/legal/dpa/)).
 - **Expo**: the EU-U.S. Data Privacy Framework, and Standard Contractual Clauses or other appropriate mechanisms where required ([Expo Privacy Policy](https://expo.dev/privacy)).
 - **PostHog**: data is stored in its EU cloud ([PostHog GDPR guide](https://posthog.com/docs/privacy/gdpr-compliance)).
+
+If you connect Linear, your iPhone contacts it directly. Linear may process the request outside the EU, for example in the United States, under its own privacy policy.
 
 You can ask us for more information about these safeguards at [admin@cadence.day](mailto:admin@cadence.day).
 
@@ -187,8 +188,8 @@ You can:
 
 - **See and correct** your data in the App at any time.
 - **Keep your data on your iPhone** by leaving Cloud sync off, or stop syncing at any time.
-- **Turn off Calendar, Location or Apple Health** in Settings > Extensions, and withdraw permission in iOS Settings or the Health app.
-- **Disconnect Linear** in Settings > Extensions > Linear, or remove Cadence's access in your Linear account.
+- **Turn off Calendar, Location or Health** in Settings > Extensions, and withdraw permission in iOS Settings or the Health app.
+- **Disconnect Linear** in Settings > Extensions, and remove Cadence's access in your Linear account.
 - **Delete** individual entries and pictures, your location history or your health history in the App.
 - **Export** your data:
   - **Settings > General > Export all data** saves your activities, time slices, notes, trackers and tracker entries from your iPhone, readable (the App decrypts them on your iPhone for the file). If you have pictures in notes, the file is a ZIP that also holds the pictures, decrypted on your iPhone, and a list of any picture that could not be included (for example one not yet downloaded to this iPhone). The file is created on your iPhone and handed to the iOS share sheet; we do not receive a copy.
@@ -209,16 +210,14 @@ You can delete your account in the App: **Settings > Account > Delete account** 
 3. The rest of the data stored in your Cadence account is **scheduled for permanent deletion 7 days later**.
 4. The App signs you out.
 
-If you connected Linear, the App first asks Linear to cancel its access and erases the sign-in from your iPhone.
-
 Account deletion cannot be undone from the App. Data stored only on your iPhone (including location and Health history) is not on our servers; to remove it from your iPhone, delete the App. Copies in your own iPhone backups are managed by Apple under your Apple account. Without an account, **Settings > Delete data on this iPhone** removes your data from the App.
 
 ## Data retention
 
 - **Data on your iPhone** stays there until you delete it, delete the App, or erase the device.
 - **Data in your Cadence account** is kept while your account exists, and is deleted as described under Account deletion. A picture you delete in the App is removed from storage when the deletion reaches our servers.
-- **Calendar events** are not stored by the App at all.
-- **Linear**: issues are not saved. The sign-in stays on your iPhone until you disconnect, sign out or delete your account, or Linear refuses to renew it. Deleting the App alone may not remove it (see "Linear" above).
+- **Calendar events** and **Linear issues** are not stored by the App at all.
+- **Your Linear sign-in** stays in your iPhone's Keychain until you disconnect, sign out or delete your account. If you delete the App without doing so, iOS may keep it on the iPhone; the App deletes it the first time it uses a connected service after you install it again.
 - **Analytics, crash reports and performance data** are kept by PostHog, Sentry and Expo for the retention period set for our account with each provider, and then deleted.
 - We may keep information longer where the law requires it.
 
@@ -233,8 +232,6 @@ This Privacy Policy is governed by the laws of Germany. All disputes shall be su
 ## Changes to This Policy
 
 We update this policy when the App changes how it handles data. The "Last updated" date at the top shows when it last changed. When a change is significant (for example, a new kind of data or a new service provider), we will tell you in the App or by email before it takes effect. Earlier versions are available on request at [admin@cadence.day](mailto:admin@cadence.day).
-
-**What changed on 24.12.2026:** this version adds the Linear extension as it ships in Cadence 0.13.0: what it reads from your Linear account, how signing in passes through our server, where the sign-in is kept and how to disconnect.
 
 **What changed on 15.12.2026:** this version adds the Calendar, Location and Apple Health extensions as they ship in Cadence 0.12.0 (Location now reads your position once when you log an hour, While Using the App only; Apple Health reads the listed types; location and Health history are excluded from backups); pictures in notes, their encryption and their place in your export and in account deletion; using Cadence without an account; sign-in with an emailed code and with Google; usage analytics through PostHog described as they run; crash reports through Sentry; and an export that is created on your iPhone and includes your pictures.
 

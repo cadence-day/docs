@@ -86,13 +86,13 @@ We're here to support you:
 Connect with other Cadence users:
 
 - **Discord**: [Join the Cadence Community](https://discord.gg/cW9gCRA6Kn)
-- **Instagram**: [@cadencedotday](https://instagram.com/cadencedotday)
-- **X (Twitter)**: [@cadencedotday](https://x.com/cadencedotday)
+- **Instagram**: [@cadence_times](https://instagram.com/cadence_times)
+- **X (Twitter)**: [@cadence_times](https://x.com/cadence_times)
 - **GitHub**: [cadence-day-dev](https://github.com/cadence-day-dev)
 
 ## About Cadence
 
-Cadence is built with ❤️ in **Berlin · Copenhagen · New York**
+Cadence is built with ❤️ in **Berlin · Copenhagen · Singapore · New York**
 
 We believe that understanding how you spend your time is the first step to living with intention. Cadence helps you see your patterns, celebrate your rhythms, and make mindful choices about how you want to live.
 
