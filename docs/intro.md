@@ -72,7 +72,7 @@ Your data lives on your iPhone first. Activity names and notes are end-to-end en
 - [Notes](/docs/features/note-taking) - Adding context to an hour
 - [Modules & Moments](/docs/features/trackers) - Tracking beyond activities
 - [Analytics](/docs/features/analytics) - Charts of your time
-- [Location & Apple Health](/docs/features/extensions) - Optional extensions
+- [Extensions](/docs/features/extensions) - Calendar, Apple Health, Location, Strava, Linear, GitHub and Spotify
 - [Privacy & Security](/docs/features/privacy-security) - Storage, encryption and your controls
 
 ## Need Help?
