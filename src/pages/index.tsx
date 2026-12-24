@@ -1,43 +1,42 @@
-import { Analytics } from "@vercel/analytics/react";
+import Link from "@docusaurus/Link";
+import Translate from "@docusaurus/Translate";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import Heading from "@theme/Heading";
 import Layout from "@theme/Layout";
-import clsx from "clsx";
+import { Analytics } from "@vercel/analytics/react";
 import type { ReactNode } from "react";
-
+import Mark from "../components/Mark";
+import SearchField from "../components/SearchField";
+import SectionIndex from "../components/SectionIndex";
 import styles from "./index.module.css";
 
-function HomepageHeader() {
+export default function Home(): ReactNode {
   const { siteConfig } = useDocusaurusContext();
   return (
-    <>
+    <Layout title={siteConfig.title} description={siteConfig.tagline}>
       <Analytics />
-      <header className={clsx("hero", styles.heroBanner)}>
-        <div className="container">
-          <Heading as="h1" className="hero__title">
-            CADENCE DOCS
-          </Heading>
-          <p className="hero__subtitle">{siteConfig.tagline}</p>
-          <div className={styles.heroImage}>
-            <img
-              src="/img/docs-homepage.png"
-              alt="Cadence Logo"
-              className={styles.heroLogo}
-            />
+      <main className={styles.page}>
+        <header className={styles.hero}>
+          <div className={styles.lead}>
+            <Heading as="h1" className={styles.title}>
+              {siteConfig.title}
+            </Heading>
+            <p className={styles.tagline}>{siteConfig.tagline}</p>
+            <div className={styles.actions}>
+              <SearchField />
+              <Link to="/docs/intro" className={styles.start}>
+                <Translate id="home.start" description="Link to the welcome page">
+                  Getting Started
+                </Translate>
+              </Link>
+            </div>
           </div>
-        </div>
-      </header>
-    </>
-  );
-}
-
-export default function Home(): ReactNode {
-  return (
-    <Layout
-      title="Cadence Docs"
-      description="Track your time, understand your rhythms, live intentionally"
-    >
-      <HomepageHeader />
+          <div className={styles.mark}>
+            <Mark height={168} />
+          </div>
+        </header>
+        <SectionIndex />
+      </main>
     </Layout>
   );
 }
