@@ -25,7 +25,7 @@ Cadence is an iPhone app for seeing how you spend your time, one hour at a time:
 
 Get Cadence for iPhone:
 
-📱 [Download on the App Store](https://apps.apple.com/app/cadence-day/id6745115112)
+📱 [Download on the App Store](https://apps.apple.com/app/cadence-hourly-life-tracker/id6763489182)
 
 ### 2. Log Your First Hours
 
@@ -98,4 +98,4 @@ We believe that understanding how you spend your time is the first step to livin
 
 ---
 
-Ready to get started? [Download the app](https://apps.apple.com/app/cadence-day/id6745115112) or explore the [FAQ](/docs/faq/general) to learn more.
+Ready to get started? [Download the app](https://apps.apple.com/app/cadence-hourly-life-tracker/id6763489182) or explore the [FAQ](/docs/faq/general) to learn more.
