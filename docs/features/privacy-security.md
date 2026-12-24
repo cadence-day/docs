@@ -72,7 +72,7 @@ We don't sell your data, show ads, or track you across other apps.
 ## Your controls
 
 - **Cloud sync**: on or off, any time (Settings → General).
-- **Calendar, Location and Health**: turn them off (Settings → Extensions). You can delete location and Health history there too.
+- **Calendar, Location and Apple Health**: turn them off (Settings → Extensions). You can delete location and Health history there too.
 - **Linear**: disconnect it (Settings → Extensions → Linear). Do this before you delete the app, which alone may not remove the Linear sign-in.
 - **Export**: **Export all data** (Settings → General) saves your activities, hours, notes and trackers from your iPhone as a file (a ZIP if your notes have pictures). **Export all extension data** (Settings → Extensions) saves your location and Health history to a passphrase-protected file.
 - **Delete your account**: Settings → Account → **Delete account**. Your sign-in is removed immediately and the data in your Cadence account is permanently deleted 7 days later. This can't be undone. Data on your iPhone is removed when you delete the app.

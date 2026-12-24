@@ -90,7 +90,7 @@ Extensions add information next to the hours you log. Each one does nothing unti
 - **It never writes anything to Apple Health.** iOS requires the App to include a description for writing to Health because the App holds the HealthKit entitlement, but the App does not use it.
 - **Health data is stored only on your iPhone**, in the database that is excluded from backups. It is **never uploaded** to our servers and is not part of Cloud sync.
 - Health data is **not used for advertising, marketing or data mining, not sold, not shared with any third party**, and not used for any purpose other than showing it to you in the App.
-- **Settings > Extensions > Health > Delete health history** deletes it. You can also withdraw access at any time in the Health app (Sharing > Apps > Cadence). Health readings are kept until you delete them or delete the App.
+- **Settings > Extensions > Apple Health > Delete health history** deletes it. You can also withdraw access at any time in the Health app (Sharing > Apps > Cadence). Health readings are kept until you delete them or delete the App.
 
 #### Linear
 
@@ -187,7 +187,7 @@ You can:
 
 - **See and correct** your data in the App at any time.
 - **Keep your data on your iPhone** by leaving Cloud sync off, or stop syncing at any time.
-- **Turn off Calendar, Location or Health** in Settings > Extensions, and withdraw permission in iOS Settings or the Health app.
+- **Turn off Calendar, Location or Apple Health** in Settings > Extensions, and withdraw permission in iOS Settings or the Health app.
 - **Disconnect Linear** in Settings > Extensions > Linear, or remove Cadence's access in your Linear account.
 - **Delete** individual entries and pictures, your location history or your health history in the App.
 - **Export** your data:
