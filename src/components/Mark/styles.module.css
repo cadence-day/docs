@@ -1,0 +1,27 @@
+.mark {
+  position: relative;
+  flex: none;
+  /* The order of the bars is the logo: it doesn't flip in right-to-left text */
+  direction: ltr;
+}
+
+/* The website's rise, once. Its endless breathing is left out: nothing should
+   keep moving next to a search field and a list of links. */
+.mark span {
+  position: absolute;
+  animation: rise 0.9s var(--ease) backwards;
+}
+
+@keyframes rise {
+  0% {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+  65% {
+    transform: scaleY(1.08);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}

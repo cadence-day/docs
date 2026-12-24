@@ -41,4 +41,4 @@ Once these patterns bacome available as a tool of reflection, we can make small 
 For us, it's all about balance: learning to orchestrate a life where every part: family, rest, work, care get the time it deserves.
 For us, it's about a tool that helps us feel more agency over our lives.
 
-[Download on the App Store](https://apps.apple.com/app/cadence-day/id6745115112)
+[Download on the App Store](https://apps.apple.com/app/cadence-hourly-life-tracker/id6763489182)

@@ -34,7 +34,7 @@ The documentation will be regularly updated as we add new features and improve e
 
 ## Get Started
 
-Explore the [documentation](/docs/intro) today to enhance your Cadence experience. If you haven't downloaded the app yet, get it on the [App Store](https://apps.apple.com/app/cadence-day/id6745115112).
+Explore the [documentation](/docs/intro) today to enhance your Cadence experience. If you haven't downloaded the app yet, get it on the [App Store](https://apps.apple.com/app/cadence-hourly-life-tracker/id6763489182).
 
 Have suggestions for topics we should cover? Let us know at [admin@cadence.day](mailto:admin@cadence.day).
 

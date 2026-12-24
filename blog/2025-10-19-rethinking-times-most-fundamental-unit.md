@@ -32,4 +32,4 @@ Our mission is to create a system that allows the individual to tap into Kairos 
 
 We invite you to try Cadence for yourself and discover your own temporal patterns and rhythms.
 
-[Download on the App Store](https://apps.apple.com/app/cadence-day/id6745115112)
+[Download on the App Store](https://apps.apple.com/app/cadence-hourly-life-tracker/id6763489182)
