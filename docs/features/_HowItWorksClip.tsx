@@ -4,7 +4,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import useIsBrowser from '@docusaurus/useIsBrowser';
 
 type Props = {
-  scene: 'log' | 'analytics' | 'week' | 'moments' | 'modules';
+  scene: 'log' | 'analytics' | 'week' | 'moments' | 'modules' | 'extensions';
   label: string;
   children: React.ReactNode;
 };
