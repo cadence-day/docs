@@ -2,6 +2,8 @@ import HowItWorksClip from './_HowItWorksClip';
 
 # Extensions
 
+[Open Extensions in Cadence](https://app.cadence.day/settings/extensions) ([how these links work](../intro.md#open-cadence))
+
 <HowItWorksClip scene="extensions" label="How it works: opening Extensions in Settings, turning on Calendar and seeing its events on an hour">
   Turn on an extension in Settings, then tap an hour to see what it adds.
 </HowItWorksClip>

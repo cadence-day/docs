@@ -1,5 +1,7 @@
 # Modules & Moments
 
+[Open Modules in Cadence](https://app.cadence.day/settings/modules) · [Open Profile in Cadence](https://app.cadence.day/profile) ([how these links work](../intro.md#open-cadence))
+
 import HowItWorksClip from './_HowItWorksClip';
 
 Activities tell you what each hour was for. Modules and moments let you track the rest. Both need an account: they aren't available if you [use Cadence without one](/docs/features/guest-mode).

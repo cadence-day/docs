@@ -1,5 +1,7 @@
 # Analytics
 
+[Open Analytics in Cadence](https://app.cadence.day/analytics) ([how these links work](../intro.md#open-cadence))
+
 import HowItWorksClip from './_HowItWorksClip';
 
 The **Analytics** tab turns your logged hours into charts, so you can see where your time goes and how it changes.
