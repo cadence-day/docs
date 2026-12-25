@@ -47,9 +47,19 @@ A new device can't read your encrypted names and notes until you link it:
 
 If you skip linking (**Continue without linking**), encrypted names and notes from your other devices may show as "Unable to decrypt" on the new device until you link it.
 
-## Location and Health
+## Extensions
 
-Both are optional, **stay on your iPhone, and are never uploaded**. Cadence reads the Apple Health data you allow, for example heart rate, steps and sleep, and never writes to it. See [Location & Apple Health](/docs/features/extensions).
+Extensions are optional and need an account.
+
+**Calendar, Location and Apple Health** read data on your iPhone. What they read **stays on your iPhone and is never uploaded**.
+
+- **Calendar** shows your iPhone's calendar events next to your hours. Cadence does not save or change them.
+- **Location** saves where you were when you log an hour.
+- **Apple Health**: Cadence can read heart rate, resting heart rate, heart rate variability, steps, walking and running distance, cycling distance, flights climbed, exercise minutes, stand hours, active energy, sleep, workouts and mindful minutes. You choose which in the iOS permission sheet. It never writes to Apple Health.
+
+**Linear** connects your Linear account, read only, and shows the issues assigned to you that you started or completed in an hour. Your iPhone asks Linear directly; signing in passes through a Cadence server, which does not store the sign-in.
+
+The [Privacy Policy](/docs/legal/privacy) has the details. See also [Location & Apple Health](/docs/features/extensions).
 
 ## Analytics and diagnostics
 
@@ -62,8 +72,9 @@ We don't sell your data, show ads, or track you across other apps.
 ## Your controls
 
 - **Cloud sync**: on or off, any time (Settings → General).
-- **Location and Health**: turn off or delete their history (Settings → Extensions).
-- **Export**: **Export all data** (Settings → General) downloads what's in your Cadence account as JSON. **Export all extension data** (Settings → Extensions) saves your location and Health history to a passphrase-protected file.
+- **Calendar, Location and Apple Health**: turn them off (Settings → Extensions). You can delete location and Health history there too.
+- **Linear**: disconnect it (Settings → Extensions → Linear). Do this before you delete the app, which alone may not remove the Linear sign-in.
+- **Export**: **Export all data** (Settings → General) saves your activities, hours, notes and trackers from your iPhone as a file (a ZIP if your notes have pictures). **Export all extension data** (Settings → Extensions) saves your location and Health history to a passphrase-protected file.
 - **Delete your account**: Settings → Account → **Delete account**. Your sign-in is removed immediately and the data in your Cadence account is permanently deleted 7 days later. This can't be undone. Data on your iPhone is removed when you delete the app.
 
 ## Reporting a security issue
