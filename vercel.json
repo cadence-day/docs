@@ -10,6 +10,48 @@
     "silent": false,
     "autoJobCancelation": true
   },
+  "redirects": [
+    {
+      "source": "/blog/why-the-week-matters{/}?",
+      "destination": "https://cadence.day/journal/why-the-week-matters",
+      "permanent": true
+    },
+    {
+      "source": "/blog/finding-cadence{/}?",
+      "destination": "https://cadence.day/journal/finding-cadence",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agency-and-time{/}?",
+      "destination": "https://cadence.day/journal/agency-through-action-in-time",
+      "permanent": true
+    },
+    {
+      "source": "/blog/future-of-work{/}?",
+      "destination": "https://cadence.day/journal/the-future-of-work-is-personal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/intuitive%20opportunity{/}?",
+      "destination": "https://cadence.day/journal/intuitive-opportunity",
+      "permanent": true
+    },
+    {
+      "source": "/blog/intuitive opportunity{/}?",
+      "destination": "https://cadence.day/journal/intuitive-opportunity",
+      "permanent": true
+    },
+    {
+      "source": "/blog{/}?",
+      "destination": "https://cadence.day/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:path*{/}?",
+      "destination": "https://cadence.day/journal",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/(.*)",

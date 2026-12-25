@@ -4,6 +4,9 @@ import codeTheme from "./src/prismTheme";
 
 // The website's own links (cadence-day/landing lib/site.ts)
 const WEBSITE = "https://cadence.day";
+const JOURNAL = `${WEBSITE}/journal`;
+// Opens the iPhone app when it is installed, the web app otherwise
+const WEB_APP = "https://app.cadence.day";
 const APP_STORE =
   "https://apps.apple.com/app/cadence-hourly-life-tracker/id6763489182";
 const DISCORD = "https://discord.gg/cW9gCRA6Kn";
@@ -38,16 +41,7 @@ const config: Config = {
           routeBasePath: "docs",
           editUrl: "https://github.com/cadence-day/docs/edit/main/",
         },
-        blog: {
-          showReadingTime: true,
-          feedOptions: {
-            type: ["rss", "atom"],
-            xslt: true,
-          },
-          editUrl: "https://github.com/cadence-day/docs/edit/main/",
-          onInlineAuthors: "throw",
-          onUntruncatedBlogPosts: "warn",
-        },
+        blog: false,
         theme: {
           customCss: "./src/css/custom.css",
         },
@@ -123,9 +117,10 @@ const config: Config = {
           label: "Developers",
         },
         {
-          to: "/blog",
-          label: "Blog",
+          href: JOURNAL,
+          label: "Journal",
           position: "left",
+          target: "_self",
         },
         {
           href: "https://github.com/cadence-day-dev",
@@ -135,6 +130,12 @@ const config: Config = {
         {
           type: "search",
           position: "right",
+        },
+        {
+          href: WEB_APP,
+          label: "Open Cadence",
+          position: "right",
+          target: "_self",
         },
         {
           href: APP_STORE,
@@ -161,8 +162,9 @@ const config: Config = {
           title: "Cadence",
           items: [
             { label: "Website", href: WEBSITE },
-            { label: "Journal", href: `${WEBSITE}/journal` },
+            { label: "Journal", href: JOURNAL },
             { label: "Support", href: `${WEBSITE}/support` },
+            { label: "Open Cadence", href: WEB_APP },
             { label: "Download App", href: APP_STORE },
           ],
         },

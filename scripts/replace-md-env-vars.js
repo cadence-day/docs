@@ -32,7 +32,6 @@ const envVars = Object.keys(process.env);
 
 // Directory to search for markdown files
 const docsDir = path.resolve(__dirname, "../docs");
-const blogDir = path.resolve(__dirname, "../blog");
 
 function getAllMarkdownFiles(dir) {
   let results = [];
@@ -68,10 +67,7 @@ function replaceEnvVarsInFile(filePath) {
 }
 
 function main() {
-  const mdFiles = [
-    ...getAllMarkdownFiles(docsDir),
-    ...getAllMarkdownFiles(blogDir),
-  ];
+  const mdFiles = getAllMarkdownFiles(docsDir);
   mdFiles.forEach(replaceEnvVarsInFile);
   console.log("Environment variable replacement complete.");
 }

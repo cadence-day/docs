@@ -374,6 +374,15 @@ a {
   }
 }
 
+/* A narrow desktop bar has no room for both the links and a wide search field,
+   so search is its icon there, or the first link runs into the wordmark */
+@media (min-width: 997px) and (max-width: 1199px) {
+  .navbar .DocSearch-Button-Keys,
+  .navbar .DocSearch-Button-Placeholder {
+    display: none;
+  }
+}
+
 /* Phone menu */
 .navbar-sidebar {
   background: var(--bg-app);
@@ -1108,111 +1117,8 @@ a.card:hover {
   text-underline-offset: 3px;
 }
 
-/* ---- Blog --------------------------------------------------------------- */
+/* ---- Tags --------------------------------------------------------------- */
 
-/* Archive, tag and author pages open with the theme's coloured banner */
-.hero,
-.hero--primary {
-  --ifm-hero-background-color: transparent;
-  --ifm-hero-text-color: var(--text-body);
-  padding-block: clamp(40px, 6vw, 72px) 0;
-  background: none;
-  color: var(--text-body);
-}
-.hero h1,
-.hero__title,
-.blog-wrapper h1 {
-  font-size: var(--size-title);
-  letter-spacing: var(--track-hero);
-  line-height: 1.05;
-}
-.blog-wrapper article > footer a[href]:not(.tag) b {
-  color: var(--text-header);
-  text-decoration: underline;
-  text-decoration-color: var(--accent);
-  text-underline-offset: 4px;
-}
-
-.blog-wrapper main {
-  --ifm-h2-font-size: var(--size-title);
-}
-.blog-wrapper .container.margin-vert--lg {
-  padding-block: 32px 72px;
-}
-.blog-wrapper article {
-  max-width: var(--measure);
-}
-.blog-wrapper article > header :is(h1, h2) {
-  font-size: var(--size-title);
-  letter-spacing: var(--track-hero);
-  line-height: 1.05;
-  text-wrap: balance;
-}
-.blog-wrapper article > header a:hover {
-  color: var(--text-header);
-}
-.blog-wrapper article > header time,
-.blog-wrapper article > header [class*="container_"] {
-  color: var(--text-quiet);
-  font-size: var(--size-ui);
-}
-.blog-wrapper article.margin-bottom--xl {
-  padding-bottom: 56px;
-  border-bottom: 1px solid var(--border-subtle);
-}
-.avatar {
-  --ifm-avatar-photo-size: 44px;
-}
-.avatar__name {
-  line-height: 1.4;
-  font-family: var(--font-display);
-  font-size: 17px;
-  font-weight: 400;
-}
-.avatar__subtitle,
-.avatar small {
-  line-height: 1.5;
-  color: var(--text-quiet);
-}
-[class*="authorSocials"] {
-  height: 24px;
-}
-[class*="authorSocialLink"] {
-  margin-inline: 0;
-  width: 24px;
-  height: 24px;
-  padding: 4px;
-}
-[class*="authorSocialLink"]:first-child {
-  margin-inline-start: -4px;
-}
-[class*="sidebarItemTitle"] {
-  color: var(--text-quiet);
-  font-size: var(--size-eyebrow) !important;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-.blog-wrapper aside nav :is(h3, [role="group"] > h3) {
-  font-family: var(--font-text);
-  font-size: var(--size-ui);
-  font-weight: 500;
-}
-[class*="sidebarItemLink"] {
-  display: block;
-  padding-block: 6px;
-  color: var(--text-body);
-  font-size: var(--size-ui);
-}
-[class*="sidebarItemLink"]:hover {
-  color: var(--text-header);
-}
-[class*="sidebarItemLinkActive"] {
-  color: var(--text-header) !important;
-  text-decoration: underline;
-  text-decoration-color: var(--accent);
-  text-underline-offset: 4px;
-}
 .tag,
 [class*="tagRegular"] {
   padding: 6px 12px;
@@ -1222,10 +1128,6 @@ a.card:hover {
   color: var(--text-body);
   font-size: var(--size-small);
 }
-.pagination-nav--blog {
-  max-width: var(--measure);
-}
-
 /* ---- Buttons ------------------------------------------------------------ */
 
 .button {
@@ -1428,9 +1330,7 @@ mark,
 /* ---- Phones ------------------------------------------------------------- */
 
 @media (max-width: 996px) {
-  .docs-doc-page main > .container,
-  .blog-wrapper main .container,
-  .blog-wrapper .container.margin-vert--lg {
+  .docs-doc-page main > .container {
     padding-inline: var(--gutter);
   }
   .docs-doc-page main > .container > .row {
