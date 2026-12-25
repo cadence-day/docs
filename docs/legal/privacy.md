@@ -15,6 +15,8 @@ Cadence ("we", "our", or "us") is committed to protecting your privacy. This Pri
 - **Activity names, note text and pictures in notes are encrypted on your device** before they are saved or uploaded. Other data, such as the times you log, is not end-to-end encrypted.
 - **Calendar, Location and Apple Health are optional extensions.** What they read stays on your iPhone and is **never uploaded** to us.
 - **You can connect GitHub, Linear, Spotify or Strava, if you want to.** Your iPhone then reads from your account there directly. Cadence can't change anything in it, and what it reads is **shown to you, never stored, and never sent to us**.
+- **If you subscribe to Cadence Pro**, Apple takes the payment. We never receive your card details. RevenueCat tells the App whether your subscription is active.
+- **Our support can see a limited view of your account only if you allow it**, for a limited time, and never your activity names or notes.
 - We use a small number of service providers (listed below). We do not sell your data, use it for advertising, or track you across other apps and websites.
 
 ## Where your data is stored
@@ -46,7 +48,8 @@ Even in local mode, the App uses our servers for:
 - signing in and managing your account (through Clerk, see below);
 - your encryption **public keys**, which other devices you link need in order to read your encrypted data (private keys never leave your devices);
 - linking a new device to your encryption keys (we cannot read the keys);
-- account deletion requests.
+- account deletion requests;
+- from version 0.14.0, your Cadence Pro status, and support access or a support report if you allow or send one (see below).
 
 ## Information we collect
 
@@ -63,6 +66,29 @@ When you create an account, our authentication provider Clerk processes your ema
 - **Trackers and tracker entries**, including modules (for example mood or energy) and moments (for example a film title, rating and what you wrote about it): **not** end-to-end encrypted.
 
 This content stays on your iPhone unless Cloud sync is on (or you use the web app, which reads it from your account).
+
+### Cadence Pro subscription
+
+This applies from version 0.14.0 of the App.
+
+- **Apple** sells the subscription and takes the payment, under your agreement with Apple. We do not receive your card or bank details.
+- **RevenueCat** checks the purchase with Apple and tells the App and our servers whether Cadence Pro is active. It receives your **Cadence account identifier** and your **purchase information** from Apple: the product, price, currency and App Store country, the dates of purchase, renewal, expiry, cancellation or refund, and whether you are in a free trial. As with any internet connection, it also receives your IP address and technical details such as the App and operating system versions. When you are signed in without an active subscription, the App still asks RevenueCat whether there is a purchase, so RevenueCat receives your account identifier then too.
+- We do **not** send RevenueCat your name, your email address or anything you record in Cadence, and we don't use it for advertising.
+- **On our servers** we keep, with your account identifier, the state of your subscription: the product, the store, whether it is active, a trial, renewing or cancelled, the related dates, and the link for managing it. We also keep the messages RevenueCat sends us about changes to it. They don't include the price.
+- If you use the App without an account, you can't subscribe, and the App doesn't contact RevenueCat.
+
+### Support access and support reports (optional)
+
+This applies from version 0.14.0 of the App, and only if you have an account. It is there so that we can help you with a problem.
+
+**Support access.** Our support can ask to view your account, with a reason such as sync or missing names. The request appears in the App. **Nothing is shown to support unless you allow it.**
+
+- **How long:** 1 hour. You can extend it to 4 or 24 hours, counted from when you allowed it, and you can stop it at any time in **Settings > Help > Support access**. After that, support has to ask again.
+- **What support can see**, from the data in your Cadence account: your activities' colors, icons, order and status; the times you logged in the last 14 days and which activity they belong to; whether each activity name is encrypted, unencrypted or empty; and technical details, such as how many notes, module entries and linked devices you have, which built-in modules you use, whether you have Cadence Pro, and when data last arrived. If you sent a support report, they can see that too.
+- **What support can't see:** activity names, note text, pictures, what you entered in modules and moments, the names of modules you made, and your encryption keys. The view is **read-only**: support can't change anything.
+- **What you can check:** the App lists past requests and each time support opened something.
+
+**Support reports.** You can send a report yourself in **Settings > Help**. The App shows you the whole report before you send it. It contains the App version, operating system, language and time zone, the state of Cloud sync, whether this device holds encryption keys, whether each activity name was visible, blank or unreadable (never the name), and recent error messages. The App removes activity names from error messages, but please read them before you send. Sending the report lets support open it, without a separate request.
 
 ### Extensions: Calendar, Location and Apple Health (optional)
 
@@ -137,6 +163,8 @@ We use your information to:
 
 - provide the App and your account, including sign-in, Cloud sync, the web app and device linking;
 - show your activities, time, notes, pictures, trackers, insights and, if you turn them on, your calendar events, map, Health readings and information from the services you connect;
+- provide Cadence Pro if you subscribe, and apply the limits of the free plan;
+- help you when you ask support, with the access you allow or the report you send;
 - find and fix problems, and improve the App.
 
 We do not sell, rent or share your personal data for advertising or marketing, and we do not track you across other companies' apps or websites. We may disclose data only when legally required (for example, to comply with a valid court order).
@@ -145,10 +173,11 @@ We do not sell, rent or share your personal data for advertising or marketing, a
 
 Under the EU General Data Protection Regulation (GDPR), we rely on these legal bases:
 
-- **To provide the service you signed up for (performance of a contract):** your account and sign-in, encryption keys and device linking, Cloud sync, pictures in notes and the web app, data export, and account deletion.
+- **To provide the service you signed up for (performance of a contract):** your account and sign-in, encryption keys and device linking, Cloud sync, pictures in notes and the web app, Cadence Pro and its subscription status, data export, and account deletion.
 - **Our legitimate interest in keeping Cadence working and improving it:** crash reports and diagnostics (Sentry), product analytics (PostHog) and performance measurements (Expo). These never include the content you record.
 - **Your consent:** Calendar, Location and Apple Health. You turn them on yourself, iOS asks for your permission, and you can withdraw it at any time in Settings > Extensions, iOS Settings or the Health app. Withdrawing doesn't affect what was recorded before; use the delete options to remove it.
 - **Your consent, also for connected services:** GitHub, Linear, Spotify and Strava. You connect each one yourself and can disconnect it at any time in Settings > Extensions.
+- **Your consent, for support access and support reports:** you allow each request, or send each report, yourself. You can stop support access at any time in Settings > Help > Support access.
 - **Legal obligations:** where we must keep or disclose information by law.
 
 ## Service providers
@@ -156,18 +185,19 @@ Under the EU General Data Protection Regulation (GDPR), we rely on these legal b
 We rely on the following providers to run Cadence. Each processes data only to provide its service to us, under its own privacy policy:
 
 - **Clerk**: sign-in and account management (email, name, username, profile photo, Apple or Google account identifier, account settings). [Clerk Privacy Policy](https://clerk.com/privacy)
-- **Supabase**: our database, file storage and server functions (your account's synced data and encrypted pictures when Cloud sync is on, encryption public keys, account deletion). [Supabase Privacy Policy](https://supabase.com/privacy)
+- **Supabase**: our database, file storage and server functions (your account's synced data and encrypted pictures when Cloud sync is on, encryption public keys, Cadence Pro status, support access and reports, account deletion). [Supabase Privacy Policy](https://supabase.com/privacy)
 - **PostHog**: product analytics, as described above, in its EU cloud. [PostHog Privacy Policy](https://posthog.com/privacy)
 - **Sentry**: crash reports and diagnostics, as described above. [Sentry Privacy Policy](https://sentry.io/privacy/)
 - **Expo**: app updates and performance measurements, as described above. [Expo Privacy Policy](https://expo.dev/privacy)
-- **Apple**: the App Store, Sign in with Apple, Calendar, Apple Health, Apple Maps and iCloud Backup, under your agreement with Apple.
+- **RevenueCat** (from version 0.14.0): subscription status, as described above (account identifier and purchase information). [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy)
+- **Apple**: the App Store and In-App Purchase, Sign in with Apple, Calendar, Apple Health, Apple Maps and iCloud Backup, under your agreement with Apple.
 - **Google**: Sign in with Google, if you use it, under your agreement with Google.
 
 **GitHub, Linear, Spotify and Strava** are not our service providers. If you connect one, your iPhone reads from your account there, under your own agreement with that service. We send them nothing you record in Cadence. Our server function for signing in to GitHub and Linear runs at Supabase.
 
 ## International data transfers
 
-We aim to have your data processed in the European Union, which is our main market. For example, our product analytics are stored in PostHog's EU cloud in Frankfurt, Germany. Some of our providers are based in, or use infrastructure in, other countries. Clerk, Sentry and Expo, for instance, are United States companies. We also serve users in the United States and in Asia (Singapore), so your data may also be processed there.
+We aim to have your data processed in the European Union, which is our main market. For example, our product analytics are stored in PostHog's EU cloud in Frankfurt, Germany. Some of our providers are based in, or use infrastructure in, other countries. Clerk, Sentry, Expo and RevenueCat, for instance, are United States companies. We also serve users in the United States and in Asia (Singapore), so your data may also be processed there.
 
 Where personal data from the EU is transferred outside the EU, our providers state in their own public documentation that they protect the transfer as follows:
 
@@ -175,6 +205,7 @@ Where personal data from the EU is transferred outside the EU, our providers sta
 - **Supabase**: EU Standard Contractual Clauses ([Supabase DPA](https://supabase.com/legal/dpa)).
 - **Sentry**: the EU-U.S. Data Privacy Framework, with EU Standard Contractual Clauses as a fallback ([Sentry DPA](https://sentry.io/legal/dpa/)).
 - **Expo**: the EU-U.S. Data Privacy Framework, and Standard Contractual Clauses or other appropriate mechanisms where required ([Expo Privacy Policy](https://expo.dev/privacy)).
+- **RevenueCat**: EU Standard Contractual Clauses ([RevenueCat DPA](https://www.revenuecat.com/dpa)).
 - **PostHog**: data is stored in its EU cloud ([PostHog GDPR guide](https://posthog.com/docs/privacy/gdpr-compliance)).
 
 If you connect GitHub, Linear, Spotify or Strava, your iPhone contacts that service directly. It may process the request outside the EU, for example in the United States, under its own privacy policy.
@@ -217,6 +248,8 @@ You can delete your account in the App: **Settings > Account > Delete account** 
 3. The rest of the data stored in your Cadence account is **scheduled for permanent deletion 7 days later**.
 4. The App signs you out.
 
+The data deleted after 7 days includes your subscription status and any support requests, views and reports. We also ask RevenueCat to delete its record of you. **Deleting your account does not cancel a Cadence Pro subscription**: cancel it in your Apple Account settings, or Apple will continue to charge you. Apple keeps its own record of your purchases.
+
 Account deletion cannot be undone from the App. Data stored only on your iPhone (including location and Health history) is not on our servers; to remove it from your iPhone, delete the App. Copies in your own iPhone backups are managed by Apple under your Apple account. Without an account, **Settings > Delete data on this iPhone** removes your data from the App.
 
 ## Data retention
@@ -225,6 +258,8 @@ Account deletion cannot be undone from the App. Data stored only on your iPhone 
 - **Data in your Cadence account** is kept while your account exists, and is deleted as described under Account deletion. A picture you delete in the App is removed from storage when the deletion reaches our servers.
 - **Calendar events** and what the App reads from **GitHub, Linear, Spotify and Strava** are not stored by the App at all.
 - **Your sign-ins to connected services** stay in your iPhone's Keychain until you disconnect, sign out or delete your account. If you delete the App without doing so, iOS may keep them on the iPhone; the App deletes them the first time it uses a connected service after you install it again.
+- **Your subscription status** is kept while your account exists. The messages we receive from RevenueCat are deleted after 90 days.
+- **Support reports** are deleted after 30 days. **Support requests, and the list of what support opened,** are deleted after 12 months.
 - **Analytics, crash reports and performance data** are kept by PostHog, Sentry and Expo for the retention period set for our account with each provider, and then deleted.
 - We may keep information longer where the law requires it.
 
@@ -240,10 +275,12 @@ This Privacy Policy is governed by the laws of Germany. All disputes shall be su
 
 We update this policy when the App changes how it handles data. The "Last updated" date at the top shows when it last changed. When a change is significant (for example, a new kind of data or a new service provider), we will tell you in the App or by email before it takes effect. Earlier versions are available on request at [admin@cadence.day](mailto:admin@cadence.day).
 
-**What changed on 25.12.2026:** this version adds GitHub, Spotify and Strava, which you can connect from the next version of the App, and says more about Linear: what it reads, how signing in works, and what each service learns. What the App reads from these services is shown to you, never stored, and never sent to us. Connecting them is optional.
+**What changed on 25.12.2026, for version 0.14.0:** this version adds the Cadence Pro subscription, with RevenueCat as a new service provider and what it receives; support access, which you allow for a limited time; and support reports, which you send yourself. None of this applies in earlier versions of the App.
+
+**What also changed on 25.12.2026:** this version adds GitHub, Spotify and Strava, which you can connect from the next version of the App, and says more about Linear: what it reads, how signing in works, and what each service learns. What the App reads from these services is shown to you, never stored, and never sent to us. Connecting them is optional.
 
 **What changed on 15.12.2026:** this version adds the Calendar, Location and Apple Health extensions as they ship in Cadence 0.12.0 (Location now reads your position once when you log an hour, While Using the App only; Apple Health reads the listed types; location and Health history are excluded from backups); pictures in notes, their encryption and their place in your export and in account deletion; using Cadence without an account; sign-in with an emailed code and with Google; usage analytics through PostHog described as they run; crash reports through Sentry; and an export that is created on your iPhone and includes your pictures.
 
-**What changed on 14.11.2026:** this version describes local storage and Cloud sync, Location and Apple Health, camera and photo access, PostHog, Sentry and Expo, which data is end-to-end encrypted, account deletion, the legal bases we rely on and international data transfers; and removes RevenueCat, which the App does not use.
+**What changed on 14.11.2026:** this version describes local storage and Cloud sync, Location and Apple Health, camera and photo access, PostHog, Sentry and Expo, which data is end-to-end encrypted, account deletion, the legal bases we rely on and international data transfers; and removes RevenueCat, which the App did not use at that time.
 
 </div>
