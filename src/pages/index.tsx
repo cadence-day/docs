@@ -29,6 +29,11 @@ export default function Home(): ReactNode {
                   Getting Started
                 </Translate>
               </Link>
+              <Link href="https://app.cadence.day" target="_self" className={styles.start}>
+                <Translate id="home.open" description="Link to the web app">
+                  Open Cadence
+                </Translate>
+              </Link>
             </div>
           </div>
           <div className={styles.mark}>

@@ -14,7 +14,6 @@ const envVars = [
 
 // Directory to search for markdown files
 const docsDir = path.resolve(__dirname, "../docs");
-const blogDir = path.resolve(__dirname, "../blog");
 
 function getAllMarkdownFiles(dir) {
   let results = [];
@@ -54,10 +53,7 @@ function restoreEnvVarsInFile(filePath) {
 }
 
 function main() {
-  const mdFiles = [
-    ...getAllMarkdownFiles(docsDir),
-    ...getAllMarkdownFiles(blogDir),
-  ];
+  const mdFiles = getAllMarkdownFiles(docsDir);
   mdFiles.forEach(restoreEnvVarsInFile);
   console.log("Environment variable restoration complete.");
 }
