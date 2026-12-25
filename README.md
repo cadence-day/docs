@@ -1,41 +1,25 @@
-# Website
+# Cadence Docs
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+The public documentation site for [Cadence](https://cadence.day): user guides, FAQ, legal pages, and the guide to building a Cadence extension. Built with [Docusaurus](https://docusaurus.io/).
 
-## Installation
+The extensions SDK itself lives in [`cadence-day/extensions`](https://github.com/cadence-day/extensions).
 
-```bash
-yarn
-```
-
-## Local Development
+## Local development
 
 ```bash
-yarn start
+npm ci
+npm start
 ```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
 
 ## Build
 
 ```bash
-yarn build
+VERCEL_ENV=preview npm run build   # stand-in values for the page placeholders
+npm run restore-md                 # puts the placeholders back; run it after every build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+`npm run build` writes values into the markdown files before building. Always run `npm run restore-md` afterwards, and never commit a substituted value.
 
-## Deployment
+## Contributing
 
-Using SSH:
-
-```bash
-USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+Corrections are welcome as pull requests against `main`. Every pull request gets a preview build.

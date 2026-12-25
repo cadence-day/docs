@@ -47,19 +47,19 @@ const sidebars: SidebarsConfig = {
       ],
     },
   ],
-  // Developers sidebar - API docs (work in progress)
+  // Developers sidebar - building extensions
   developersSidebar: [
     {
       type: "category",
       label: "Developers",
       items: [
         "developers/getting-started",
-        "developers/error-handling",
         {
           type: "category",
           label: "Build an extension",
           items: [
             "developers/extensions/overview",
+            "developers/extensions/create-cadence-extension",
             "developers/extensions/quick-start",
             "developers/extensions/manifest",
             "developers/extensions/primitives",
@@ -67,7 +67,6 @@ const sidebars: SidebarsConfig = {
             "developers/extensions/contributing-and-release",
           ],
         },
-        // Add more API docs here as they are completed
       ],
     },
   ],
