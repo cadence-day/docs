@@ -115,7 +115,7 @@ The SDK exports the same rules the engine uses, so your sheet and the engine agr
 
 ### Widening needs review
 
-A new version that asks for a bigger window, more metrics, more fields, a finer precision or a larger quota is a **widening**. The owner reviews every widening. See [Contributing and release](./contributing-and-release.md#capability-widening-needs-the-owners-review).
+A new version that asks for a bigger window, more metrics, more fields, a finer precision or a larger quota is a **widening**. A person reviews every widening. See [Contributing and release](./contributing-and-release.md#capability-widening-needs-extra-review).
 
 ## Widgets
 

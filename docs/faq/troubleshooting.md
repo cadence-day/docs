@@ -44,10 +44,6 @@ Delete it in **Settings → Account → Delete account**, with a connection. If 
 
 **Export all data** (Settings → General) exports what is on this iPhone. With Cloud sync on, history that is still downloading may be missing; the file says which tables are incomplete. Location and Health history are exported separately from **Settings → Extensions → Export all extension data**.
 
-## What do the errors in the app mean?
-
-Developers and support can look up the log line, the Sentry event and what to check for each step of sign-up, data requests and encryption in [Error handling, logs and Sentry](../developers/error-handling.md).
-
 ## How do I report a bug?
 
 Email [admin@cadence.day](mailto:admin@cadence.day) with what happened, what you expected, your iPhone model and the app version (Settings → About & Legal), or post in the [Cadence Discord](https://discord.gg/cW9gCRA6Kn).

@@ -5,7 +5,7 @@ title: Contributing and release
 
 # Contributing and release
 
-This page covers how a change gets from your fork into the app: the sign-off, the changeset, the reviews, and the release.
+This page covers how a change gets from your fork to users: the sign-off, the changeset, the reviews, and the release.
 
 ## Licence and sign-off (DCO)
 
@@ -32,7 +32,7 @@ These are enforced by the checker and by review:
 
 ### New capabilities, primitives and manifest fields
 
-A new capability, SDK primitive or manifest field needs a change in the closed app's engine. A pull request alone cannot add one. Open an issue that describes your use case first. A maintainer decides.
+A new capability, SDK primitive or manifest field needs a change in the Cadence app's engine. A pull request alone cannot add one. Open an issue that describes your use case first. A maintainer decides.
 
 ## Open a pull request
 
@@ -56,7 +56,7 @@ Run `npm run changeset`. Choose the packages you changed, choose `patch` or `min
 - An extension versions on its own, outside the SDK's group. Calendar, the first one, started at `0.x`.
 - A pull request that changes package or extension source without a changeset fails CI. A docs-only or CI-only pull request takes the `no-changeset` label, which a maintainer adds.
 
-## Capability widening needs the owner's review
+## Capability widening needs extra review
 
 Asking for more data is the one change that gets extra care. These count as a **widening**:
 
@@ -66,7 +66,7 @@ Asking for more data is the one change that gets extra care. These count as a **
 
 Narrowing is not a widening: any window to `fragment`, the same kind with a smaller `lastDays` `max`, or `day` to `day`.
 
-The checker exports `capabilityWidenings(previous, next)`, which lists everything a manifest asks for beyond the one approved before **(SDK 1.1.0, publishing soon)**. The app uses it for its own review. Mention a widening in your pull request. The owner reviews it, and a brand-new extension is always reviewed once, the first time it lands in the app.
+The checker exports `capabilityWidenings(previous, next)`, which lists everything a manifest asks for beyond the one approved before **(SDK 1.1.0, publishing soon)**. Mention a widening in your pull request. A maintainer reviews it, and a brand-new extension is always reviewed once, the first time it lands in the app.
 
 ## How a release happens
 
@@ -74,31 +74,19 @@ Releases in the extensions repository are automatic. Nobody runs `npm publish` b
 
 1. **Your pull request merges to `main`** after review. Its changeset stays on `main`.
 2. **The release workflow opens, or updates, one pull request** called **Version packages**. It bumps versions and writes the changelogs. For an extension, it also copies the new version into `manifest.json`.
-3. **The owner reviews and merges the Version PR.** Only the owner merges into `main`.
+3. **A maintainer reviews and merges the Version PR.**
 4. **The workflow publishes to npm with provenance.** It builds, then publishes the three SDK packages and every extension with a new version, using `--provenance --access public`. It tags the release and creates the GitHub releases.
-5. **It tells the app repository** that a release is out, when the dispatch token for that repository is set up.
 
 Provenance means the package on npm carries a signed record of the workflow that built it from this repository. You can verify it with `npm audit signatures`.
 
-To rehearse a release, a maintainer can run the **Release** workflow by hand. It only builds and runs `npm publish --dry-run`.
+## How an extension reaches users
 
-## How the app picks up a release
+An extension is not live when it reaches npm. The Cadence app bundles reviewed, pinned versions of extensions when it is built, and never downloads extension code later. So:
 
-:::note This part is a plan
-The library side above is in place. The app side below is the agreed design, and the app is still being built to match. Details such as times may change.
-:::
-
-An extension is not live when it reaches npm. The app bundles it at build time, and never downloads it later. So an extension fix costs an app release.
-
-1. **A "Bump extensions" pull request** opens in the app repository. It pins the exact new versions, records what each extension may read in the app's approved list, and checks the package's provenance.
-2. **A capability diff** compares each new manifest with the previous approved one. It also looks for new native needs, such as a new permission string.
-   - **No widening:** the pull request merges on its own once every check is green.
-   - **Any widening, a new extension, or anything native:** the owner reviews it by hand. A red check always blocks it.
-3. **The next Monday release.** Every Monday at 18:00 Copenhagen time, `dev` is promoted, built once, and sent to App Store review. A bump that merged before then ships in that build.
-4. **Availability.** A new extension is on by default in the gallery for every account. Nothing is switched on for a user. They still read the consent screen, switch it on and answer any system prompt.
-5. **Kill switch.** The owner can turn off one extension, or one version, for every user without a release. The app then shows "Turned off by Cadence for now".
-
-In short: pull request review, then the Version PR review, then the app bump (reviewed by hand only when it widens), then the Monday release.
+- **A new version reaches users with a later app release.** A fix to an extension is not instant.
+- **Asking for more data is reviewed by hand.** A new extension, a capability widening (see above) or anything that needs a new system permission is reviewed by a person before the app picks it up.
+- **Users stay in control.** A new extension is listed in **Settings → Extensions**, but nothing is switched on for a user. They read the consent screen, switch it on and answer any system prompt.
+- **Cadence can turn an extension off.** Cadence can turn off one extension, or one version, for every user without an app release. The app then shows "Turned off by Cadence for now".
 
 ## Reporting a vulnerability
 

@@ -17,7 +17,7 @@ There are two version numbers. The *contract version* is what `engine.sdk` is ch
 
 ## Read in this order
 
-1. **[Quick start](./quick-start.md).** Create a package, write a manifest, add a widget, test it, run the checker.
+1. **[Quick start](./quick-start.md).** Create a package, write a manifest, add a widget, test it, run the checker. Soon, [`create-cadence-extension`](/docs/extensions/create-cadence-extension) will scaffold the package for you.
 2. **[Manifest reference](./manifest.md).** Every field of `manifest.json`.
 3. **[Code and primitives](./primitives.md).** The widget and detail sheet shapes, the UI primitives, press actions, `Swatch` and `t`.
 4. **[Worked example: Calendar](./worked-example-calendar.md).** A real extension, file by file.
@@ -58,9 +58,9 @@ The [manifest reference](./manifest.md#capabilities) has the scope of each.
 
 These limits hold in version 1. Do not build on anything outside them.
 
-1. Read cdv2 keys, the encryption keys, `enc:` values or any ciphertext.
-2. Read notes (text or counts), activity names, tracker or module entries, the timeslice table, or any database row.
-3. Touch the database. There is no SQLite handle, no SQL, no Supabase client, no Clerk session, no secure store.
+1. Read encryption keys, encrypted values or any ciphertext.
+2. Read notes (text or counts), activity names, tracker or module entries, or any stored row of the app's data.
+3. Touch storage directly. There is no database handle, no SQL, no server client, no sign-in session, no secure store.
 4. Use the network. There is no `fetch`, `XMLHttpRequest`, `WebSocket`, deep link or `Linking.openURL`.
 5. Use a native module, the filesystem, a config plugin, an entitlement or an OS permission prompt.
 6. Read another extension's manifest data, preferences or `storage.kv` keys.
@@ -76,7 +76,7 @@ Four layers work together:
 
 1. **The surface.** The SDK gives you types and primitives. No engine type is importable, and the engine passes your components only the props described in these docs.
 2. **Static checks.** The checker, [`@cadence-day/extensions-check`](./quick-start.md#6-run-the-checker), runs in the library's CI. The app's own build gate is specified to run the same scan. The checker limits imports to `react`, the SDK and your own relative files. It bans runtime dependencies beyond the SDK and React. It also bans `require`, dynamic `import()`, `eval`, `Function`, `globalThis`, `window`, `global`, `process`, `fetch`, `XMLHttpRequest` and `WebSocket`.
-3. **The approved list.** By design, the app records the exact version and the capabilities it approved for each extension. A new version that asks for more is held until a person reviews it. See [Contributing and release](./contributing-and-release.md#how-the-app-picks-up-a-release).
+3. **The approved list.** By design, the app records the exact version and the capabilities it approved for each extension. A new version that asks for more is held until a person reviews it. See [Contributing and release](./contributing-and-release.md#how-an-extension-reaches-users).
 4. **Human review.** A maintainer reads every pull request.
 
 :::caution This is not a sandbox
