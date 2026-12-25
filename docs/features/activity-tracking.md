@@ -56,7 +56,7 @@ Tap an hour in the Calendar's Day scale to see everything about it:
 - the activity;
 - **Trackers**: entries for that hour, such as mood (swipe a row to delete it);
 - your **notes**, with **Write a note** to add one;
-- **Health** readings (heart rate, steps) and a **map** of where you were, if you turned on those [extensions](/docs/features/extensions).
+- **Apple Health** readings and a **map** of where you were, if you turned on those [extensions](/docs/features/extensions).
 
 ## Where to go next
 
