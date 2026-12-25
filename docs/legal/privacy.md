@@ -4,7 +4,7 @@
 
 _Effective Date: 24.12.2026_
 
-_Last updated: 24.12.2026_
+_Last updated: 25.12.2026_
 
 Cadence ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy describes what information the Cadence app (the "App", distributed via the Apple App Store) and the Cadence web app collect, where it is stored, who processes it, and the choices you have. We take a conservative approach: we collect only what the App needs to work and to be improved.
 
@@ -239,6 +239,8 @@ This Privacy Policy is governed by the laws of Germany. All disputes shall be su
 ## Changes to This Policy
 
 We update this policy when the App changes how it handles data. The "Last updated" date at the top shows when it last changed. When a change is significant (for example, a new kind of data or a new service provider), we will tell you in the App or by email before it takes effect. Earlier versions are available on request at [admin@cadence.day](mailto:admin@cadence.day).
+
+**What changed on 25.12.2026:** this version adds GitHub, Spotify and Strava, which you can connect from the next version of the App, and says more about Linear: what it reads, how signing in works, and what each service learns. What the App reads from these services is shown to you, never stored, and never sent to us. Connecting them is optional.
 
 **What changed on 15.12.2026:** this version adds the Calendar, Location and Apple Health extensions as they ship in Cadence 0.12.0 (Location now reads your position once when you log an hour, While Using the App only; Apple Health reads the listed types; location and Health history are excluded from backups); pictures in notes, their encryption and their place in your export and in account deletion; using Cadence without an account; sign-in with an emailed code and with Google; usage analytics through PostHog described as they run; crash reports through Sentry; and an export that is created on your iPhone and includes your pictures.
 
