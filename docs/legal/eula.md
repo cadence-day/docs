@@ -4,7 +4,7 @@ title: End User License Agreement (EULA)
 sidebar_label: EULA
 ---
 # END-USER LICENSE AGREEMENT FOR CADENCE
-_Last Updated: November 14, 2026_
+_Last Updated: December 25, 2026_
 
 IMPORTANT – READ CAREFULLY: This End-User License Agreement ("Agreement" or "EULA") is a legal agreement between you ("End-User" or "you") and Cadence.day ("Company," "we," "us," or "our") for the Cadence Visual Time Tracking mobile application ("Licensed Application" or "App"), which you have downloaded from the Apple App Store.
 By downloading, installing, accessing, or using the Licensed Application, you agree to be bound by the terms of this Agreement. If you do not agree to the terms of this Agreement, do not download, install, access, or use the Licensed Application.
@@ -34,6 +34,17 @@ By downloading, installing, accessing, or using the Licensed Application, you ag
 3.4. The Company reserves the right to modify the technical specifications and requirements from time to time.
 3.5. You acknowledge that it is your responsibility to confirm and ensure that the Licensed Application is compatible with your device.
 
+## CADENCE PRO SUBSCRIPTION
+This section applies from version 0.14.0 of the Licensed Application.
+
+3A.1. You may use the Licensed Application without paying. Without a Cadence Pro subscription, these limits apply: up to 9 active activities; up to 6 widgets on the Analytics Overview and no Analytics tabs of your own; a selection of the graph types; the history of the current month and the 6 months before it; and no extensions. Accounts that already existed when these limits were introduced are exempt from them. If you use the Licensed Application without an account, the limits apply.
+3A.2. Cadence Pro is an optional auto-renewing subscription, billed monthly or yearly through Apple's In-App Purchase. It adds up to 40 active activities, up to 24 widgets on each Analytics tab, up to 12 Analytics tabs of your own, every graph type, your whole history and the extensions. You need a Cadence account to subscribe.
+3A.3. The price is shown in the Licensed Application before you subscribe. Payment is charged to your Apple Account when you confirm the purchase or, if you start with a free trial, when the trial ends. If a free trial is available to you, its length is shown before you subscribe; Apple decides whether you are eligible.
+3A.4. The subscription renews automatically for the same period, at the price shown, until you cancel. To avoid the next charge, cancel at least 24 hours before the current period or trial ends.
+3A.5. You manage and cancel the subscription in your iPhone's Settings > your name > Subscriptions, or on [Apple's subscriptions page](https://apps.apple.com/account/subscriptions). After you cancel, Cadence Pro stays active until the end of the period you paid for. Deleting the Licensed Application or your Cadence account does not cancel the subscription.
+3A.6. Apple takes the payment and handles refunds, which you can request at [reportaproblem.apple.com](https://reportaproblem.apple.com). Nothing in this Agreement limits the rights you have under the consumer law that applies to you.
+3A.7. Reaching a limit, or the end of a subscription, does not delete your data.
+
 ## ELIGIBILITY
 4.1. You must be at least 16 years old to use the Licensed Application. If you are under the age of legal majority where you live, you may use the Licensed Application only with the consent of a parent or legal guardian.
 4.2. By using the Licensed Application, you represent and warrant that you meet these requirements.
@@ -60,7 +71,7 @@ By downloading, installing, accessing, or using the Licensed Application, you ag
 7.3. All data transmitted to our cloud backend is end-to-end encrypted during transmission using TLS and encrypted at rest using AES-256 encryption.
 7.4. The Company does not:
 (a) Collect personally identifiable information unless explicitly provided by you;
-(b) Access your device contacts, photos, camera, microphone, or location;
+(b) Access your device contacts or microphone. The Licensed Application uses the camera and the pictures you pick from your photo library only for the features described in the Privacy Policy, and reads your location only if you turn on the Location extension;
 (c) Track you across other apps or websites;
 (d) Sell, rent, or share your personal data with third parties for advertising or marketing.
 7.5. You have the right to:
@@ -69,6 +80,7 @@ By downloading, installing, accessing, or using the Licensed Application, you ag
 (c) Withdraw consent and stop data syncing at any time.
 7.6. To exercise any of these rights, contact us at admin@cadence.day.
 7.7. If you delete the Licensed Application or request deletion, all associated data is permanently erased.
+7.8. From version 0.14.0, our support may ask to view your account. They can do so only after you allow it in the Licensed Application, for 1 hour, which you can extend to at most 24 hours or stop at any time. The view is read-only and does not show activity names, notes or what you entered in modules and moments. You are free to refuse. You can also send us a support report, which you see in full before you send it. The Privacy Policy lists what support can see.
 
 ## INTELLECTUAL PROPERTY RIGHTS
 8.1. All content, features, and functionality of the Licensed Application (including text, graphics, logos, and software) are the exclusive property of Cadence.day and are protected by copyright, trademark, patent, trade secret, and other intellectual property laws.
@@ -189,6 +201,6 @@ For any questions, complaints, or claims with respect to the Licensed Applicatio
 
 ## CONTACT INFORMATION
 If you have any questions about this Agreement, please contact us at:
-Cadence.day ${OFFICE_ADDRESS} Email: [${CONTACT_EMAIL}](mailto:${CONTACT_EMAIL}) Website: [${CADENCE_DOCS_BASE_URL}](${CADENCE_DOCS_BASE_URL})
+Cadence.day (office address not set) Email: [contact-email-not-set@example.com](mailto:contact-email-not-set@example.com) Website: [http://localhost:3000](http://localhost:3000)
 BY DOWNLOADING, INSTALLING, ACCESSING, OR USING THE LICENSED APPLICATION, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS AGREEMENT, UNDERSTAND IT, AND AGREE TO BE BOUND BY ITS TERMS AND CONDITIONS.
 IF YOU DO NOT AGREE TO THIS AGREEMENT, YOU MUST NOT USE THE LICENSED APPLICATION AND SHOULD DELETE IT FROM YOUR DEVICE IMMEDIATELY.

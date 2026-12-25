@@ -34,7 +34,7 @@ The Calendar tab shows everything you've logged, from months at a glance down to
 
 ## Moving through time
 
-- Scroll up to go further back. Your history goes back as far as you've logged.
+- Scroll up to go further back. Your history goes back as far as you've logged. From version 0.14.0, the free plan shows this month and the 6 months before it; [Cadence Pro](../faq/cadence-pro.md) shows everything, and accounts that already existed are exempt.
 - In Day, drag from the left or right edge of the screen to go to the previous or next day.
 - Tap **Today** to jump back to the present.
 
@@ -42,7 +42,8 @@ The Calendar tab shows everything you've logged, from months at a glance down to
 
 ## In the Day scale
 
-- **Tap an hour** to open its details: the activity, tracker entries, notes, and, if you turned them on, Health readings and a small map.
+- **Tap an hour** to open its [details](./activity-tracking.md#details-of-an-hour): the activity, tracker entries, notes, and widgets from your extensions.
+- On iPhone, from version 0.14.0, your module cards sit in a row above the hours (**Settings → Tracking → Modules → Day screen**).
 - **Swipe left on an hour** to write a note for it.
 
 See [Logging Your Time](/docs/features/activity-tracking) and [Notes](/docs/features/note-taking).

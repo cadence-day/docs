@@ -18,6 +18,7 @@ const sidebars: SidebarsConfig = {
       label: "Frequently Asked Questions",
       items: [
         "faq/general",
+        "faq/cadence-pro",
         "faq/activities",
         "faq/notes",
         "faq/calendar",

@@ -61,12 +61,19 @@ Extensions are optional and need an account.
 
 **Linear** connects your Linear account, read only, and shows the issues assigned to you that you started or completed in an hour. Your iPhone asks Linear directly; signing in passes through a Cadence server, which does not store the sign-in.
 
+**Strava, GitHub and Spotify** are connected the same way, read only; what your iPhone gets from them is shown to you and not stored. See [Extensions](/docs/features/extensions) and the [Privacy Policy](/docs/legal/privacy).
+
+## Support access
+
+From version 0.14.0, our support can view your app only after you allow it, for a limited time. The view is read-only and redacted: no activity names, notes or module entries. You can also send a report that you see in full first. See [Getting help in the app](../faq/troubleshooting.md#getting-help-in-the-app).
+
 The [Privacy Policy](/docs/legal/privacy) has the details. See also [Location & Apple Health](/docs/features/extensions).
 
 ## Analytics and diagnostics
 
 - **PostHog** receives anonymous usage events from the iPhone app (for example app opened, screen viewed) with device and app version information. It never receives your content, name or email.
-- **Sentry** receives a report only when encryption or decryption fails, without keys, encrypted data or your text.
+- **Sentry** receives a report when the app crashes or hits an error, including a failure to encrypt or decrypt, without keys, encrypted data or your content.
+- **RevenueCat** (from version 0.14.0) receives your account identifier and purchase information to tell whether Cadence Pro is active.
 - **Expo** receives app performance measurements, such as start-up time.
 
 We don't sell your data, show ads, or track you across other apps.

@@ -41,15 +41,19 @@ Your encryption keys live only on your devices. If every device that has them is
 
 ## Can Cadence employees see my data?
 
-Not your activity names or note text. Data that isn't end-to-end encrypted and that you synced to your account is protected by access controls but is technically readable on our servers. Data you never synced isn't on our servers at all.
+Not your activity names or note text. Data that isn't end-to-end encrypted and that you synced to your account is protected by access controls but is technically readable on our servers. (What support can see in the app is described above.) Data you never synced isn't on our servers at all.
 
 ## Is Location or Health data encrypted?
 
 It never leaves your iPhone, so it isn't uploaded in any form. On the device it's protected by iOS. See [Location & Health](/docs/faq/location-health).
 
+## Can support look at my app?
+
+From version 0.14.0, only if you allow it, for a limited time. The view is read-only and never shows activity names, notes or what you entered in modules. See [Getting help in the app](./troubleshooting.md#getting-help-in-the-app).
+
 ## Is my data shared with third parties?
 
-We don't sell or share your data for advertising. We use a few service providers to run Cadence (sign-in, database, analytics, diagnostics), listed in the [Privacy Policy](/docs/legal/privacy#service-providers).
+We don't sell or share your data for advertising. We use a few service providers to run Cadence (sign-in, database, analytics, diagnostics and, from version 0.14.0, subscription status), listed in the [Privacy Policy](/docs/legal/privacy#service-providers).
 
 ## How do I report a security issue?
 

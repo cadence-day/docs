@@ -65,7 +65,7 @@ Yes. Everything you log is saved on your iPhone first. With Cloud sync on, chang
 
 - **One entry**: delete it in the app.
 - **Location or Health history**: **Settings → Extensions → Delete location history** or **Delete health history**.
-- **Your account**: **Settings → Account → Delete account**. Your sign-in is removed immediately, and the data in your Cadence account is permanently deleted 7 days later. This can't be undone.
+- **Your account**: **Settings → Account → Delete account**. This does not cancel a [Cadence Pro](./cadence-pro.md) subscription. Your sign-in is removed immediately, and the data in your Cadence account is permanently deleted 7 days later. This can't be undone.
 - **Data on your iPhone**: delete the app. Account deletion doesn't erase the copy on the device.
 
 Details are in the [Privacy Policy](/docs/legal/privacy).
