@@ -6,6 +6,8 @@ sidebar_position: 1
 
 **Track your time. Understand your rhythms. Live intentionally.**
 
+[Open Cadence](https://app.cadence.day/) · [cadence.day](https://cadence.day) · [Journal](https://cadence.day/journal)
+
 Cadence is a mindful time-tracking app that helps you understand how you spend your days. Instead of optimizing every minute, Cadence helps you discover your natural patterns and live more intentionally.
 
 ## What is Cadence?
@@ -18,6 +20,12 @@ Cadence is an iPhone app for seeing how you spend your time, one hour at a time:
 - **Local-first and private**: your data stays on your iPhone unless you turn on Cloud sync, and activity names and notes are encrypted on your device
 
 ![Calendar with months at a glance: each day is a row of 24 colored hours](/img/app/calendar-year.webp)
+
+## Open Cadence from these docs {#open-cadence}
+
+Links such as **Open Log in Cadence** go to [app.cadence.day](https://app.cadence.day/). On an iPhone with Cadence installed they open the app; anywhere else they open the web app.
+
+The web app is in early development and doesn't do everything the iPhone app does. It needs an account: [using Cadence without one](/docs/features/guest-mode) is iPhone only. If you sign in on the web with the same account as on your iPhone, [Cloud sync turns on](./faq/sync-and-devices.md#why-did-cloud-sync-turn-itself-on) in the iPhone app.
 
 ## Quick Start
 
@@ -80,6 +88,8 @@ Your data lives on your iPhone first. Activity names and notes are end-to-end en
 We're here to support you:
 
 - **📧 Support**: [admin@cadence.day](mailto:admin@cadence.day)
+- **Website**: [cadence.day](https://cadence.day)
+- **Journal**: [cadence.day/journal](https://cadence.day/journal), news and writing from Cadence
 
 ## Join the Community
 

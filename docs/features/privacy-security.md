@@ -1,5 +1,7 @@
 # Privacy & Security
 
+[Open Encryption settings in Cadence](https://app.cadence.day/settings/encryption) ([how these links work](../intro.md#open-cadence))
+
 How Cadence stores and protects your data, in plain words. The [Privacy Policy](/docs/legal/privacy) is the full, binding version.
 
 ## Your data lives on your iPhone

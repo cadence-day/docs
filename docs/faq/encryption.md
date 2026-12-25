@@ -4,6 +4,8 @@ sidebar_position: 5
 
 # Encryption & Security
 
+[Open Encryption settings in Cadence](https://app.cadence.day/settings/encryption) ([how these links work](../intro.md#open-cadence))
+
 ## Is my data encrypted?
 
 Partly, and precisely:

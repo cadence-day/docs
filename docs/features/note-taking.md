@@ -1,5 +1,7 @@
 # Notes
 
+[Open Log in Cadence](https://app.cadence.day/my_day) ([how these links work](../intro.md#open-cadence))
+
 Notes let you add a few words to an hour: what happened, how it felt, what you want to remember.
 
 ## Writing a note

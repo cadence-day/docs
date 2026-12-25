@@ -1,5 +1,7 @@
 # Calendar
 
+[Open Calendar in Cadence](https://app.cadence.day/calendar) ([how these links work](../intro.md#open-cadence))
+
 import HowItWorksClip from './_HowItWorksClip';
 
 The Calendar tab shows everything you've logged, from months at a glance down to a single day. Its label in the tab bar follows the scale you're looking at: **Month**, **Week** or **Day**.

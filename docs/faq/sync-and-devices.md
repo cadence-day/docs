@@ -1,5 +1,7 @@
 # Cloud Sync & Devices
 
+[Open General settings in Cadence](https://app.cadence.day/settings/general) ([how these links work](../intro.md#open-cadence))
+
 Where your data lives, what Cloud sync does, and how to use Cadence on more than one device.
 
 ## Where is my data stored?

@@ -1,5 +1,7 @@
 # Logging Your Time
 
+[Open Log in Cadence](https://app.cadence.day/my_day) ([how these links work](../intro.md#open-cadence))
+
 import HowItWorksClip from './_HowItWorksClip';
 
 Cadence works in hours. For each hour of your day, you pick the activity that best describes it. Over time, those colored hours become a picture of how you actually live.
