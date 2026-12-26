@@ -14,7 +14,7 @@ A module is something you track day by day, such as mood, energy, water or expen
   Turn a module on in <strong>Settings → Tracking → Modules</strong>. In Log, its card comes after the 11 PM column: tap it to record today. In Week, swipe left on a day to see it day by day.
 </HowItWorksClip>
 
-The **Show cards in** section decides where module cards appear. With **Log** on, the cards come after the 11 PM column of the hour wheel. With **Week** on, swipe left on any day in the Calendar's Week scale to see each day's cards, and swipe back to close them.
+The **Show cards in** section decides where module cards appear. With **Log** on, the cards come after the 11 PM column of the hour wheel. With **Day screen** on, they show in the Calendar's Day scale; from version 0.14.0 on iPhone, in a row above the hours. With no module turned on, Cadence suggests some there, starting with Highlights, Mood and Energy. With **Week** on, swipe left on any day in the Calendar's Week scale to see each day's cards, and swipe back to close them.
 
 Entries you make for an hour also appear under **Trackers** in that hour's details.
 

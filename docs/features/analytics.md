@@ -32,6 +32,8 @@ To change your widgets, press and hold one. You can then drag to reorder, remove
 
 The **+** next to **Overview** makes a tab of its own for one activity, module or moment.
 
+From version 0.14.0, the free plan has the Overview tab with up to 6 widgets and a selection of graph types. Your own tabs, more widgets and every graph type are part of [Cadence Pro](../faq/cadence-pro.md). Accounts that already existed are exempt.
+
 Below the widgets you'll find your **Longest streak** and **Days filled**.
 
 ## Does Analytics need Cloud sync?

@@ -13,7 +13,7 @@ A guest has the **Log**, **Calendar** and **Settings** tabs, plus an **Analytics
 
 ## Free limits
 
-Free use is limited to 9 activities, 3 modules, 4 moments and 4 analytics widgets. These limits apply to guests too. For now, when you go over a limit the app shows a message that more is a paid feature that is coming, and then lets you carry on. Payments don't exist yet.
+From version 0.14.0, the [free plan's limits](../faq/cadence-pro.md) apply to guests: up to 9 active activities, the current month and the 6 months before it of history, and no extensions. To subscribe to Cadence Pro, create an account first.
 
 ## What a guest doesn't have
 

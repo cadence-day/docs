@@ -18,7 +18,7 @@ Cadence records what happened, not what's planned. Today is always the newest da
 
 ## How far back can I go?
 
-Scroll up for older weeks. Your whole history is there.
+Scroll up for older weeks. From version 0.14.0, the free plan shows this month and the 6 months before it; older days are kept and show with [Cadence Pro](./cadence-pro.md). Accounts that already existed are exempt.
 
 ## How do I get back to today?
 
@@ -34,7 +34,7 @@ In Month or Week, swipe right on the day and tap the pencil. It opens in **Log**
 
 ## Does Cadence connect to my phone's calendar?
 
-No.
+Only if you turn on the **Calendar** [extension](/docs/features/extensions). It shows your events next to your hours and never changes them. From version 0.14.0, extensions are part of [Cadence Pro](./cadence-pro.md), except for accounts that already existed.
 
 ## Can I choose where the app opens?
 

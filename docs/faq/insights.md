@@ -10,7 +10,7 @@ In the **Analytics** tab. Pick a period (**Day**, **Week**, **Month** or **Year*
 
 ## Can I choose which charts I see?
 
-Yes. Tap **+** to add a widget. Press and hold a widget to reorder or remove widgets.
+Yes. Tap **+** to add a widget. Press and hold a widget to reorder or remove widgets. From version 0.14.0, some graph types, more than 6 widgets and your own tabs are part of [Cadence Pro](./cadence-pro.md), except for accounts that already existed.
 
 ## Does Analytics work offline or with Cloud sync off?
 

@@ -8,15 +8,15 @@ Cadence.day is an iPhone app that helps you see how you spend your time. You log
 
 ## Is Cadence free?
 
-Yes. Cadence has no subscriptions and no in-app purchases.
+Yes, you can use Cadence without paying. From version 0.14.0 there is also an optional subscription, [Cadence Pro](./cadence-pro.md), and the free plan has limits. Accounts that already existed are exempt.
 
 ## What platforms does Cadence support?
 
-Cadence is an **iPhone** app. A web version is in early development. There is no Android app.
+Cadence is an **iPhone** app. A web version is in early development; from version 0.14.0 it asks you to sign in. There is no Android app.
 
 ## Do I need an account?
 
-No. You can choose **Continue without account**: your data then stays only on this iPhone. With an account you sign in with **Sign in with Apple**, **Google**, or your **email address** (we email you a code). An account adds Cloud sync, the web app and extensions, and holds your encryption keys. Your data itself stays on your iPhone unless you turn on [Cloud sync](/docs/faq/sync-and-devices).
+Not on iPhone. You can tap **Start using Cadence**: your data then stays only on this iPhone. With an account you sign in with **Sign in with Apple**, **Google**, or your **email address** (we email you a code). An account adds Cloud sync, the web app and extensions, and holds your encryption keys. Your data itself stays on your iPhone unless you turn on [Cloud sync](/docs/faq/sync-and-devices).
 
 ## How do I get started?
 
@@ -50,7 +50,7 @@ In the app: **Settings → Account → Delete account**. See [How do I delete my
 
 ## What languages does Cadence support?
 
-English.
+English. From version 0.14.0 there are 14 more: Chinese (Simplified), Japanese, Danish, German, Spanish, Hebrew, Arabic, French, Dutch, Swedish, Polish, Greek, Indonesian and Hindi. Hebrew and Arabic read from right to left. Cadence follows your iPhone's language, or you can pick one in **Settings → General → Language**.
 
 ## Where is Cadence based?
 
@@ -63,5 +63,6 @@ Cadence is developed by a distributed team based in:
 ## How do I get support?
 
 - Browse this documentation (in the app: **Settings → General → FAQ**).
+- From version 0.14.0, you can [send a report or let support view your app](./troubleshooting.md#getting-help-in-the-app) from **Settings → Help**.
 - Email us at [admin@cadence.day](mailto:admin@cadence.day).
 - Join the [Cadence Discord](https://discord.gg/cW9gCRA6Kn).

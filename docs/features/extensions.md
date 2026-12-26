@@ -8,7 +8,7 @@ import HowItWorksClip from './_HowItWorksClip';
   Turn on an extension in Settings, then tap an hour to see what it adds.
 </HowItWorksClip>
 
-Extensions add context to the hours you log: your calendar, where you were, what your body was doing, or what you did in another service. They run on your iPhone, each one is optional, and none does anything until you turn it on or connect it. **Extensions need an account**: without one there are none.
+Extensions add context to the hours you log: your calendar, where you were, what your body was doing, or what you did in another service. They run on your iPhone, each one is optional, and none does anything until you turn it on or connect it. **Extensions need an account**: without one there are none. From version 0.14.0 they are part of [Cadence Pro](../faq/cadence-pro.md); accounts that already existed keep them free. On the free plan each card reads **Pro**.
 
 ## The gallery
 
@@ -30,13 +30,13 @@ A card can read:
 - **Connect**: an extension that needs your account at another service.
 - **Needs permission**: iOS access is missing.
 
-The seal marks an extension **Certified by Cadence**. A **Preview** label marks an extension that belongs to Cadence Pro but is free while Pro isn't live; today that is Linear.
+The seal marks an extension **Certified by Cadence**. Before version 0.14.0, a **Preview** label marks an extension that belongs to Cadence Pro and is still free; that is Linear.
 
 ## One page per extension
 
 Tap a card to open its page. It has the switch or the **Connect** button, **What it reads**, **Privacy**, **What it collects** and, where the extension keeps data you can export or delete, **Data**. Extensions with a detail view also offer **Preview**, which opens that view with sample data, so you can look before you turn anything on.
 
-What an extension adds appears when you tap an hour. Use **Edit widgets** there to choose what shows and in what order.
+What an extension adds appears when you tap an hour. Use **Edit widgets** there to choose what shows and in what order ([details of an hour](./activity-tracking.md#details-of-an-hour)).
 
 ## Calendar
 

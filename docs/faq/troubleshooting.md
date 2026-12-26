@@ -44,6 +44,18 @@ Delete it in **Settings → Account → Delete account**, with a connection. If 
 
 **Export all data** (Settings → General) exports what is on this iPhone. With Cloud sync on, history that is still downloading may be missing; the file says which tables are incomplete. Location and Health history are exported separately from **Settings → Extensions → Export all extension data**.
 
+## Getting help in the app {#getting-help-in-the-app}
+
+From version 0.14.0, signed-in users have **Settings → Help** with two options. Both are up to you.
+
+**Send a report.** Tap **Prepare a report**. You see the whole report before you tap **Send to support**: app and system details, the state of Cloud sync, whether each activity name was visible (never the name) and recent error messages. Read the error messages before you send. You get a report code to give to support. The report is deleted after 30 days.
+
+**Support access.** If you ask for help, support may ask to view your app. The request appears in the app, and nothing is shown unless you tap **Allow for 1 hour**. You can extend it to 4 or 24 hours, or tap **Stop now**, under **Settings → Help → Support access**. The view is read-only and redacted: support sees your activities' colors and icons, the times you logged in the last 14 days and technical details such as sync status. They can't see activity names, notes or what you entered in modules, and they can't change anything. The [Privacy Policy](/docs/legal/privacy) has the full list.
+
+## Some older days or features are locked
+
+See [Cadence Pro](./cadence-pro.md) for the free plan's limits (from version 0.14.0). If you subscribed and still see them, tap **Settings → Subscription → Restore purchases**.
+
 ## How do I report a bug?
 
 Email [admin@cadence.day](mailto:admin@cadence.day) with what happened, what you expected, your iPhone model and the app version (Settings → About & Legal), or post in the [Cadence Discord](https://discord.gg/cW9gCRA6Kn).

@@ -18,7 +18,11 @@ Go to **Settings → Tracking → Activities**. Add a new one, tap one to edit i
 
 ## Can I temporarily disable an activity?
 
-Yes. Open the activity and tap **Disable Activity**. It disappears from the list in Log but keeps its history. Tap it under **Disabled Activities** to reactivate it.
+Yes. Open the activity and use **Hold to deactivate** (**Disable Activity** before version 0.14.0). It disappears from the list in Log but keeps its history. Tap it under **Disabled activities** to reactivate it.
+
+## How many activities can I have?
+
+From version 0.14.0: 9 active activities on the free plan, 40 with [Cadence Pro](./cadence-pro.md). Accounts that already existed are exempt.
 
 ## What happens when I delete an activity?
 
