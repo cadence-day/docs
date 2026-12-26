@@ -75,6 +75,7 @@ The [Privacy Policy](/docs/legal/privacy) has the details. See also [Location & 
 - **Sentry** receives a report when the app crashes or hits an error, including a failure to encrypt or decrypt, without keys, encrypted data or your content.
 - **RevenueCat** (from version 0.14.0) receives your account identifier and purchase information to tell whether Cadence Pro is active.
 - **Expo** receives app performance measurements, such as start-up time.
+- **Resend** delivers our emails and receives your email address and the email. Guides, videos and journal articles are sent only if you opt in.
 
 We don't sell your data, show ads, or track you across other apps.
 
