@@ -18,6 +18,7 @@ Cadence is an iPhone app for seeing how you spend your time, one hour at a time:
 - **Calendar**: see your days, weeks and months in color
 - **Analytics**: charts and a 12-week heatmap of your time
 - **Cadence Pro** (from version 0.14.0): an optional [subscription](./faq/cadence-pro.md); Cadence stays free to use, with limits
+- **Connected AI apps** (from version 0.15.0): let Claude or ChatGPT read your logged time, with [your say over what they see](./features/connected-ai-apps.md)
 - **Local-first and private**: your data stays on your iPhone unless you turn on Cloud sync, and activity names and notes are encrypted on your device
 
 ![Calendar with months at a glance: each day is a row of 24 colored hours](/img/app/calendar-year.webp)
