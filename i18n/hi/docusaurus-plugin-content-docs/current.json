@@ -1,0 +1,22 @@
+{
+  "version.label": {
+    "message": "आगामी",
+    "description": "The label for version current"
+  },
+  "sidebar.faqSidebar.category.Frequently Asked Questions": {
+    "message": "अक्सर पूछे जाने वाले सवाल",
+    "description": "The label for category 'Frequently Asked Questions' in sidebar 'faqSidebar'"
+  },
+  "sidebar.featuresSidebar.category.Feature Guides": {
+    "message": "सुविधा गाइड",
+    "description": "The label for category 'Feature Guides' in sidebar 'featuresSidebar'"
+  },
+  "sidebar.developersSidebar.category.Developers": {
+    "message": "डेवलपर",
+    "description": "The label for category 'Developers' in sidebar 'developersSidebar'"
+  },
+  "sidebar.developersSidebar.category.Build an extension": {
+    "message": "एक्सटेंशन बनाएँ",
+    "description": "The label for category 'Build an extension' in sidebar 'developersSidebar'"
+  }
+}

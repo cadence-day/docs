@@ -1,6 +1,29 @@
+import fs from "node:fs";
 import type * as Preset from "@docusaurus/preset-classic";
 import type { Config } from "@docusaurus/types";
 import codeTheme from "./src/prismTheme";
+
+// One docs version per app release, newest first (versions.json, written by `npm run cut-version`).
+// The newest is the default at /docs; the live files in docs/ are "Next", the unreleased docs, at /docs/next.
+const versions: string[] = fs.existsSync("versions.json") ? JSON.parse(fs.readFileSync("versions.json", "utf8")) : [];
+const LOCALES = ["en", "ar", "da", "de", "el", "es", "fr", "he", "hi", "id", "ja", "nl", "pl", "sv", "zh"];
+const LABELS: Record<string, { label: string; direction?: "rtl" }> = {
+  en: { label: "English" },
+  ar: { label: "العربية", direction: "rtl" },
+  da: { label: "Dansk" },
+  de: { label: "Deutsch" },
+  el: { label: "Ελληνικά" },
+  es: { label: "Español" },
+  fr: { label: "Français" },
+  he: { label: "עברית", direction: "rtl" },
+  hi: { label: "हिन्दी" },
+  id: { label: "Bahasa Indonesia" },
+  ja: { label: "日本語" },
+  nl: { label: "Nederlands" },
+  pl: { label: "Polski" },
+  sv: { label: "Svenska" },
+  zh: { label: "中文" },
+};
 
 // The website's own links (cadence-day/landing lib/site.ts)
 const WEBSITE = "https://cadence.day";
@@ -24,6 +47,13 @@ const config: Config = {
 
   baseUrl: "/",
 
+  // English plus the 14 languages of the app. Untranslated pages (the developer docs) show in English.
+  i18n: {
+    defaultLocale: "en",
+    locales: LOCALES,
+    localeConfigs: Object.fromEntries(LOCALES.map((l) => [l, { ...LABELS[l], htmlLang: l }])),
+  },
+
   organizationName: "cadence-day",
   projectName: "docs",
 
@@ -39,7 +69,17 @@ const config: Config = {
         docs: {
           sidebarPath: "./sidebars.ts",
           routeBasePath: "docs",
-          editUrl: "https://github.com/cadence-day/docs/edit/main/",
+          editUrl: ({ locale, versionDocsDirPath, docPath }) =>
+            locale === "en"
+              ? `https://github.com/cadence-day/docs/edit/main/${versionDocsDirPath}/${docPath}`
+              : `https://github.com/cadence-day/docs/edit/main/i18n/${locale}/docusaurus-plugin-content-docs/current/${docPath}`,
+          ...(versions.length > 0 && {
+            lastVersion: versions[0],
+            versions: {
+              current: { label: "Next", path: "next", banner: "unreleased" },
+              ...Object.fromEntries(versions.map((v) => [v, { label: v, banner: v === versions[0] ? "none" : "unmaintained" }])),
+            },
+          }),
         },
         blog: false,
         theme: {
@@ -96,7 +136,7 @@ const config: Config = {
           label: "Docs",
           position: "left",
           className: "nav-docs",
-          activeBaseRegex: "^/$",
+          activeBaseRegex: "^(/[a-z]{2})?/$",
         },
         {
           type: "docSidebar",
@@ -129,6 +169,15 @@ const config: Config = {
         },
         {
           type: "search",
+          position: "right",
+        },
+        {
+          type: "docsVersionDropdown",
+          position: "right",
+          dropdownActiveClassDisabled: true,
+        },
+        {
+          type: "localeDropdown",
           position: "right",
         },
         {

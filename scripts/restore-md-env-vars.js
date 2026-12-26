@@ -12,8 +12,17 @@ const envVars = [
   "OFFICE_ADDRESS",
 ];
 
+// The stand-ins `npm run build` writes on a Vercel preview (see replace-md-env-vars.js).
+// They are restored too, so a preview build can be cleaned up without the real values.
+const previewValues = {
+  CONTACT_EMAIL: "contact-email-not-set@example.com",
+  CADENCE_DOCS_BASE_URL: "http://localhost:3000",
+  OFFICE_ADDRESS: "(office address not set)",
+};
+
 // Directory to search for markdown files
-const docsDir = path.resolve(__dirname, "../docs");
+// The live pages, every frozen version, and the translations.
+const docsDirs = ["docs", "versioned_docs", "i18n"].map((d) => path.resolve(__dirname, "..", d)).filter((d) => fs.existsSync(d));
 
 function getAllMarkdownFiles(dir) {
   let results = [];
@@ -34,17 +43,18 @@ function restoreEnvVarsInFile(filePath) {
   let content = fs.readFileSync(filePath, "utf8");
   let replaced = false;
   envVars.forEach((varName) => {
-    const envValue = process.env[varName] || "";
-    if (!envValue) return;
-    // Replace env value with ${VAR_NAME}
-    const regex = new RegExp(
-      envValue.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
-      "g"
-    );
-    if (regex.test(content)) {
-      content = content.replace(regex, `\${${varName}}`);
-      replaced = true;
-    }
+    [process.env[varName], previewValues[varName]].forEach((envValue) => {
+      if (!envValue) return;
+      // Replace env value with ${VAR_NAME}
+      const regex = new RegExp(
+        envValue.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+        "g"
+      );
+      if (regex.test(content)) {
+        content = content.replace(regex, `\${${varName}}`);
+        replaced = true;
+      }
+    });
   });
   if (replaced) {
     fs.writeFileSync(filePath, content, "utf8");
@@ -53,7 +63,7 @@ function restoreEnvVarsInFile(filePath) {
 }
 
 function main() {
-  const mdFiles = getAllMarkdownFiles(docsDir);
+  const mdFiles = docsDirs.flatMap(getAllMarkdownFiles);
   mdFiles.forEach(restoreEnvVarsInFile);
   console.log("Environment variable restoration complete.");
 }

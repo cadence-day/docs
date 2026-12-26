@@ -1,0 +1,38 @@
+{
+  "title": {
+    "message": "Cadence",
+    "description": "The title in the navbar"
+  },
+  "item.label.Docs": {
+    "message": "डॉक्स",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.FAQ": {
+    "message": "आम सवाल",
+    "description": "Navbar item with label FAQ"
+  },
+  "item.label.Features": {
+    "message": "सुविधाएँ",
+    "description": "Navbar item with label Features"
+  },
+  "item.label.Developers": {
+    "message": "डेवलपर",
+    "description": "Navbar item with label Developers"
+  },
+  "item.label.Journal": {
+    "message": "जर्नल",
+    "description": "Navbar item with label Journal"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  },
+  "item.label.Open Cadence": {
+    "message": "Cadence खोलें",
+    "description": "Navbar item with label Open Cadence"
+  },
+  "item.label.Download on iOS": {
+    "message": "iOS पर डाउनलोड करें",
+    "description": "Navbar item with label Download on iOS"
+  }
+}

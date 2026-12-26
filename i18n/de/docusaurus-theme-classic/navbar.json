@@ -1,0 +1,38 @@
+{
+  "title": {
+    "message": "Cadence",
+    "description": "The title in the navbar"
+  },
+  "item.label.Docs": {
+    "message": "Docs",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.FAQ": {
+    "message": "FAQ",
+    "description": "Navbar item with label FAQ"
+  },
+  "item.label.Features": {
+    "message": "Funktionen",
+    "description": "Navbar item with label Features"
+  },
+  "item.label.Developers": {
+    "message": "Entwicklung",
+    "description": "Navbar item with label Developers"
+  },
+  "item.label.Journal": {
+    "message": "Journal",
+    "description": "Navbar item with label Journal"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  },
+  "item.label.Open Cadence": {
+    "message": "Cadence öffnen",
+    "description": "Navbar item with label Open Cadence"
+  },
+  "item.label.Download on iOS": {
+    "message": "Für iOS laden",
+    "description": "Navbar item with label Download on iOS"
+  }
+}

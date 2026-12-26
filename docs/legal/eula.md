@@ -201,6 +201,6 @@ For any questions, complaints, or claims with respect to the Licensed Applicatio
 
 ## CONTACT INFORMATION
 If you have any questions about this Agreement, please contact us at:
-Cadence.day (office address not set) Email: [contact-email-not-set@example.com](mailto:contact-email-not-set@example.com) Website: [http://localhost:3000](http://localhost:3000)
+Cadence.day ${OFFICE_ADDRESS} Email: [${CONTACT_EMAIL}](mailto:${CONTACT_EMAIL}) Website: [${CADENCE_DOCS_BASE_URL}](${CADENCE_DOCS_BASE_URL})
 BY DOWNLOADING, INSTALLING, ACCESSING, OR USING THE LICENSED APPLICATION, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS AGREEMENT, UNDERSTAND IT, AND AGREE TO BE BOUND BY ITS TERMS AND CONDITIONS.
 IF YOU DO NOT AGREE TO THIS AGREEMENT, YOU MUST NOT USE THE LICENSED APPLICATION AND SHOULD DELETE IT FROM YOUR DEVICE IMMEDIATELY.

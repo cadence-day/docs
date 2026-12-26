@@ -1,0 +1,22 @@
+{
+  "version.label": {
+    "message": "Volgende",
+    "description": "The label for version current"
+  },
+  "sidebar.faqSidebar.category.Frequently Asked Questions": {
+    "message": "Veelgestelde vragen",
+    "description": "The label for category 'Frequently Asked Questions' in sidebar 'faqSidebar'"
+  },
+  "sidebar.featuresSidebar.category.Feature Guides": {
+    "message": "Functiegidsen",
+    "description": "The label for category 'Feature Guides' in sidebar 'featuresSidebar'"
+  },
+  "sidebar.developersSidebar.category.Developers": {
+    "message": "Ontwikkelaars",
+    "description": "The label for category 'Developers' in sidebar 'developersSidebar'"
+  },
+  "sidebar.developersSidebar.category.Build an extension": {
+    "message": "Bouw een extensie",
+    "description": "The label for category 'Build an extension' in sidebar 'developersSidebar'"
+  }
+}
