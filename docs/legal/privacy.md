@@ -51,7 +51,8 @@ Even in local mode, the App uses our servers for:
 - linking a new device to your encryption keys (we cannot read the keys);
 - account deletion requests;
 - from version 0.15.0, your Cadence Pro status, and support access or a support report if you allow or send one (see below);
-- from version 0.15.0, the AI apps you connect, if you connect one (see below).
+- from version 0.15.0, the AI apps you connect, if you connect one (see below);
+- from version 0.15.0, your iPhone's push address, if you turn on support notifications (see "Notifications").
 
 ## Information we collect
 
@@ -165,7 +166,14 @@ The App does not access your contacts or microphone, and it does not record audi
 
 ### Notifications
 
-The optional daily reminder is scheduled on your iPhone. The App does not use push notifications and does not request a push token.
+The optional daily reminder is scheduled on your iPhone. It doesn't use push notifications.
+
+**Support notifications (optional).** This applies from version 0.15.0 of the iPhone App, and only if you have an account. You can ask to be told when our support asks to view your account: turn on **Tell me when support asks** in **Settings > Help > Support access**, or right after you send a support report, and allow notifications when iOS asks. Only then does the App get a push address for this iPhone and store it on our servers, with your account identifier and a random identifier the App creates for this iPhone (not Apple's identifier for your device).
+
+- **How it is sent.** When support asks to view your account, our server sends the notification "Cadence support has a question for you" through **Expo's push service**, which passes it to **Apple Push Notification service**, which delivers it to your iPhone. They receive the push address and that sentence. The notification never says what the request is about and contains nothing you record. You get at most one for each request. Tapping it opens the request in the App; it never allows anything by itself.
+- **Turning it off.** Turning it off, signing out or deleting your account removes the push address from our servers, and the App also tells iOS to take no more push notifications for it. That second step works without a connection, so you get no more notifications even if our server can't be reached.
+- **If our server doesn't answer when you sign out.** The App waits up to 4 seconds. If our server hasn't answered by then, you still get no more notifications, but the push address can stay on our servers until you open the App on this iPhone with the same account again, another account turns support notifications on on this iPhone, Expo reports the address as no longer valid, or 120 days pass. For that retry, the App keeps only your account identifier on the iPhone, never your sign-in.
+- **Expiry.** A push address the App has not confirmed for 120 days is deleted. An account keeps push addresses for at most 10 iPhones; the ones not seen for the longest are deleted first.
 
 ### Product analytics (PostHog)
 
@@ -200,7 +208,7 @@ Under the EU General Data Protection Regulation (GDPR), we rely on these legal b
 - **Our legitimate interest in keeping Cadence working and improving it:** crash reports and diagnostics (Sentry), product analytics (PostHog) and performance measurements (Expo). These never include the content you record.
 - **Your consent:** Calendar, Location and Apple Health. You turn them on yourself, iOS asks for your permission, and you can withdraw it at any time in Settings > Extensions, iOS Settings or the Health app. Withdrawing doesn't affect what was recorded before; use the delete options to remove it.
 - **Your consent, also for connected services:** GitHub, Linear, Spotify and Strava. You connect each one yourself and can disconnect it at any time in Settings > Extensions.
-- **Your consent, for support access and support reports:** you allow each request, or send each report, yourself. You can stop support access at any time in Settings > Help > Support access.
+- **Your consent, for support access and support reports:** you allow each request, or send each report, yourself. You can stop support access at any time in Settings > Help > Support access. The same applies to support notifications: you turn them on yourself and can turn them off at any time in Settings > Help > Support access.
 - **Your consent, for connected AI apps:** you connect each AI app yourself, choose what it may see, and choose each activity name you share. The access log is part of this, so that you can see what each app asked for. You can withdraw your consent at any time by turning a type off, pausing an app, pausing all apps or disconnecting one in Settings > Privacy > Connected AI apps. Withdrawing doesn't affect what an app received before.
 - **Legal obligations:** where we must keep or disclose information by law.
 
@@ -209,13 +217,13 @@ Under the EU General Data Protection Regulation (GDPR), we rely on these legal b
 We rely on the following providers to run Cadence. Each processes data only to provide its service to us, under its own privacy policy:
 
 - **Clerk**: sign-in and account management (email, name, username, profile photo, Apple or Google account identifier, account settings), and from version 0.15.0 the sign-in of the AI apps you connect and the check of their access tokens. [Clerk Privacy Policy](https://clerk.com/privacy)
-- **Supabase**: our database, file storage and server functions (your account's synced data and encrypted pictures when Cloud sync is on, encryption public keys, Cadence Pro status, support access and reports, connected AI apps, their access log and the names you share with them, account deletion). [Supabase Privacy Policy](https://supabase.com/privacy)
+- **Supabase**: our database, file storage and server functions (your account's synced data and encrypted pictures when Cloud sync is on, encryption public keys, Cadence Pro status, support access and reports, push addresses for support notifications, connected AI apps, their access log and the names you share with them, account deletion). [Supabase Privacy Policy](https://supabase.com/privacy)
 - **PostHog**: product analytics, as described above, in its EU cloud. [PostHog Privacy Policy](https://posthog.com/privacy)
 - **Sentry**: crash reports and diagnostics, as described above. [Sentry Privacy Policy](https://sentry.io/privacy/)
-- **Expo**: app updates and performance measurements, as described above, and the hosting of the web app at `app.cadence.day`, which from version 0.15.0 also passes the requests of connected AI apps on to our server. Expo's hosting runs on Cloudflare. [Expo Privacy Policy](https://expo.dev/privacy)
+- **Expo**: app updates and performance measurements, as described above, and the hosting of the web app at `app.cadence.day`, which from version 0.15.0 also passes the requests of connected AI apps on to our server. Expo's hosting runs on Cloudflare. From version 0.15.0, Expo's push service also sends support notifications, if you turn them on (your iPhone's push address and the notification's sentence). [Expo Privacy Policy](https://expo.dev/privacy)
 - **RevenueCat** (from version 0.15.0): subscription status, and the checkout on the web, as described above (account identifier, purchase information, and on the web your email address and any discount code). [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy)
 - **Stripe** (from version 0.15.0): processes the payment when you subscribe on the web, as described above (your payment details and billing address details). [Stripe Privacy Policy](https://stripe.com/privacy)
-- **Apple**: the App Store and In-App Purchase, Sign in with Apple, Calendar, Apple Health, Apple Maps and iCloud Backup, under your agreement with Apple.
+- **Apple**: the App Store and In-App Purchase, Sign in with Apple, Apple Push Notification service (for support notifications, if you turn them on), Calendar, Apple Health, Apple Maps and iCloud Backup, under your agreement with Apple.
 - **Google**: Sign in with Google, if you use it, under your agreement with Google.
 
 **GitHub, Linear, Spotify and Strava** are not our service providers. If you connect one, your iPhone reads from your account there, under your own agreement with that service. We send them nothing you record in Cadence. Our server function for signing in to GitHub and Linear runs at Supabase.
@@ -289,6 +297,7 @@ Account deletion cannot be undone from the App. Data stored only on your iPhone 
 - **Your sign-ins to connected services** stay in your iPhone's Keychain until you disconnect, sign out or delete your account. If you delete the App without doing so, iOS may keep them on the iPhone; the App deletes them the first time it uses a connected service after you install it again.
 - **Your subscription status** is kept while your account exists. The messages we receive from RevenueCat are deleted after 90 days.
 - **Connected AI apps:** each connection and its settings are kept until you delete your account. The names you share are deleted as soon as no connected app may see names. The access log is deleted after 90 days.
+- **Push addresses for support notifications** are deleted when you turn them off, sign out or delete your account (with the exception described under "Notifications"), and in any case once the App has not confirmed them for 120 days.
 - **Support reports** are deleted after 30 days. **Support requests, and the list of what support opened,** are deleted after 12 months.
 - **Analytics, crash reports and performance data** are kept by PostHog, Sentry and Expo for the retention period set for our account with each provider, and then deleted.
 - We may keep information longer where the law requires it.
@@ -305,7 +314,7 @@ This Privacy Policy is governed by the laws of Germany. All disputes shall be su
 
 We update this policy when the App changes how it handles data. The "Last updated" date at the top shows when it last changed. When a change is significant (for example, a new kind of data or a new service provider), we will tell you in the App or by email before it takes effect. Earlier versions are available on request at [admin@cadence.day](mailto:admin@cadence.day).
 
-**What changed on 26.12.2026, for version 0.15.0:** this version adds subscribing to Cadence Pro on the web, through RevenueCat's checkout, with Stripe as a new service provider that processes the payment, and what each receives, including the email address and any discount code you enter; and connected AI apps: what they can and can't read, the names you may share and that they are kept readable, sign-in through Clerk, the AI provider, Expo's hosting (on Cloudflare) as a new party that passes requests on, the access log and its 90 days, pausing, disconnecting, export and deletion. Version 0.14.0 was not released: what the entry below describes for it arrives in version 0.15.0, and this policy now says "from version 0.15.0" throughout.
+**What changed on 26.12.2026, for version 0.15.0:** this version adds subscribing to Cadence Pro on the web, through RevenueCat's checkout, with Stripe as a new service provider that processes the payment, and what each receives, including the email address and any discount code you enter; and connected AI apps: what they can and can't read, the names you may share and that they are kept readable, sign-in through Clerk, the AI provider, Expo's hosting (on Cloudflare) as a new party that passes requests on, the access log and its 90 days, pausing, disconnecting, export and deletion; and support notifications, which you turn on yourself: the push address we then store, Expo's push service and Apple Push Notification service as the way they are sent, and when the address is deleted. The section on notifications no longer says that the App requests no push token. Version 0.14.0 was not released: what the entry below describes for it arrives in version 0.15.0, and this policy now says "from version 0.15.0" throughout.
 
 **What changed on 25.12.2026, for version 0.14.0:** this version adds the Cadence Pro subscription, with RevenueCat as a new service provider and what it receives; support access, which you allow for a limited time; and support reports, which you send yourself. None of this applies in earlier versions of the App.
 
