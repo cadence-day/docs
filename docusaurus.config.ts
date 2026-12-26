@@ -221,8 +221,8 @@ const config: Config = {
           title: "Community",
           items: [
             { label: "Discord", href: DISCORD },
-            { label: "Instagram", href: "https://instagram.com/cadencedotday" },
-            { label: "X (Twitter)", href: "https://x.com/cadencedotday" },
+            { label: "Instagram", href: "https://instagram.com/cadence_times" },
+            { label: "X (Twitter)", href: "https://x.com/cadence_times" },
             { label: "GitHub", href: "https://github.com/cadence-day-dev" },
             {
               label: "LinkedIn",
