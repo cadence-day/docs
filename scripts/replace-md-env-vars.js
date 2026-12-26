@@ -31,7 +31,8 @@ if (missing.length > 0) {
 const envVars = Object.keys(process.env);
 
 // Directory to search for markdown files
-const docsDir = path.resolve(__dirname, "../docs");
+// The live pages, every frozen version, and the translations.
+const docsDirs = ["docs", "versioned_docs", "i18n"].map((d) => path.resolve(__dirname, "..", d)).filter((d) => fs.existsSync(d));
 
 function getAllMarkdownFiles(dir) {
   let results = [];
@@ -67,7 +68,7 @@ function replaceEnvVarsInFile(filePath) {
 }
 
 function main() {
-  const mdFiles = getAllMarkdownFiles(docsDir);
+  const mdFiles = docsDirs.flatMap(getAllMarkdownFiles);
   mdFiles.forEach(replaceEnvVarsInFile);
   console.log("Environment variable replacement complete.");
 }

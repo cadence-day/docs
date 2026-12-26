@@ -1,0 +1,22 @@
+{
+  "version.label": {
+    "message": "次期版",
+    "description": "The label for version current"
+  },
+  "sidebar.faqSidebar.category.Frequently Asked Questions": {
+    "message": "よくある質問",
+    "description": "The label for category 'Frequently Asked Questions' in sidebar 'faqSidebar'"
+  },
+  "sidebar.featuresSidebar.category.Feature Guides": {
+    "message": "機能ガイド",
+    "description": "The label for category 'Feature Guides' in sidebar 'featuresSidebar'"
+  },
+  "sidebar.developersSidebar.category.Developers": {
+    "message": "開発者",
+    "description": "The label for category 'Developers' in sidebar 'developersSidebar'"
+  },
+  "sidebar.developersSidebar.category.Build an extension": {
+    "message": "拡張機能をつくる",
+    "description": "The label for category 'Build an extension' in sidebar 'developersSidebar'"
+  }
+}

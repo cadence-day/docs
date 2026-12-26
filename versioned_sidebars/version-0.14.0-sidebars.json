@@ -1,0 +1,58 @@
+{
+  "faqSidebar": [
+    {
+      "type": "category",
+      "label": "Frequently Asked Questions",
+      "items": [
+        "faq/general",
+        "faq/cadence-pro",
+        "faq/activities",
+        "faq/notes",
+        "faq/calendar",
+        "faq/insights",
+        "faq/sync-and-devices",
+        "faq/location-health",
+        "faq/encryption",
+        "faq/troubleshooting"
+      ]
+    }
+  ],
+  "featuresSidebar": [
+    {
+      "type": "category",
+      "label": "Feature Guides",
+      "items": [
+        "features/activity-tracking",
+        "features/timeline-calendar",
+        "features/note-taking",
+        "features/trackers",
+        "features/analytics",
+        "features/extensions",
+        "features/guest-mode",
+        "features/privacy-security"
+      ]
+    }
+  ],
+  "developersSidebar": [
+    {
+      "type": "category",
+      "label": "Developers",
+      "items": [
+        "developers/getting-started",
+        {
+          "type": "category",
+          "label": "Build an extension",
+          "items": [
+            "developers/extensions/overview",
+            "developers/extensions/create-cadence-extension",
+            "developers/extensions/quick-start",
+            "developers/extensions/manifest",
+            "developers/extensions/primitives",
+            "developers/extensions/worked-example-calendar",
+            "developers/extensions/contributing-and-release"
+          ]
+        }
+      ]
+    }
+  ]
+}

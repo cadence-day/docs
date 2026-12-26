@@ -1,0 +1,90 @@
+{
+  "link.title.Documentation": {
+    "message": "Documentation",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Cadence": {
+    "message": "Cadence",
+    "description": "The title of the footer links column with title=Cadence in the footer"
+  },
+  "link.title.Community": {
+    "message": "Communauté",
+    "description": "The title of the footer links column with title=Community in the footer"
+  },
+  "link.title.Legal": {
+    "message": "Mentions légales",
+    "description": "The title of the footer links column with title=Legal in the footer"
+  },
+  "link.item.label.Getting Started": {
+    "message": "Premiers pas",
+    "description": "The label of footer link with label=Getting Started linking to /docs/intro"
+  },
+  "link.item.label.Features": {
+    "message": "Fonctionnalités",
+    "description": "The label of footer link with label=Features linking to /docs/features/activity-tracking"
+  },
+  "link.item.label.FAQ": {
+    "message": "FAQ",
+    "description": "The label of footer link with label=FAQ linking to /docs/faq/general"
+  },
+  "link.item.label.Developers": {
+    "message": "Développement",
+    "description": "The label of footer link with label=Developers linking to /docs/developers/getting-started"
+  },
+  "link.item.label.Website": {
+    "message": "Site web",
+    "description": "The label of footer link with label=Website linking to https://cadence.day"
+  },
+  "link.item.label.Journal": {
+    "message": "Journal",
+    "description": "The label of footer link with label=Journal linking to https://cadence.day/journal"
+  },
+  "link.item.label.Support": {
+    "message": "Assistance",
+    "description": "The label of footer link with label=Support linking to https://cadence.day/support"
+  },
+  "link.item.label.Open Cadence": {
+    "message": "Ouvrir Cadence",
+    "description": "The label of footer link with label=Open Cadence linking to https://app.cadence.day"
+  },
+  "link.item.label.Download App": {
+    "message": "Télécharger l’app",
+    "description": "The label of footer link with label=Download App linking to https://apps.apple.com/app/cadence-hourly-life-tracker/id6763489182"
+  },
+  "link.item.label.Discord": {
+    "message": "Discord",
+    "description": "The label of footer link with label=Discord linking to https://discord.gg/cW9gCRA6Kn"
+  },
+  "link.item.label.Instagram": {
+    "message": "Instagram",
+    "description": "The label of footer link with label=Instagram linking to https://instagram.com/cadencedotday"
+  },
+  "link.item.label.X (Twitter)": {
+    "message": "X (Twitter)",
+    "description": "The label of footer link with label=X (Twitter) linking to https://x.com/cadencedotday"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub",
+    "description": "The label of footer link with label=GitHub linking to https://github.com/cadence-day-dev"
+  },
+  "link.item.label.LinkedIn": {
+    "message": "LinkedIn",
+    "description": "The label of footer link with label=LinkedIn linking to https://www.linkedin.com/company/cadence-day"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "Politique de confidentialité",
+    "description": "The label of footer link with label=Privacy Policy linking to /docs/legal/privacy"
+  },
+  "link.item.label.Terms of Service": {
+    "message": "Conditions générales",
+    "description": "The label of footer link with label=Terms of Service linking to /docs/legal/terms"
+  },
+  "link.item.label.EULA": {
+    "message": "CLUF",
+    "description": "The label of footer link with label=EULA linking to /docs/legal/eula"
+  },
+  "copyright": {
+    "message": "© 2026 Cadence · Berlin, New York, Copenhague, Singapour",
+    "description": "The footer copyright"
+  }
+}

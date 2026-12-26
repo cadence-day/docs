@@ -1,5 +1,5 @@
 import Link from "@docusaurus/Link";
-import Translate from "@docusaurus/Translate";
+import Translate, { translate } from "@docusaurus/Translate";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import Heading from "@theme/Heading";
 import Layout from "@theme/Layout";
@@ -12,16 +12,18 @@ import styles from "./index.module.css";
 
 export default function Home(): ReactNode {
   const { siteConfig } = useDocusaurusContext();
+  const title = translate({ id: "home.title", message: siteConfig.title, description: "The name of the docs site" });
+  const tagline = translate({ id: "home.tagline", message: siteConfig.tagline, description: "One line under the name of the docs site" });
   return (
-    <Layout title={siteConfig.title} description={siteConfig.tagline}>
+    <Layout title={title} description={tagline}>
       <Analytics />
       <main className={styles.page}>
         <header className={styles.hero}>
           <div className={styles.lead}>
             <Heading as="h1" className={styles.title}>
-              {siteConfig.title}
+              {title}
             </Heading>
-            <p className={styles.tagline}>{siteConfig.tagline}</p>
+            <p className={styles.tagline}>{tagline}</p>
             <div className={styles.actions}>
               <SearchField />
               <Link to="/docs/intro" className={styles.start}>
