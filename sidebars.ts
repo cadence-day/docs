@@ -43,6 +43,7 @@ const sidebars: SidebarsConfig = {
         "features/trackers",
         "features/analytics",
         "features/extensions",
+        "features/connected-ai-apps",
         "features/guest-mode",
         "features/privacy-security",
       ],
