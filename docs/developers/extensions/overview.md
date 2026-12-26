@@ -17,7 +17,7 @@ There are two version numbers. The *contract version* is what `engine.sdk` is ch
 
 ## Read in this order
 
-1. **[Quick start](./quick-start.md).** Create a package, write a manifest, add a widget, test it, run the checker. Soon, [`create-cadence-extension`](/docs/extensions/create-cadence-extension) will scaffold the package for you.
+1. **[Quick start](./quick-start.md).** Create a package, write a manifest, add a widget, test it, run the checker. Or let [`create-cadence-extension`](/docs/extensions/create-cadence-extension) scaffold the package for you.
 2. **[Manifest reference](./manifest.md).** Every field of `manifest.json`.
 3. **[Code and primitives](./primitives.md).** The widget and detail sheet shapes, the UI primitives, press actions, `Swatch` and `t`.
 4. **[Worked example: Calendar](./worked-example-calendar.md).** A real extension, file by file.
