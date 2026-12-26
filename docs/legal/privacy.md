@@ -8,6 +8,8 @@ _Last updated: 26.12.2026_
 
 Cadence ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy describes what information the Cadence app (the "App", distributed via the Apple App Store) and the Cadence web app collect, where it is stored, who processes it, and the choices you have. We take a conservative approach: we collect only what the App needs to work and to be improved.
 
+Cadence is run by Oleg Moshkovich, Danziger Str. 2, 10435 Berlin, Germany, who is responsible for your personal data (the "controller" under the GDPR). Contact: [admin@cadence.day](mailto:admin@cadence.day).
+
 ## Summary
 
 - Your time slices, activities, notes and trackers are stored **on your iPhone**. Copying them to your Cadence account ("Cloud sync") is **off by default** and you can turn it on or off at any time.
@@ -292,7 +294,7 @@ You can:
 
 To exercise any of these rights, contact us at: [admin@cadence.day](mailto:admin@cadence.day) or [dev@cadence.day](mailto:dev@cadence.day).
 
-Office Address: 2 Danziger Str, Berlin 10435, Germany
+Office Address: Danziger Str. 2, 10435 Berlin, Germany
 
 ## Account deletion
 
@@ -336,7 +338,7 @@ We update this policy when the App changes how it handles data. The "Last update
 
 **What changed on 26.12.2026, for version 0.15.0:** this version adds subscribing to Cadence Pro on the web, through RevenueCat's checkout, with Stripe as a new service provider that processes the payment, and what each receives, including the email address and any discount code you enter; and connected AI apps: what they can and can't read, the names you may share and that they are kept readable, sign-in through Clerk, the AI provider, Expo's hosting (on Cloudflare) as a new party that passes requests on, the access log and its 90 days, pausing, disconnecting, export and deletion; and support notifications, which you turn on yourself: the push address we then store, Expo's push service and Apple Push Notification service as the way they are sent, and when the address is deleted. The section on notifications no longer says that the App requests no push token. Version 0.14.0 was not released: what the entry below describes for it arrives in version 0.15.0, and this policy now says "from version 0.15.0" throughout.
 
-**What changed on 26.12.2026:** this version adds email: a welcome email for new accounts, promotional email that you only get if you opt in, the record we keep of your choice, and Resend as a new service provider that delivers these emails.
+**What changed on 26.12.2026:** this version adds email: a welcome email for new accounts, promotional email that you only get if you opt in, the record we keep of your choice, and Resend as a new service provider that delivers these emails. It also names who runs Cadence and is responsible for your data.
 
 **What changed on 25.12.2026, for version 0.14.0:** this version adds the Cadence Pro subscription, with RevenueCat as a new service provider and what it receives; support access, which you allow for a limited time; and support reports, which you send yourself. None of this applies in earlier versions of the App.
 

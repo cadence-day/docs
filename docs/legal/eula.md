@@ -9,6 +9,8 @@ _Last Updated: December 26, 2026_
 IMPORTANT – READ CAREFULLY: This End-User License Agreement ("Agreement" or "EULA") is a legal agreement between you ("End-User" or "you") and Cadence.day ("Company," "we," "us," or "our") for the Cadence Visual Time Tracking mobile application ("Licensed Application" or "App"), which you have downloaded from the Apple App Store. Where this Agreement says so, in particular for a Cadence Pro subscription bought on the web (Section 3A), it also applies to the Cadence web app.
 By downloading, installing, accessing, or using the Licensed Application, you agree to be bound by the terms of this Agreement. If you do not agree to the terms of this Agreement, do not download, install, access, or use the Licensed Application.
 
+Cadence.day is run by Oleg Moshkovich, Danziger Str. 2, 10435 Berlin, Germany.
+
 ## ACKNOWLEDGEMENT
 1.1. You acknowledge and agree that this Agreement is concluded between you and Cadence.day only, and not with Apple Inc. ("Apple").
 1.2. Cadence.day, not Apple, is solely responsible for the Licensed Application and the content thereof.
@@ -151,6 +153,7 @@ INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR 
 
 ## DEVELOPER NAME AND CONTACT INFORMATION
 - **Company Name:** Cadence.day
+- **Run by:** Oleg Moshkovich
 - **CEO:** Oleg Moshkovich
 - **Team:** Bruno Adam, Oleg Moshkovich, Andrea Lausevic
 - **Address:** Danziger Str. 2, 10435 Berlin, Germany
@@ -211,6 +214,6 @@ For any questions, complaints, or claims with respect to the Licensed Applicatio
 
 ## CONTACT INFORMATION
 If you have any questions about this Agreement, please contact us at:
-Cadence.day ${OFFICE_ADDRESS} Email: [${CONTACT_EMAIL}](mailto:${CONTACT_EMAIL}) Website: [${CADENCE_DOCS_BASE_URL}](${CADENCE_DOCS_BASE_URL})
+Cadence.day, run by Oleg Moshkovich, Danziger Str. 2, 10435 Berlin, Germany. Email: [admin@cadence.day](mailto:admin@cadence.day). Website: [docs.cadence.day](https://docs.cadence.day)
 BY DOWNLOADING, INSTALLING, ACCESSING, OR USING THE LICENSED APPLICATION, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS AGREEMENT, UNDERSTAND IT, AND AGREE TO BE BOUND BY ITS TERMS AND CONDITIONS.
 IF YOU DO NOT AGREE TO THIS AGREEMENT, YOU MUST NOT USE THE LICENSED APPLICATION AND SHOULD DELETE IT FROM YOUR DEVICE IMMEDIATELY.

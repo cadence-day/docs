@@ -2,11 +2,13 @@
 
 # Terms & Conditions
 
-_Last Updated: 25.12.2026_
+_Last Updated: 26.12.2026_
 
 ## Acceptance of Terms
 
 By accessing or using our website, application, or services ("Terms"), you agree to be bound by these Terms and Conditions ("Terms"). If you do not agree, do not use our Services.
+
+Cadence.day is run by Oleg Moshkovich, Danziger Str. 2, 10435 Berlin, Germany.
 
 ## Eligibility
 
@@ -18,7 +20,7 @@ We reserve the right to modify these Terms at any time without notice. Your cont
 
 ## Intellectual Property
 
-All content, features, and functionality (including text, graphics, logos, and software) are the exclusive property of Cadence.day and are protected by intellectual property laws. No part may be copied, modified, distributed, or used without prior written consent. The App integrates third-party services including Clerk (sign-in and account management), Supabase (database and server functions), PostHog (product analytics), Sentry (crash reports and diagnostics), Expo (app updates and performance measurements) and, from version 0.14.0, RevenueCat (subscription status). Use of these services is subject to their respective privacy policies and terms. Our [Privacy Policy](/docs/legal/privacy) explains what each of them receives.
+All content, features, and functionality (including text, graphics, logos, and software) are the exclusive property of Cadence.day and are protected by intellectual property laws. No part may be copied, modified, distributed, or used without prior written consent. The App integrates third-party services including Clerk (sign-in and account management), Supabase (database and server functions), PostHog (product analytics), Sentry (crash reports and diagnostics), Expo (app updates and performance measurements), Resend (email delivery) and, from version 0.14.0, RevenueCat (subscription status). Use of these services is subject to their respective privacy policies and terms. Our [Privacy Policy](/docs/legal/privacy) explains what each of them receives.
 
 ## User Obligations
 
