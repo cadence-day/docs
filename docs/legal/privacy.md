@@ -4,7 +4,7 @@
 
 _Effective Date: 24.12.2026_
 
-_Last updated: 25.12.2026_
+_Last updated: 26.12.2026_
 
 Cadence ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy describes what information the Cadence app (the "App", distributed via the Apple App Store) and the Cadence web app collect, where it is stored, who processes it, and the choices you have. We take a conservative approach: we collect only what the App needs to work and to be improved.
 
@@ -143,7 +143,14 @@ The App does not access your contacts or microphone, and it does not record audi
 
 ### Notifications
 
-The optional daily reminder is scheduled on your iPhone. The App does not use push notifications and does not request a push token.
+The optional daily reminder is scheduled on your iPhone. It uses no push notification and sends us nothing.
+
+**Notification when support asks (optional).** In versions of the App that offer it, you can choose to get a push notification when our support asks to help. It is **off until you turn it on** in **Settings > Help**, and needs an account. The App requests no push address before that.
+
+- When you turn it on, we store a **push address** for your iPhone with your account identifier, a random identifier the App makes for this installation, and the dates it was added and last seen.
+- **Expo** creates the address and delivers the notification through **Apple**. Both receive the address and the text of the notification, which is always the same: "Cadence support has a question for you". It never says what the request is about.
+- Tapping the notification opens the request in the App. It doesn't allow anything by itself.
+- We delete the address when you turn the notification off, sign out or delete your account, or when we haven't seen the App on that iPhone for 120 days. We don't use it for marketing.
 
 ### Product analytics (PostHog)
 
@@ -177,7 +184,7 @@ Under the EU General Data Protection Regulation (GDPR), we rely on these legal b
 - **Our legitimate interest in keeping Cadence working and improving it:** crash reports and diagnostics (Sentry), product analytics (PostHog) and performance measurements (Expo). These never include the content you record.
 - **Your consent:** Calendar, Location and Apple Health. You turn them on yourself, iOS asks for your permission, and you can withdraw it at any time in Settings > Extensions, iOS Settings or the Health app. Withdrawing doesn't affect what was recorded before; use the delete options to remove it.
 - **Your consent, also for connected services:** GitHub, Linear, Spotify and Strava. You connect each one yourself and can disconnect it at any time in Settings > Extensions.
-- **Your consent, for support access and support reports:** you allow each request, or send each report, yourself. You can stop support access at any time in Settings > Help > Support access.
+- **Your consent, for support access and support reports:** you allow each request, or send each report, yourself. You can stop support access at any time in Settings > Help > Support access. The notification when support asks is also your choice, and you can turn it off in the same place.
 - **Legal obligations:** where we must keep or disclose information by law.
 
 ## Service providers
@@ -188,7 +195,7 @@ We rely on the following providers to run Cadence. Each processes data only to p
 - **Supabase**: our database, file storage and server functions (your account's synced data and encrypted pictures when Cloud sync is on, encryption public keys, Cadence Pro status, support access and reports, account deletion). [Supabase Privacy Policy](https://supabase.com/privacy)
 - **PostHog**: product analytics, as described above, in its EU cloud. [PostHog Privacy Policy](https://posthog.com/privacy)
 - **Sentry**: crash reports and diagnostics, as described above. [Sentry Privacy Policy](https://sentry.io/privacy/)
-- **Expo**: app updates and performance measurements, as described above. [Expo Privacy Policy](https://expo.dev/privacy)
+- **Expo**: app updates, performance measurements and, if you turn it on, delivery of the notification when support asks, as described above. [Expo Privacy Policy](https://expo.dev/privacy)
 - **RevenueCat** (from version 0.14.0): subscription status, as described above (account identifier and purchase information). [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy)
 - **Apple**: the App Store and In-App Purchase, Sign in with Apple, Calendar, Apple Health, Apple Maps and iCloud Backup, under your agreement with Apple.
 - **Google**: Sign in with Google, if you use it, under your agreement with Google.
@@ -274,6 +281,8 @@ This Privacy Policy is governed by the laws of Germany. All disputes shall be su
 ## Changes to This Policy
 
 We update this policy when the App changes how it handles data. The "Last updated" date at the top shows when it last changed. When a change is significant (for example, a new kind of data or a new service provider), we will tell you in the App or by email before it takes effect. Earlier versions are available on request at [admin@cadence.day](mailto:admin@cadence.day).
+
+**What changed on 26.12.2026:** this version adds the optional push notification when support asks to help, in versions of the App that offer it: what is stored, who delivers it and when it is deleted. It is off until you turn it on.
 
 **What changed on 25.12.2026, for version 0.14.0:** this version adds the Cadence Pro subscription, with RevenueCat as a new service provider and what it receives; support access, which you allow for a limited time; and support reports, which you send yourself. None of this applies in earlier versions of the App.
 

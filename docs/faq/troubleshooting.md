@@ -52,6 +52,8 @@ From version 0.14.0, signed-in users have **Settings → Help** with two options
 
 **Support access.** If you ask for help, support may ask to view your app. The request appears in the app, and nothing is shown unless you tap **Allow for 1 hour**. You can extend it to 4 or 24 hours, or tap **Stop now**, under **Settings → Help → Support access**. The view is read-only and redacted: support sees your activities' colors and icons, the times you logged in the last 14 days and technical details such as sync status. They can't see activity names, notes or what you entered in modules, and they can't change anything. The [Privacy Policy](/docs/legal/privacy) has the full list.
 
+**Get a notification when support asks.** In iPhone versions that offer it, tap **Turn on** under **Tell me when support asks**, in **Settings → Help → Support access** or right after you send a report. The notification only says that support has a question for you. Tapping it opens the request, and you decide there. Without it, the request still appears when you open the app.
+
 ## Some older days or features are locked
 
 See [Cadence Pro](./cadence-pro.md) for the free plan's limits (from version 0.14.0). If you subscribed and still see them, tap **Settings → Subscription → Restore purchases**.

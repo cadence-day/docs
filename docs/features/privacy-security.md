@@ -65,7 +65,7 @@ Extensions are optional and need an account.
 
 ## Support access
 
-From version 0.14.0, our support can view your app only after you allow it, for a limited time. The view is read-only and redacted: no activity names, notes or module entries. You can also send a report that you see in full first. See [Getting help in the app](../faq/troubleshooting.md#getting-help-in-the-app).
+From version 0.14.0, our support can view your app only after you allow it, for a limited time. The view is read-only and redacted: no activity names, notes or module entries. You can also send a report that you see in full first. A notification when support asks is optional and off by default. See [Getting help in the app](../faq/troubleshooting.md#getting-help-in-the-app).
 
 The [Privacy Policy](/docs/legal/privacy) has the details. See also [Location & Apple Health](/docs/features/extensions).
 
