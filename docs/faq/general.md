@@ -8,7 +8,7 @@ Cadence.day is an iPhone app that helps you see how you spend your time. You log
 
 ## Is Cadence free?
 
-Yes, you can use Cadence without paying. From version 0.14.0 there is also an optional subscription, [Cadence Pro](./cadence-pro.md), and the free plan has limits. Accounts that already existed are exempt.
+Yes, you can use Cadence without paying. From version 0.14.0 there is also an optional subscription, [Cadence Pro](./cadence-pro.md), which you can buy on iPhone or on the web, and the free plan has limits. Accounts that already existed are exempt.
 
 ## What platforms does Cadence support?
 

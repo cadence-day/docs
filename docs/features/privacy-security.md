@@ -69,6 +69,12 @@ From version 0.14.0, our support can view your app only after you allow it, for 
 
 The [Privacy Policy](/docs/legal/privacy) has the details. See also [Location & Apple Health](/docs/features/extensions).
 
+## Connected AI apps {#connected-ai-apps}
+
+From version 0.15.0, you can let an AI app such as Claude or ChatGPT read part of your data. It is off until you connect an app, and the app can only read. See [Connected AI apps](./connected-ai-apps.md).
+
+What an app reads comes from Cadence's servers, so it needs [Cloud sync](/docs/faq/sync-and-devices). Your **logged times** and the **colours and icons** of your activities are not encrypted on the servers, so an app you allow can see them. Your **notes, pictures, modules and moments** are never shared, and your **activity names stay encrypted** unless you choose to share a name. A name you share is kept on Cadence's servers as readable text. You can pause an app, or all apps, or disconnect an app, in **Settings → Privacy → Connected AI apps**. Data an app already received is not deleted when you disconnect it.
+
 ## Analytics and diagnostics
 
 - **PostHog** receives anonymous usage events from the iPhone app (for example app opened, screen viewed) with device and app version information. It never receives your content, name or email.
@@ -81,6 +87,7 @@ We don't sell your data, show ads, or track you across other apps.
 ## Your controls
 
 - **Cloud sync**: on or off, any time (Settings → General).
+- **Connected AI apps**: choose what each app sees, pause or disconnect it (Settings → Privacy → Connected AI apps).
 - **Calendar, Location and Apple Health**: turn them off (Settings → Extensions). You can delete location and Health history there too.
 - **Linear**: disconnect it (Settings → Extensions → Linear). Do this before you delete the app, which alone may not remove the Linear sign-in.
 - **Export**: **Export all data** (Settings → General) saves your activities, hours, notes and trackers from your iPhone as a file (a ZIP if your notes have pictures). **Export all extension data** (Settings → Extensions) saves your location and Health history to a passphrase-protected file.
