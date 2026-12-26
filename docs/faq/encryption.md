@@ -53,7 +53,7 @@ From version 0.14.0, only if you allow it, for a limited time. The view is read-
 
 ## Is my data shared with third parties?
 
-We don't sell or share your data for advertising. We use a few service providers to run Cadence (sign-in, database, analytics, diagnostics and, from version 0.14.0, subscription status), listed in the [Privacy Policy](/docs/legal/privacy#service-providers).
+We don't sell or share your data for advertising. We use a few service providers to run Cadence (sign-in, database, analytics, diagnostics, email delivery and, from version 0.14.0, subscription status), listed in the [Privacy Policy](/docs/legal/privacy#service-providers).
 
 ## How do I report a security issue?
 
