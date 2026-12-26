@@ -47,10 +47,10 @@ for (const locale of locales) {
 
   const eula = fs.readFileSync(path.join(landingLegal, locale, "eula.md"), "utf8").trim();
   const h1 = eula.match(/^#\s+(.+)$/m)?.[1] ?? "EULA";
-  const title = sentenceCase(h1, locale).replace(/"/g, '\\"');
+  const title = JSON.stringify(sentenceCase(h1, locale)); // a valid YAML double-quoted string
   fs.writeFileSync(
     path.join(outDir, "eula.md"),
-    `---\nid: eula\ntitle: "${title}"\nsidebar_label: EULA\n---\n${eula}\n`,
+    `---\nid: eula\ntitle: ${title}\nsidebar_label: EULA\n---\n${eula}\n`,
   );
   console.log(`${locale}: privacy.md, eula.md`);
 }
