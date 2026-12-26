@@ -2,7 +2,7 @@
 
 # Syarat & ketentuan {#terms--conditions}
 
-_Terakhir diperbarui: 25.12.2026_
+_Terakhir diperbarui: 26.12.2026_
 
 ## Penerimaan ketentuan {#acceptance-of-terms}
 
@@ -18,7 +18,7 @@ Kami berhak mengubah Ketentuan ini kapan saja tanpa pemberitahuan. Penggunaan La
 
 ## Kekayaan intelektual {#intellectual-property}
 
-Seluruh konten, fitur, dan fungsionalitas (termasuk teks, grafik, logo, dan perangkat lunak) merupakan milik eksklusif Cadence.day dan dilindungi oleh hukum kekayaan intelektual. Tidak ada bagian yang boleh disalin, diubah, didistribusikan, atau digunakan tanpa persetujuan tertulis sebelumnya. Aplikasi mengintegrasikan layanan pihak ketiga, termasuk Clerk (proses masuk dan pengelolaan akun), Supabase (basis data dan fungsi server), PostHog (analitik produk), Sentry (laporan kerusakan dan diagnostik), Expo (pembaruan aplikasi dan pengukuran kinerja) dan, mulai versi 0.14.0, RevenueCat (status langganan). Penggunaan layanan ini tunduk pada kebijakan privasi dan ketentuan masing-masing. [Kebijakan Privasi](/id/docs/legal/privacy) kami menjelaskan apa yang diterima oleh masing-masing layanan tersebut.
+Seluruh konten, fitur, dan fungsionalitas (termasuk teks, grafik, logo, dan perangkat lunak) merupakan milik eksklusif Cadence.day dan dilindungi oleh hukum kekayaan intelektual. Tidak ada bagian yang boleh disalin, diubah, didistribusikan, atau digunakan tanpa persetujuan tertulis sebelumnya. Aplikasi mengintegrasikan layanan pihak ketiga, termasuk Clerk (proses masuk dan pengelolaan akun), Supabase (basis data dan fungsi server), PostHog (analitik produk), Sentry (laporan kerusakan dan diagnostik), Expo (pembaruan aplikasi dan pengukuran kinerja), Resend (pengiriman email) dan, mulai versi 0.14.0, RevenueCat (status langganan). Penggunaan layanan ini tunduk pada kebijakan privasi dan ketentuan masing-masing. [Kebijakan Privasi](/id/docs/legal/privacy) kami menjelaskan apa yang diterima oleh masing-masing layanan tersebut.
 
 ## Kewajiban pengguna {#user-obligations}
 

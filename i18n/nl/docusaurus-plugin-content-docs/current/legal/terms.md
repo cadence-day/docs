@@ -2,7 +2,7 @@
 
 # Algemene voorwaarden {#terms--conditions}
 
-_Laatst bijgewerkt: 25.12.2026_
+_Laatst bijgewerkt: 26.12.2026_
 
 ## Aanvaarding van de voorwaarden {#acceptance-of-terms}
 
@@ -18,7 +18,7 @@ We behouden ons het recht voor deze Voorwaarden op elk moment zonder kennisgevin
 
 ## Intellectuele eigendom {#intellectual-property}
 
-Alle inhoud, functies en functionaliteit (waaronder tekst, afbeeldingen, logo’s en software) zijn het exclusieve eigendom van Cadence.day en worden beschermd door wetgeving op het gebied van intellectuele eigendom. Niets mag worden gekopieerd, gewijzigd, gedistribueerd of gebruikt zonder voorafgaande schriftelijke toestemming. De App integreert diensten van derden, waaronder Clerk (inloggen en accountbeheer), Supabase (database en serverfuncties), PostHog (productanalyse), Sentry (crashrapporten en diagnostiek), Expo (app-updates en prestatiemetingen) en, vanaf versie 0.14.0, RevenueCat (abonnementsstatus). Het gebruik van deze diensten valt onder hun eigen privacybeleid en voorwaarden. Ons [Privacybeleid](/nl/docs/legal/privacy) legt uit wat elk van hen ontvangt.
+Alle inhoud, functies en functionaliteit (waaronder tekst, afbeeldingen, logo’s en software) zijn het exclusieve eigendom van Cadence.day en worden beschermd door wetgeving op het gebied van intellectuele eigendom. Niets mag worden gekopieerd, gewijzigd, gedistribueerd of gebruikt zonder voorafgaande schriftelijke toestemming. De App integreert diensten van derden, waaronder Clerk (inloggen en accountbeheer), Supabase (database en serverfuncties), PostHog (productanalyse), Sentry (crashrapporten en diagnostiek), Expo (app-updates en prestatiemetingen), Resend (e-mailverzending) en, vanaf versie 0.14.0, RevenueCat (abonnementsstatus). Het gebruik van deze diensten valt onder hun eigen privacybeleid en voorwaarden. Ons [Privacybeleid](/nl/docs/legal/privacy) legt uit wat elk van hen ontvangt.
 
 ## Verplichtingen van de gebruiker {#user-obligations}
 

@@ -2,7 +2,7 @@
 
 # Nutzungsbedingungen {#terms--conditions}
 
-_Zuletzt aktualisiert: 25.12.2026_
+_Zuletzt aktualisiert: 26.12.2026_
 
 ## Annahme der Bedingungen {#acceptance-of-terms}
 
@@ -18,7 +18,7 @@ Wir behalten uns das Recht vor, diese Bedingungen jederzeit ohne Vorankündigung
 
 ## Geistiges Eigentum {#intellectual-property}
 
-Alle Inhalte, Funktionen und Funktionalitäten (einschließlich Texten, Grafiken, Logos und Software) sind das ausschließliche Eigentum von Cadence.day und durch Gesetze zum Schutz des geistigen Eigentums geschützt. Kein Teil davon darf ohne vorherige schriftliche Zustimmung kopiert, verändert, verbreitet oder genutzt werden. Die App bindet Dienste Dritter ein, darunter Clerk (Anmeldung und Kontoverwaltung), Supabase (Datenbank und Serverfunktionen), PostHog (Produktanalyse), Sentry (Absturzberichte und Diagnose), Expo (App-Updates und Leistungsmessungen) und ab Version 0.14.0 RevenueCat (Abo-Status). Die Nutzung dieser Dienste unterliegt deren jeweiligen Datenschutzerklärungen und Bedingungen. Unsere [Datenschutzerklärung](/de/docs/legal/privacy) erklärt, was jeder von ihnen erhält.
+Alle Inhalte, Funktionen und Funktionalitäten (einschließlich Texten, Grafiken, Logos und Software) sind das ausschließliche Eigentum von Cadence.day und durch Gesetze zum Schutz des geistigen Eigentums geschützt. Kein Teil davon darf ohne vorherige schriftliche Zustimmung kopiert, verändert, verbreitet oder genutzt werden. Die App bindet Dienste Dritter ein, darunter Clerk (Anmeldung und Kontoverwaltung), Supabase (Datenbank und Serverfunktionen), PostHog (Produktanalyse), Sentry (Absturzberichte und Diagnose), Expo (App-Updates und Leistungsmessungen), Resend (E-Mail-Versand) und ab Version 0.14.0 RevenueCat (Abo-Status). Die Nutzung dieser Dienste unterliegt deren jeweiligen Datenschutzerklärungen und Bedingungen. Unsere [Datenschutzerklärung](/de/docs/legal/privacy) erklärt, was jeder von ihnen erhält.
 
 ## Pflichten der Nutzenden {#user-obligations}
 
