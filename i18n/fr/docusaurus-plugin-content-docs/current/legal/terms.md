@@ -2,7 +2,7 @@
 
 # Conditions générales {#terms--conditions}
 
-_Dernière mise à jour : 25.12.2026_
+_Dernière mise à jour : 26.12.2026_
 
 ## Acceptation des conditions {#acceptance-of-terms}
 
@@ -18,7 +18,7 @@ Nous nous réservons le droit de modifier les présentes Conditions à tout mome
 
 ## Propriété intellectuelle {#intellectual-property}
 
-Tous les contenus, fonctionnalités et fonctions (y compris les textes, les graphismes, les logos et les logiciels) sont la propriété exclusive de Cadence.day et sont protégés par les lois sur la propriété intellectuelle. Aucune partie ne peut être copiée, modifiée, distribuée ou utilisée sans accord écrit préalable. L’Application intègre des services tiers, dont Clerk (connexion et gestion de compte), Supabase (base de données et fonctions serveur), PostHog (analyses d’usage du produit), Sentry (rapports de plantage et diagnostics), Expo (mises à jour de l’app et mesures de performance) et, à partir de la version 0.14.0, RevenueCat (statut de l’abonnement). L’utilisation de ces services est soumise à leurs propres politiques de confidentialité et conditions. Notre [Politique de confidentialité](/fr/docs/legal/privacy) explique ce que chacun d’eux reçoit.
+Tous les contenus, fonctionnalités et fonctions (y compris les textes, les graphismes, les logos et les logiciels) sont la propriété exclusive de Cadence.day et sont protégés par les lois sur la propriété intellectuelle. Aucune partie ne peut être copiée, modifiée, distribuée ou utilisée sans accord écrit préalable. L’Application intègre des services tiers, dont Clerk (connexion et gestion de compte), Supabase (base de données et fonctions serveur), PostHog (analyses d’usage du produit), Sentry (rapports de plantage et diagnostics), Expo (mises à jour de l’app et mesures de performance), Resend (envoi d’e-mails) et, à partir de la version 0.14.0, RevenueCat (statut de l’abonnement). L’utilisation de ces services est soumise à leurs propres politiques de confidentialité et conditions. Notre [Politique de confidentialité](/fr/docs/legal/privacy) explique ce que chacun d’eux reçoit.
 
 ## Obligations de l’utilisateur {#user-obligations}
 

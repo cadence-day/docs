@@ -2,7 +2,7 @@
 
 # Warunki korzystania z usługi {#terms--conditions}
 
-_Ostatnia aktualizacja: 25.12.2026_
+_Ostatnia aktualizacja: 26.12.2026_
 
 ## Akceptacja warunków {#acceptance-of-terms}
 
@@ -18,7 +18,7 @@ Zastrzegamy sobie prawo do zmiany niniejszych Warunków w dowolnym momencie bez 
 
 ## Własność intelektualna {#intellectual-property}
 
-Wszelkie treści, funkcje i funkcjonalności (w tym tekst, grafika, logotypy i oprogramowanie) stanowią wyłączną własność Cadence.day i są chronione przepisami o własności intelektualnej. Żadna ich część nie może być kopiowana, modyfikowana, rozpowszechniana ani wykorzystywana bez uprzedniej pisemnej zgody. Aplikacja integruje usługi osób trzecich, w tym Clerk (logowanie i zarządzanie kontem), Supabase (baza danych i funkcje serwerowe), PostHog (analityka produktu), Sentry (raporty o awariach i diagnostyka), Expo (aktualizacje aplikacji i pomiary wydajności) oraz, od wersji 0.14.0, RevenueCat (stan subskrypcji). Korzystanie z tych usług podlega ich własnym politykom prywatności i warunkom. Nasza [Polityka Prywatności](/pl/docs/legal/privacy) wyjaśnia, co otrzymuje każda z nich.
+Wszelkie treści, funkcje i funkcjonalności (w tym tekst, grafika, logotypy i oprogramowanie) stanowią wyłączną własność Cadence.day i są chronione przepisami o własności intelektualnej. Żadna ich część nie może być kopiowana, modyfikowana, rozpowszechniana ani wykorzystywana bez uprzedniej pisemnej zgody. Aplikacja integruje usługi osób trzecich, w tym Clerk (logowanie i zarządzanie kontem), Supabase (baza danych i funkcje serwerowe), PostHog (analityka produktu), Sentry (raporty o awariach i diagnostyka), Expo (aktualizacje aplikacji i pomiary wydajności), Resend (wysyłka e-maili) oraz, od wersji 0.14.0, RevenueCat (stan subskrypcji). Korzystanie z tych usług podlega ich własnym politykom prywatności i warunkom. Nasza [Polityka Prywatności](/pl/docs/legal/privacy) wyjaśnia, co otrzymuje każda z nich.
 
 ## Obowiązki użytkownika {#user-obligations}
 

@@ -4,7 +4,7 @@
 
 _Data wejścia w życie: 24.12.2026_
 
-_Ostatnia aktualizacja: 25.12.2026_
+_Ostatnia aktualizacja: 26.12.2026_
 
 Cadence („my”, „nasz” lub „nas”) zobowiązuje się chronić Twoją prywatność. Niniejsza Polityka prywatności opisuje, jakie informacje gromadzą aplikacja Cadence („Aplikacja”, dystrybuowana przez Apple App Store) oraz aplikacja internetowa Cadence, gdzie są przechowywane, kto je przetwarza i jakie masz możliwości wyboru. Przyjmujemy podejście zachowawcze: gromadzimy tylko to, czego Aplikacja potrzebuje do działania i do rozwoju.
 
@@ -15,9 +15,11 @@ Cadence („my”, „nasz” lub „nas”) zobowiązuje się chronić Twoją p
 - **Nazwy aktywności, tekst notatek i zdjęcia w notatkach są szyfrowane na Twoim urządzeniu** przed zapisaniem lub wysłaniem. Pozostałe dane, takie jak godziny, które zapisujesz, nie są szyfrowane end-to-end.
 - **Kalendarz, Lokalizacja i Apple Zdrowie to opcjonalne rozszerzenia.** To, co odczytują, pozostaje na Twoim iPhonie i **nigdy nie jest do nas wysyłane**.
 - **Możesz połączyć GitHub, Linear, Spotify lub Strava, jeśli chcesz.** Twój iPhone odczytuje wtedy dane bezpośrednio z Twojego konta w tej usłudze. Cadence niczego tam nie może zmienić, a to, co odczytuje, jest **pokazywane Tobie, nigdy nie jest przechowywane i nigdy nie jest do nas wysyłane**.
-- **Jeśli subskrybujesz Cadence Pro**, płatność przyjmuje Apple. Nigdy nie otrzymujemy danych Twojej karty. RevenueCat informuje Aplikację, czy Twoja subskrypcja jest aktywna.
+- **Jeśli subskrybujesz Cadence Pro**, płatność w Aplikacji na iPhone przyjmuje Apple. W aplikacji internetowej przyjmuje ją Stripe przez kasę RevenueCat. Nigdy nie otrzymujemy danych Twojej karty. RevenueCat informuje Aplikację, czy Twoja subskrypcja jest aktywna.
+- **Możesz połączyć aplikację AI**, taką jak Claude, ChatGPT lub Cursor, i pytać ją o czas, który rejestrujesz. Może ona tylko czytać, tylko to, co jej pozwolisz zobaczyć, i **nigdy Twoich notatek ani zaszyfrowanych nazw Twoich aktywności**. W każdej chwili możesz ją wstrzymać lub odłączyć.
 - **Nasze wsparcie widzi ograniczony widok Twojego konta tylko wtedy, gdy na to pozwolisz**, na ograniczony czas, i nigdy nie widzi nazw Twoich aktywności ani notatek.
-- Korzystamy z niewielkiej liczby dostawców usług (wymienionych poniżej). Nie sprzedajemy Twoich danych, nie wykorzystujemy ich do reklamy ani nie śledzimy Cię w innych aplikacjach i witrynach internetowych.
+- **Z kontem dostajesz jeden e-mail powitalny. Przewodniki, filmy lub artykuły z dziennika wysyłamy Ci tylko wtedy, gdy się na nie zapiszesz**, i możesz się wypisać w dowolnym momencie. Te e-maile dostarcza Resend.
+- Korzystamy z niewielkiej liczby dostawców usług (wymienionych poniżej). Nie sprzedajemy Twoich danych, nie udostępniamy ich do celów reklamowych i nie śledzimy Cię w innych aplikacjach i na innych stronach.
 
 ## Gdzie przechowywane są Twoje dane {#where-your-data-is-stored}
 
@@ -49,13 +51,27 @@ Nawet w trybie lokalnym Aplikacja korzysta z naszych serwerów do:
 - Twoich **kluczy publicznych** szyfrowania, których potrzebują inne powiązane przez Ciebie urządzenia, aby odczytać Twoje zaszyfrowane dane (klucze prywatne nigdy nie opuszczają Twoich urządzeń);
 - powiązania nowego urządzenia z Twoimi kluczami szyfrowania (nie możemy odczytać kluczy);
 - próśb o usunięcie konta;
-- od wersji 0.14.0 — statusu Twojego Cadence Pro oraz dostępu dla wsparcia lub raportu dla wsparcia, jeśli na nie pozwolisz lub je wyślesz (zob. poniżej).
+- od wersji 0.15.0 status Twojego Cadence Pro oraz dostęp dla wsparcia lub raport dla wsparcia, jeśli na nie pozwolisz lub je wyślesz (patrz niżej);
+- e-mail powitalny, Twoje wybory dotyczące e-maili i e-maile, na które się zapisujesz (patrz „E-maile od nas” niżej);
+- od wersji 0.15.0 aplikacje AI, które połączysz, jeśli jakąś połączysz (patrz niżej);
+- od wersji 0.15.0 adres push Twojego iPhone’a, jeśli włączysz powiadomienia od wsparcia (patrz „Powiadomienia”).
 
 ## Informacje, które gromadzimy {#information-we-collect}
 
 ### Informacje o koncie {#account-information}
 
 Gdy zakładasz konto, nasz dostawca uwierzytelniania Clerk przetwarza Twój adres e-mail, Twoje imię i nazwisko (jeśli je podasz lub pochodzi z Apple albo Google, gdy logujesz się przez te usługi), Twoją nazwę użytkownika, Twoje zdjęcie profilowe (jeśli je dodasz lub to udostępnione przez Google, gdy logujesz się przez Google) oraz identyfikator konta Apple lub Google, przez które się logujesz. Możesz zalogować się przez **Zaloguj się przez Apple**, **Zaloguj się przez Google** lub **swój adres e-mail**: wysyłamy Ci e-mailem jednorazowy kod do logowania (konta, które mają już hasło, mogą go również używać). Funkcja Zaloguj się przez Apple pozwala ukryć przed nami Twój adres e-mail. Nie otrzymujemy Twojego hasła do Apple ani Google. Przechowujemy też w Clerk niewielkie ustawienia konta, takie jak to, czy ukończono wprowadzenie, jaką wersję Aplikacji ostatnio używano i czy korzysta się z aplikacji internetowej.
+
+**E-maile od nas**
+
+Dotyczy to Ciebie, jeśli masz konto.
+
+- **E-mail powitalny.** Nowe konto dostaje jeden e-mail powitalny, z linkiem do krótkiego filmu wprowadzającego, pierwszymi krokami i linkiem do Twoich wyborów dotyczących e-maili. To wiadomość serwisowa o Twoim koncie, bez żadnej promocji, więc nie musisz się na nią zapisywać.
+- **E-maile promocyjne, tylko jeśli się zapiszesz.** Są dwa tematy: **Przewodniki i filmy** oraz **Dziennik** (nowe artykuły). Oba są wyłączone, dopóki ich nie włączysz: polem przy rejestracji, które nie jest zaznaczone za Ciebie, przełącznikami w Ustawieniach lub na stronie preferencji e-mail, do której prowadzą linki w naszych e-mailach.
+- **Wypisanie się.** Każdy e-mail promocyjny ma link do wypisania się jednym kliknięciem. Możesz też wyłączyć temat w Ustawieniach lub na stronie preferencji albo poprosić nas o to pod adresem [admin@cadence.day](mailto:admin@cadence.day).
+- **Zapis Twojego wyboru.** Jako dowód tego, na co się zgodziłeś, przechowujemy na naszych serwerach, razem z Twoim kontem, Twój obecny wybór dla każdego tematu oraz historię każdego zapisu i wypisu, z datą i miejscem, w którym go dokonałeś. Przechowujemy też informację, które e-maile zakolejkowaliśmy lub wysłaliśmy do Ciebie i kiedy, aby nie dostać tego samego dwa razy.
+- **Linki.** Linki do preferencji i wypisania zawierają losowy kod utworzony dla Twojego konta. Nie jest to Twój adres e-mail ani identyfikator Twojego konta.
+- **Dostarczanie.** **Resend** dostarcza te e-maile w naszym imieniu. Otrzymuje Twój adres e-mail i sam e-mail, razem z tymi linkami, i prowadzi dzienniki dostarczania. Resend przechowuje te dane w Stanach Zjednoczonych ([Resend i RODO](https://resend.com/security/gdpr)).
 
 ### Twoje treści ze śledzenia czasu {#your-time-tracking-content}
 
@@ -69,17 +85,18 @@ Te treści pozostają na Twoim iPhonie, chyba że Synchronizacja w chmurze jest 
 
 ### Subskrypcja Cadence Pro {#cadence-pro-subscription}
 
-Dotyczy to wersji 0.14.0 Aplikacji i nowszych.
+Dotyczy to wersji 0.15.0 Aplikacji i nowszych. Możesz subskrybować w Aplikacji na iPhone lub w aplikacji internetowej Cadence.
 
-- **Apple** sprzedaje subskrypcję i przyjmuje płatność, zgodnie z Twoją umową z Apple. Nie otrzymujemy danych Twojej karty ani konta bankowego.
-- **RevenueCat** sprawdza zakup w Apple i informuje Aplikację oraz nasze serwery, czy Cadence Pro jest aktywne. Otrzymuje Twój **identyfikator konta Cadence** i Twoje **informacje o zakupie** od Apple: produkt, cenę, walutę i kraj App Store, daty zakupu, odnowienia, wygaśnięcia, anulowania lub zwrotu oraz to, czy korzystasz z bezpłatnego okresu próbnego. Jak przy każdym połączeniu z internetem, otrzymuje też Twój adres IP i szczegóły techniczne, takie jak wersje Aplikacji i systemu operacyjnego. Gdy masz zalogowane konto bez aktywnej subskrypcji, Aplikacja nadal pyta RevenueCat, czy istnieje zakup, więc RevenueCat otrzymuje wtedy również Twój identyfikator konta.
-- **Nie** wysyłamy do RevenueCat Twojego imienia i nazwiska, adresu e-mail ani niczego, co zapisujesz w Cadence, i nie używamy go do reklamy.
+- **W Aplikacji na iPhone Apple** sprzedaje subskrypcję i przyjmuje płatność, zgodnie z Twoją umową z Apple. Nie otrzymujemy danych Twojej karty ani konta bankowego.
+- **W aplikacji internetowej sami sprzedajemy subskrypcję** (Cadence jest sprzedawcą, zwanym też merchant of record), przez kasę dostarczaną przez **RevenueCat**, który korzysta ze **Stripe** do przetwarzania płatności. Kasa prosi o Twój adres e-mail, dane płatnicze i dane adresu rozliczeniowego potrzebne do obliczenia podatku; uzupełnia Twój kraj na podstawie adresu IP i możesz go zmienić. **Stripe** przetwarza Twoje dane płatnicze. Ani my, ani RevenueCat nie otrzymujemy numeru Twojej karty. RevenueCat używa adresu e-mail, który wpiszesz, do wysyłania Ci potwierdzeń i e-maili o Twojej subskrypcji, takich jak jej potwierdzenie, odnowienia i problemy z płatnością, każdy z linkiem do zarządzania nią. Jeśli wpiszesz kod rabatowy, RevenueCat otrzymuje kod i go stosuje. Stripe używa też informacji o płatności do zapobiegania nadużyciom, zgodnie z własną polityką prywatności.
+- **RevenueCat** informuje Aplikację i nasze serwery, czy Cadence Pro jest aktywny. Otrzymuje Twój **identyfikator konta Cadence** i Twoje **informacje o zakupie**, od Apple lub ze swojej własnej kasy w sieci: produkt, cenę, walutę i kraj, ewentualny kod rabatowy, daty zakupu, odnowienia, wygaśnięcia, anulowania lub zwrotu oraz to, czy korzystasz z bezpłatnego okresu próbnego. Jak przy każdym połączeniu z internetem otrzymuje też Twój adres IP i dane techniczne, takie jak wersje Aplikacji i systemu operacyjnego. Gdy jesteś zalogowany bez aktywnej subskrypcji, Aplikacja nadal pyta RevenueCat, czy istnieje zakup, więc RevenueCat otrzymuje wtedy również Twój identyfikator konta.
+- **Nie** wysyłamy RevenueCat Twojego imienia i nazwiska, adresu e-mail ani niczego, co rejestrujesz w Cadence, i nie używamy go do reklam. W sieci adres e-mail wpisujesz sam w kasie RevenueCat.
 - **Na naszych serwerach** przechowujemy, wraz z Twoim identyfikatorem konta, stan Twojej subskrypcji: produkt, sklep, to, czy jest aktywna, próbna, odnawiana lub anulowana, powiązane daty oraz łącze do zarządzania nią. Przechowujemy też wiadomości, które RevenueCat wysyła nam o jej zmianach. Nie zawierają one ceny.
 - Jeśli korzystasz z Aplikacji bez konta, nie możesz subskrybować, a Aplikacja nie łączy się z RevenueCat.
 
 ### Dostęp dla wsparcia i raporty dla wsparcia (opcjonalne) {#support-access-and-support-reports-optional}
 
-Dotyczy to wersji 0.14.0 Aplikacji i nowszych, i tylko wtedy, gdy masz konto. Służy temu, abyśmy mogli pomóc Ci w razie problemu.
+Dotyczy to wersji 0.15.0 Aplikacji i nowszych, i tylko wtedy, gdy masz konto. Służy temu, abyśmy mogli pomóc Ci w razie problemu.
 
 **Dostęp dla wsparcia.** Nasze wsparcie może poprosić o wgląd w Twoje konto, podając powód, taki jak synchronizacja lub brakujące nazwy. Prośba pojawia się w Aplikacji. **Wsparcie niczego nie widzi, dopóki na to nie pozwolisz.**
 
@@ -134,6 +151,25 @@ Te rozszerzenia pokazują, co zrobiono w innej usłudze, obok godzin, które zap
 - **Czego dowiaduje się usługa.** Twój iPhone łączy się z usługą bezpośrednio, więc usługa otrzymuje Twój adres IP i widzi, która aplikacja o co prosi. Przetwarza to, a także Twoje konto, zgodnie z własną polityką prywatności: [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), [Linear](https://linear.app/privacy), [Spotify](https://www.spotify.com/legal/privacy-policy/), [Strava](https://www.strava.com/legal/privacy).
 - **Rozłączanie.** **Ustawienia > Rozszerzenia**, następnie usługa, następnie **Rozłącz** usuwa logowanie z Twojego iPhone’a. W przypadku GitHub, Linear i Strava Aplikacja prosi też usługę o jego anulowanie. Spotify nie oferuje takiej możliwości z poziomu Aplikacji, więc możesz też usunąć dostęp na swoim koncie Spotify. **Rozłącz i usuń dane** usuwa również wpisany przez Ciebie Client ID i Client Secret. Wylogowanie z Cadence usuwa to wszystko z Twojego iPhone’a, podobnie jak usunięcie konta.
 
+### Połączone aplikacje AI (opcjonalnie) {#connected-ai-apps-optional}
+
+Dotyczy to wersji 0.15.0 Aplikacji i nowszych. Możesz połączyć aplikację AI, taką jak Claude, ChatGPT lub Cursor, ze swoim kontem Cadence i pytać ją o zarejestrowany czas. W aplikacji AI dodajesz konektor z adresem `https://app.cadence.day/mcp` i logujesz się swoim kontem Cadence. Połączyć mogą się tylko aplikacje AI z listy Cadence. Zarządzasz nimi w **Ustawienia > Prywatność > Połączone aplikacje AI**, w Aplikacji na iPhone i w aplikacji internetowej.
+
+Aplikacja AI czyta to, co jest na Twoim koncie Cadence na naszych serwerach, więc Synchronizacja w chmurze musi być włączona. To, co rejestrujesz przy wyłączonej Synchronizacji w chmurze, zostaje na Twoim iPhonie i żadna aplikacja AI nie może tego odczytać.
+
+- **Logowanie.** Logujesz się przez Clerk, naszego dostawcę uwierzytelniania, za pomocą OAuth. Aplikacja AI otrzymuje token dostępu do Twojego konta Cadence, nigdy Twoje hasło. Nasz serwer sprawdza token w Clerk przy każdym żądaniu.
+- **Co aplikacja AI może czytać.** Wybierasz to osobno dla każdej aplikacji, na jej ekranie:
+  - **Zarejestrowany czas** (włączony po połączeniu): kiedy zaczyna się i kończy każdy z Twoich przedziałów czasu, z kodem zamiast nazwy aktywności, oraz sumy z nich obliczone.
+  - **Aktywności** (włączone po połączeniu): kolor i ikona każdej aktywności oraz to, czy jest zarchiwizowana, z tym samym kodem.
+  - **Nazwy aktywności** (wyłączone, dopóki ich nie włączysz): tylko nazwy, które zdecydujesz się udostępnić, jedna po drugiej, i które możesz przeformułować dla aplikacji AI. **Udostępniona nazwa nie jest szyfrowana end-to-end.** Jest wysyłana do Cadence i przechowywana na naszych serwerach jako czytelny tekst, a każda połączona aplikacja AI, która może widzieć nazwy, może ją odczytać. Jest usuwana z naszych serwerów, gdy tylko żadna połączona aplikacja nie może widzieć nazw.
+  - **Jak daleko wstecz:** ostatnie 30 dni, 90 dni (domyślnie), 1 rok lub wszystko.
+- **Czego aplikacja AI nigdy nie może czytać:** Twoich notatek, zdjęć w notatkach, modułów i momentów, nazw aktywności, których nie udostępniasz (pozostają zaszyfrowane), danych Twojego konta i Twoich kluczy szyfrowania. Może tylko czytać: nie może niczego tworzyć, zmieniać ani usuwać w Cadence.
+- **Dostawca AI.** To, co Cadence zwraca aplikacji AI, otrzymuje firma, która ją prowadzi, zgodnie z Twoją umową z tą firmą i jej polityką prywatności, nie naszą. Aplikacja AI może mieć inne narzędzia, które mogą przekazywać to, co odczyta, a my nie możemy tego powstrzymać. Gdy wstrzymasz lub odłączysz aplikację, to, co już otrzymała, nie jest usuwane.
+- **Hosting Expo przekazuje żądania dalej.** Nasz adres `app.cadence.day` jest hostowany przez Expo, którego hosting działa na Cloudflare. Każde żądanie aplikacji AI, z jej tokenem dostępu i adresem IP, z którego pochodzi, przechodzi przez hosting Expo do naszego serwera w Supabase, a odpowiedź wraca tą samą drogą. Nasz kod tam niczego nie przechowuje i niczego nie zapisuje w dzienniku o żądaniu ani odpowiedzi. Expo może zapisywać dane techniczne każdego żądania, takie jak czas i adres, zgodnie z własną polityką prywatności.
+- **Dziennik dostępu.** Dla każdego żądania aplikacji AI przechowujemy czas, to, która to była aplikacja, o co prosiła (na przykład „odczytaj Twój zarejestrowany czas”), ile wyników otrzymała oraz czy żądanie zostało dozwolone, czy odrzucone i dlaczego. Nigdy nie przechowujemy pytań, które zadajesz aplikacji AI, szczegółów żądania ani odpowiedzi. Ostatnie 20 żądań każdej aplikacji zobaczysz na jej ekranie. **Dziennik dostępu jest usuwany po 90 dniach.**
+- **Co przechowujemy o każdym połączeniu:** nazwę i adres internetowy aplikacji, to, co jej pozwalasz zobaczyć i jak daleko wstecz, czy jest aktywna, wstrzymana lub odłączona oraz kiedy ją połączyłeś i ostatnio z niej korzystałeś. Przechowujemy to, dopóki nie usuniesz konta. Dziennik techniczny naszego serwera zapisuje rodzaj żądania, czy zostało dozwolone i jak długo trwało, nigdy kto pytał, która to była aplikacja ani o co pytano lub co odpowiedziano.
+- **Wstrzymywanie i odłączanie.** **Zezwalaj aplikacjom AI na czytanie moich danych** wstrzymuje wszystkie aplikacje naraz. Na ekranie każdej aplikacji możesz wyłączyć to, co może widzieć, wstrzymać ją lub odłączyć. Zmiana obowiązuje od następnego żądania aplikacji. Odłączona aplikacja jest odrzucana, nawet jeśli zaloguje się ponownie, dopóki jej znowu nie zezwolisz, i wtedy nie widzi żadnych nazw aktywności, dopóki ich ponownie nie włączysz. Aplikacja nieużywana przez 90 dni jest wstrzymywana automatycznie. Odłączenie od razu blokuje aplikację w Cadence; możesz też usunąć Cadence w ustawieniach samej aplikacji AI.
+
 ### Aparat i zdjęcia {#camera-and-photos}
 
 - **Aparat**: do skanowania kodu QR, gdy wiążesz nowe urządzenie z Twoimi kluczami szyfrowania, oraz do zrobienia zdjęcia profilowego, jeśli tak zdecydujesz.
@@ -143,7 +179,14 @@ Aplikacja nie ma dostępu do Twoich kontaktów ani mikrofonu i nie nagrywa dźwi
 
 ### Powiadomienia {#notifications}
 
-Opcjonalne codzienne przypomnienie jest planowane na Twoim iPhonie. Aplikacja nie korzysta z powiadomień push i nie żąda tokena push.
+Opcjonalne codzienne przypomnienie jest planowane na Twoim iPhonie. Nie korzysta z powiadomień push.
+
+**Powiadomienia od wsparcia (opcjonalnie).** Dotyczy to wersji 0.15.0 Aplikacji na iPhone i nowszych, i tylko wtedy, gdy masz konto. Możesz poprosić o powiadomienie, gdy nasze wsparcie poprosi o wgląd w Twoje konto: włącz **Powiadom mnie, gdy wsparcie o to prosi** w **Ustawienia > Pomoc > Dostęp dla wsparcia** lub zaraz po wysłaniu raportu dla wsparcia i zezwól na powiadomienia, gdy zapyta o to iOS. Dopiero wtedy Aplikacja otrzymuje adres push dla tego iPhone’a i zapisuje go na naszych serwerach, razem z identyfikatorem Twojego konta i losowym identyfikatorem, który Aplikacja tworzy dla tego iPhone’a (nie identyfikatorem Apple dla Twojego urządzenia).
+
+- **Jak jest wysyłane.** Gdy wsparcie prosi o wgląd w Twoje konto, nasz serwer wysyła powiadomienie „Cadence support has a question for you” przez **usługę push Expo**, która przekazuje je do **Apple Push Notification service**, a ta dostarcza je na Twój iPhone. Otrzymują one adres push i to zdanie. Powiadomienie nigdy nie mówi, czego dotyczy prośba, i nie zawiera niczego, co rejestrujesz. Dostajesz najwyżej jedno na prośbę. Dotknięcie go otwiera prośbę w Aplikacji; samo nigdy niczego nie zatwierdza.
+- **Wyłączanie.** Gdy je wyłączysz, wylogujesz się lub usuniesz konto, adres push jest usuwany z naszych serwerów, a Aplikacja prosi też iOS, aby nie przyjmował już dla niej powiadomień push. Ten drugi krok działa bez połączenia, więc nie dostajesz więcej powiadomień, nawet jeśli nasz serwer jest nieosiągalny.
+- **Jeśli nasz serwer nie odpowiada, gdy się wylogowujesz.** Aplikacja czeka do 4 sekund. Jeśli do tego czasu nasz serwer nie odpowie, nadal nie dostajesz powiadomień, ale adres push może zostać na naszych serwerach, dopóki nie otworzysz Aplikacji na tym iPhonie z tym samym kontem, inne konto nie włączy powiadomień od wsparcia na tym iPhonie, Expo nie zgłosi adresu jako nieważnego lub nie minie 120 dni. Do tej ponownej próby Aplikacja zachowuje na iPhonie tylko identyfikator Twojego konta, nigdy Twoje logowanie.
+- **Wygaśnięcie.** Adres push, którego Aplikacja nie potwierdziła przez 120 dni, jest usuwany. Konto przechowuje adresy push dla najwyżej 10 iPhone’ów; te nieodnotowane najdłużej są usuwane w pierwszej kolejności.
 
 ### Analityka produktu (PostHog) {#product-analytics-posthog}
 
@@ -163,41 +206,49 @@ Wykorzystujemy Twoje informacje, aby:
 
 - udostępniać Aplikację i Twoje konto, w tym logowanie, Synchronizację w chmurze, aplikację internetową i wiązanie urządzeń;
 - pokazywać Twoje aktywności, czas, notatki, zdjęcia, miary, wnioski oraz, jeśli je włączysz, wydarzenia z kalendarza, mapę, odczyty Zdrowia i informacje z połączonych usług;
-- zapewniać Cadence Pro, jeśli subskrybujesz, i stosować ograniczenia planu bezpłatnego;
+- udostępniać Cadence Pro, jeśli subskrybujesz, w Aplikacji lub w sieci, i stosować limity planu bezpłatnego;
+- odpowiadać aplikacjom AI, które połączysz, tylko tym, co im pozwolisz zobaczyć, i pokazywać Ci, o co pytały;
 - pomagać Ci, gdy zwracasz się do wsparcia, w ramach dostępu, na który pozwalasz, lub raportu, który wysyłasz;
+- wysłać Ci e-mail powitalny oraz, jeśli się zapiszesz, przewodniki, filmy i artykuły z dziennika;
 - znajdować i naprawiać problemy oraz ulepszać Aplikację.
 
-Nie sprzedajemy, nie wynajmujemy ani nie udostępniamy Twoich danych osobowych w celach reklamowych lub marketingowych i nie śledzimy Cię w aplikacjach ani witrynach internetowych innych firm. Dane możemy ujawniać wyłącznie wtedy, gdy wymaga tego prawo (na przykład w celu wykonania prawomocnego nakazu sądowego).
+Nie sprzedajemy, nie wynajmujemy ani nie udostępniamy Twoich danych osobowych innym na ich cele reklamowe lub marketingowe i nie śledzimy Cię w aplikacjach ani na stronach innych firm. Resend wysyła nasze własne e-maile w naszym imieniu, jako nasz dostawca usług. Dane możemy ujawnić tylko wtedy, gdy wymaga tego prawo (na przykład w celu wykonania ważnego nakazu sądowego).
 
 ## Podstawy prawne {#legal-bases}
 
 Zgodnie z unijnym Ogólnym rozporządzeniem o ochronie danych (RODO) opieramy się na następujących podstawach prawnych:
 
-- **Aby świadczyć usługę, do której się zapisano (wykonanie umowy):** Twoje konto i logowanie, klucze szyfrowania i wiązanie urządzeń, Synchronizacja w chmurze, zdjęcia w notatkach i aplikacja internetowa, Cadence Pro i status jego subskrypcji, eksport danych oraz usunięcie konta.
+- **Aby świadczyć usługę, do której się zapisano (wykonanie umowy):** Twoje konto i logowanie, klucze szyfrowania i wiązanie urządzeń, Synchronizacja w chmurze, zdjęcia w notatkach i aplikacja internetowa, Cadence Pro, płatność za niego w sieci i status jego subskrypcji, e-mail powitalny, eksport danych oraz usunięcie konta.
 - **Nasz prawnie uzasadniony interes w utrzymaniu działania Cadence i jego ulepszaniu:** raporty o awariach i diagnostyka (Sentry), analityka produktu (PostHog) i pomiary wydajności (Expo). Nigdy nie obejmują one treści, które zapisujesz.
 - **Twoja zgoda:** Kalendarz, Lokalizacja i Apple Zdrowie. Włączasz je samodzielnie, iOS prosi o Twoją zgodę, a Ty możesz ją w dowolnym momencie cofnąć w Ustawienia > Rozszerzenia, w Ustawieniach iOS lub w aplikacji Zdrowie. Cofnięcie nie wpływa na to, co zapisano wcześniej; aby to usunąć, skorzystaj z opcji usuwania.
 - **Twoja zgoda, także w przypadku połączonych usług:** GitHub, Linear, Spotify i Strava. Każdą z nich łączysz samodzielnie i możesz ją w dowolnym momencie rozłączyć w Ustawienia > Rozszerzenia.
-- **Twoja zgoda, w przypadku dostępu dla wsparcia i raportów dla wsparcia:** każdą prośbę zatwierdzasz, a każdy raport wysyłasz samodzielnie. Dostęp dla wsparcia możesz w dowolnym momencie zakończyć w Ustawienia > Pomoc > Dostęp dla wsparcia.
-- **Obowiązki prawne:** gdy prawo wymaga od nas przechowywania lub ujawnienia informacji.
+- **Twoja zgoda, w przypadku dostępu dla wsparcia i raportów dla wsparcia:** każdą prośbę zatwierdzasz, a każdy raport wysyłasz samodzielnie. Dostęp dla wsparcia możesz w dowolnym momencie zakończyć w Ustawienia > Pomoc > Dostęp dla wsparcia. To samo dotyczy powiadomień od wsparcia: włączasz je sam i możesz je w dowolnym momencie wyłączyć w Ustawienia > Pomoc > Dostęp dla wsparcia.
+- **Twoja zgoda, w przypadku e-maili promocyjnych:** przewodników, filmów i artykułów z dziennika. Zapisujesz się na każdy temat i możesz w dowolnym momencie cofnąć zgodę, jak opisano w „E-maile od nas”. Cofnięcie zgody nie wpływa na e-maile wysłane wcześniej.
+- **Twoja zgoda, w przypadku połączonych aplikacji AI:** sam łączysz każdą aplikację AI, wybierasz, co może widzieć, i wybierasz każdą nazwę aktywności, którą udostępniasz. Dziennik dostępu jest tego częścią, abyś mógł zobaczyć, o co pytała każda aplikacja. Zgodę możesz w dowolnym momencie cofnąć, wyłączając dany rodzaj, wstrzymując aplikację, wstrzymując wszystkie aplikacje lub odłączając jedną w Ustawienia > Prywatność > Połączone aplikacje AI. Cofnięcie zgody nie wpływa na to, co aplikacja otrzymała wcześniej.
+- **Obowiązki prawne:** gdy prawo wymaga od nas przechowywania lub ujawnienia informacji, w tym możliwości wykazania, że wyraziłeś zgodę na e-maile.
 
 ## Dostawcy usług {#service-providers}
 
 Korzystamy z następujących dostawców do prowadzenia Cadence. Każdy z nich przetwarza dane wyłącznie po to, aby świadczyć nam swoją usługę, zgodnie z własną polityką prywatności:
 
-- **Clerk**: logowanie i zarządzanie kontem (e-mail, imię i nazwisko, nazwa użytkownika, zdjęcie profilowe, identyfikator konta Apple lub Google, ustawienia konta). [Polityka prywatności Clerk](https://clerk.com/privacy)
-- **Supabase**: nasza baza danych, przechowywanie plików i funkcje serwerowe (zsynchronizowane dane Twojego konta i zaszyfrowane zdjęcia, gdy Synchronizacja w chmurze jest włączona, klucze publiczne szyfrowania, status Cadence Pro, dostęp dla wsparcia i raporty, usunięcie konta). [Polityka prywatności Supabase](https://supabase.com/privacy)
+- **Clerk**: logowanie i zarządzanie kontem (e-mail, imię i nazwisko, nazwa użytkownika, zdjęcie profilowe, identyfikator konta Apple lub Google, ustawienia konta) oraz od wersji 0.15.0 logowanie aplikacji AI, które połączysz, i sprawdzanie ich tokenów dostępu. [Polityka prywatności Clerk](https://clerk.com/privacy)
+- **Supabase**: nasza baza danych, przechowywanie plików i funkcje serwerowe (zsynchronizowane dane Twojego konta i zaszyfrowane zdjęcia, gdy Synchronizacja w chmurze jest włączona, klucze publiczne szyfrowania, status Cadence Pro, dostęp dla wsparcia i raporty, wybory dotyczące e-maili i ich wysyłka, adresy push powiadomień od wsparcia, połączone aplikacje AI, ich dziennik dostępu i nazwy, które z nimi udostępniasz, usunięcie konta). [Polityka prywatności Supabase](https://supabase.com/privacy)
 - **PostHog**: analityka produktu, jak opisano powyżej, w jego chmurze w UE. [Polityka prywatności PostHog](https://posthog.com/privacy)
 - **Sentry**: raporty o awariach i diagnostyka, jak opisano powyżej. [Polityka prywatności Sentry](https://sentry.io/privacy/)
-- **Expo**: aktualizacje aplikacji i pomiary wydajności, jak opisano powyżej. [Polityka prywatności Expo](https://expo.dev/privacy)
-- **RevenueCat** (od wersji 0.14.0): status subskrypcji, jak opisano powyżej (identyfikator konta i informacje o zakupie). [Polityka prywatności RevenueCat](https://www.revenuecat.com/privacy)
-- **Apple**: App Store i zakupy w aplikacji, Zaloguj się przez Apple, Kalendarz, Apple Zdrowie, Mapy Apple i Kopia iCloud, zgodnie z Twoją umową z Apple.
+- **Expo**: aktualizacje aplikacji i pomiary wydajności, jak opisano powyżej, oraz hosting aplikacji internetowej pod adresem `app.cadence.day`, który od wersji 0.15.0 przekazuje też do naszego serwera żądania połączonych aplikacji AI. Hosting Expo działa na Cloudflare. Od wersji 0.15.0 usługa push Expo wysyła też powiadomienia od wsparcia, jeśli je włączysz (adres push Twojego iPhone’a i zdanie powiadomienia). [Polityka prywatności Expo](https://expo.dev/privacy)
+- **RevenueCat** (od wersji 0.15.0): status subskrypcji i kasa w sieci, jak opisano powyżej (identyfikator konta, informacje o zakupie oraz w sieci Twój adres e-mail i ewentualny kod rabatowy). [Polityka prywatności RevenueCat](https://www.revenuecat.com/privacy)
+- **Stripe** (od wersji 0.15.0): przetwarza płatność, gdy subskrybujesz w sieci, jak opisano powyżej (Twoje dane płatnicze i dane adresu rozliczeniowego). [Polityka prywatności Stripe](https://stripe.com/privacy)
+- **Resend**: dostarczanie e-maili, jak opisano w „E-maile od nas” (Twój adres e-mail i e-maile, które Ci wysyłamy). [Polityka prywatności Resend](https://resend.com/legal/privacy-policy)
+- **Apple**: App Store i zakupy w aplikacji, Zaloguj się przez Apple, Apple Push Notification service (dla powiadomień od wsparcia, jeśli je włączysz), Kalendarz, Apple Zdrowie, Mapy Apple i Kopia iCloud, zgodnie z Twoją umową z Apple.
 - **Google**: Zaloguj się przez Google, jeśli z niego korzystasz, zgodnie z Twoją umową z Google.
 
 **GitHub, Linear, Spotify i Strava** nie są naszymi dostawcami usług. Jeśli połączysz którąś z nich, Twój iPhone odczytuje dane z Twojego konta tam, zgodnie z Twoją własną umową z tą usługą. Nie wysyłamy do nich niczego, co zapisujesz w Cadence. Nasza funkcja serwerowa do logowania w GitHub i Linear działa w Supabase.
 
+**Aplikacje AI, które połączysz,** także nie są naszymi dostawcami usług. Firma, która prowadzi każdą z nich, otrzymuje to, co Cadence jej zwraca, zgodnie z Twoją własną umową z tą firmą.
+
 ## Międzynarodowe transfery danych {#international-data-transfers}
 
-Dążymy do tego, aby Twoje dane były przetwarzane w Unii Europejskiej, która jest naszym głównym rynkiem. Na przykład nasza analityka produktu jest przechowywana w chmurze PostHog w UE we Frankfurcie w Niemczech. Niektórzy z naszych dostawców mają siedzibę w innych krajach lub korzystają z infrastruktury w innych krajach. Clerk, Sentry, Expo i RevenueCat są na przykład firmami ze Stanów Zjednoczonych. Obsługujemy też użytkowników w Stanach Zjednoczonych i w Azji (Singapur), więc Twoje dane mogą być tam również przetwarzane.
+Dążymy do tego, aby Twoje dane były przetwarzane w Unii Europejskiej, która jest naszym głównym rynkiem. Na przykład nasza analityka produktu jest przechowywana w chmurze PostHog w UE we Frankfurcie, w Niemczech. Niektórzy nasi dostawcy mają siedzibę w innych krajach lub korzystają tam z infrastruktury. Clerk, Sentry, Expo, RevenueCat, Resend i Stripe są na przykład firmami ze Stanów Zjednoczonych. Obsługujemy też użytkowników w Stanach Zjednoczonych i w Azji (Singapur), więc Twoje dane mogą być przetwarzane również tam.
 
 Gdy dane osobowe z UE są przekazywane poza UE, nasi dostawcy podają we własnej publicznej dokumentacji, że chronią transfer w następujący sposób:
 
@@ -206,9 +257,11 @@ Gdy dane osobowe z UE są przekazywane poza UE, nasi dostawcy podają we własne
 - **Sentry**: unijno-amerykańskie Ramy Prywatności Danych, z unijnymi Standardowymi Klauzulami Umownymi jako rozwiązaniem zapasowym ([Sentry DPA](https://sentry.io/legal/dpa/)).
 - **Expo**: unijno-amerykańskie Ramy Prywatności Danych oraz Standardowe Klauzule Umowne lub inne odpowiednie mechanizmy, gdy są wymagane ([Polityka prywatności Expo](https://expo.dev/privacy)).
 - **RevenueCat**: unijne Standardowe Klauzule Umowne ([RevenueCat DPA](https://www.revenuecat.com/dpa)).
+- **Stripe**: EU-U.S. Data Privacy Framework ([Polityka prywatności Stripe](https://stripe.com/privacy)).
+- **Resend**: standardowe klauzule umowne UE oraz certyfikacja w ramach EU-U.S. Data Privacy Framework ([Resend i RODO](https://resend.com/security/gdpr), [DPA Resend](https://resend.com/legal/dpa)).
 - **PostHog**: dane są przechowywane w jego chmurze w UE ([Przewodnik PostHog po RODO](https://posthog.com/docs/privacy/gdpr-compliance)).
 
-Jeśli połączysz GitHub, Linear, Spotify lub Strava, Twój iPhone łączy się z tą usługą bezpośrednio. Może ona przetwarzać żądanie poza UE, na przykład w Stanach Zjednoczonych, zgodnie z własną polityką prywatności.
+Jeśli połączysz GitHub, Linear, Spotify lub Strava, Twój iPhone łączy się z tą usługą bezpośrednio. Może ona przetwarzać żądanie poza UE, na przykład w Stanach Zjednoczonych, zgodnie z własną polityką prywatności. To samo dotyczy firmy, która prowadzi połączoną przez Ciebie aplikację AI, i tego, co otrzymuje od Cadence. Żądania aplikacji AI przechodzą przez hosting Expo, który działa w sieci Cloudflare i może przetwarzać je poza UE.
 
 O więcej informacji o tych zabezpieczeniach możesz poprosić pod adresem [admin@cadence.day](mailto:admin@cadence.day).
 
@@ -228,12 +281,14 @@ Możesz:
 - **Zachować swoje dane na iPhonie**, pozostawiając Synchronizację w chmurze wyłączoną, lub w dowolnym momencie zatrzymać synchronizację.
 - **Wyłączyć Kalendarz, Lokalizację lub Zdrowie** w Ustawienia > Rozszerzenia i cofnąć uprawnienie w Ustawieniach iOS lub w aplikacji Zdrowie.
 - **Rozłączyć GitHub, Linear, Spotify lub Strava** w Ustawienia > Rozszerzenia i usunąć dostęp Cadence na swoim koncie w tych usługach.
+- **Wstrzymać lub odłączyć aplikacje AI**, zmienić to, co każda z nich może widzieć, i zobaczyć, o co każda pytała, w Ustawienia > Prywatność > Połączone aplikacje AI.
+- **Przestać otrzymywać e-maile promocyjne** za pomocą linku do wypisania się w każdym takim e-mailu, przełączników w Ustawieniach lub strony preferencji e-mail.
 - **Usuwać** pojedyncze wpisy i zdjęcia, swoją historię lokalizacji lub historię zdrowia w Aplikacji.
 - **Eksportować** swoje dane:
   - **Ustawienia > Ogólne > Eksportuj wszystkie dane** zapisuje Twoje aktywności, bloki czasu, notatki, miary i wpisy miar z Twojego iPhone’a w czytelnej postaci (Aplikacja odszyfrowuje je na Twoim iPhonie na potrzeby pliku). Jeśli masz zdjęcia w notatkach, plik jest archiwum ZIP, które zawiera także zdjęcia, odszyfrowane na Twoim iPhonie, oraz listę zdjęć, których nie udało się dołączyć (na przykład jeszcze niepobranego na ten iPhone). Plik jest tworzony na Twoim iPhonie i przekazywany do arkusza udostępniania iOS; nie otrzymujemy jego kopii.
   - **Ustawienia > Rozszerzenia > Eksportuj wszystkie dane rozszerzeń** zapisuje Twoją historię lokalizacji i Zdrowia w pliku chronionym wybraną przez Ciebie frazą hasłową, który możesz zaimportować na innym iPhonie. Nie możemy odzyskać frazy hasłowej.
 - **Usunąć swoje konto** (zob. poniżej).
-- **Zwrócić się do nas** o dostęp do swoich danych, ich poprawienie, eksport lub usunięcie albo o ograniczenie ich wykorzystywania lub wniesienie sprzeciwu wobec niego. Masz też prawo wnieść skargę do organu ochrony danych.
+- **Poprosić nas** o dostęp do Twoich danych, ich sprostowanie, eksport lub usunięcie albo o ograniczenie ich wykorzystywania lub wniesienie sprzeciwu. Kopia danych na Twoim koncie Cadence obejmuje Twoje połączone aplikacje AI pod kluczem `ai_apps`: każde połączenie i jego ustawienia, nazwy, które udostępniasz, i dziennik dostępu. Masz też prawo złożyć skargę do organu ochrony danych.
 
 Aby skorzystać z któregokolwiek z tych praw, skontaktuj się z nami: [admin@cadence.day](mailto:admin@cadence.day) lub [dev@cadence.day](mailto:dev@cadence.day).
 
@@ -248,7 +303,7 @@ Konto możesz usunąć w Aplikacji: **Ustawienia > Konto > Usuń konto** (wymaga
 3. Pozostałe dane przechowywane na Twoim koncie Cadence są **zaplanowane do trwałego usunięcia po 7 dniach**.
 4. Aplikacja Cię wylogowuje.
 
-Dane usuwane po 7 dniach obejmują status Twojej subskrypcji oraz wszelkie prośby, widoki i raporty dla wsparcia. Prosimy też RevenueCat o usunięcie jego zapisu o Tobie. **Usunięcie konta nie anuluje subskrypcji Cadence Pro**: anuluj ją w ustawieniach swojego konta Apple, w przeciwnym razie Apple będzie nadal Cię obciążać. Apple prowadzi własny rejestr Twoich zakupów.
+Dane usuwane po 7 dniach obejmują status Twojej subskrypcji, wszelkie prośby, widoki i raporty dla wsparcia, Twoje wybory dotyczące e-maili, ich historię i nasz zapis e-maili zakolejkowanych lub wysłanych do Ciebie oraz Twoje połączone aplikacje AI, nazwy, które z nimi udostępniasz, i ich dziennik dostępu. Od chwili potwierdzenia połączone aplikacje AI są odrzucane. Prosimy też RevenueCat o usunięcie jego zapisu o Tobie. **Usunięcie konta nie anuluje subskrypcji Cadence Pro**: jeśli subskrybowałeś w Aplikacji na iPhone, anuluj ją w ustawieniach swojego konta Apple, w przeciwnym razie Apple będzie nadal Cię obciążać. Apple prowadzi własny zapis Twoich zakupów. Jeśli subskrybowałeś w sieci, anuluj ją w Ustawienia > Subskrypcja, zanim usuniesz konto. Stripe prowadzi własny zapis Twoich płatności.
 
 Usunięcia konta nie można cofnąć z poziomu Aplikacji. Dane przechowywane wyłącznie na Twoim iPhonie (w tym historia lokalizacji i Zdrowia) nie znajdują się na naszych serwerach; aby usunąć je z iPhone’a, usuń Aplikację. Kopiami w Twoich własnych kopiach zapasowych iPhone’a zarządza Apple w ramach Twojego konta Apple. Bez konta **Ustawienia > Usuń dane na tym iPhonie** usuwa Twoje dane z Aplikacji.
 
@@ -259,6 +314,10 @@ Usunięcia konta nie można cofnąć z poziomu Aplikacji. Dane przechowywane wy�
 - **Wydarzenia z kalendarza** oraz to, co Aplikacja odczytuje z **GitHub, Linear, Spotify i Strava**, nie są przez Aplikację w ogóle przechowywane.
 - **Twoje logowania do połączonych usług** pozostają w Pęku kluczy Twojego iPhone’a, dopóki się nie rozłączysz, nie wylogujesz lub nie usuniesz konta. Jeśli usuniesz Aplikację bez tego, iOS może zachować je na iPhonie; Aplikacja usuwa je przy pierwszym użyciu połączonej usługi po ponownej instalacji.
 - **Status Twojej subskrypcji** jest przechowywany, dopóki istnieje Twoje konto. Wiadomości, które otrzymujemy od RevenueCat, są usuwane po 90 dniach.
+- **Połączone aplikacje AI:** każde połączenie i jego ustawienia są przechowywane, dopóki nie usuniesz konta. Udostępnione nazwy są usuwane, gdy tylko żadna połączona aplikacja nie może widzieć nazw. Dziennik dostępu jest usuwany po 90 dniach.
+- **Twoje wybory dotyczące e-maili, ich historia i nasz zapis e-maili do Ciebie** są przechowywane, dopóki istnieje Twoje konto, także po wypisaniu się, i są usuwane razem z resztą danych konta.
+- **Dzienniki Resend** dotyczące e-maili są przechowywane przez Resend zgodnie z jego własnymi okresami przechowywania; podaje on 30 dni dla danych e-maili i dzienników w planach Free, Pro i Scale ([Resend security](https://resend.com/security)).
+- **Adresy push powiadomień od wsparcia** są usuwane, gdy je wyłączysz, wylogujesz się lub usuniesz konto (z wyjątkiem opisanego w „Powiadomienia”), i w każdym razie gdy Aplikacja nie potwierdziła ich przez 120 dni.
 - **Raporty dla wsparcia** są usuwane po 30 dniach. **Prośby dla wsparcia i lista tego, co wsparcie otworzyło,** są usuwane po 12 miesiącach.
 - **Analityka, raporty o awariach i dane o wydajności** są przechowywane przez PostHog, Sentry i Expo przez okres przechowywania ustawiony dla naszego konta u każdego z dostawców, a następnie usuwane.
 - Możemy przechowywać informacje dłużej, jeśli wymaga tego prawo.
@@ -274,6 +333,10 @@ Niniejsza Polityka prywatności podlega prawu niemieckiemu. Wszelkie spory podle
 ## Zmiany w niniejszej Polityce {#changes-to-this-policy}
 
 Aktualizujemy tę politykę, gdy Aplikacja zmienia sposób postępowania z danymi. Data „Ostatnia aktualizacja” na górze pokazuje, kiedy ostatnio ją zmieniono. Gdy zmiana jest istotna (na przykład nowy rodzaj danych lub nowy dostawca usług), poinformujemy Cię o niej w Aplikacji lub e-mailem, zanim wejdzie w życie. Wcześniejsze wersje są dostępne na życzenie pod adresem [admin@cadence.day](mailto:admin@cadence.day).
+
+**Co zmieniło się 26.12.2026, dla wersji 0.15.0:** ta wersja dodaje subskrybowanie Cadence Pro w sieci, przez kasę RevenueCat, ze Stripe jako nowym dostawcą usług, który przetwarza płatność, i to, co każdy z nich otrzymuje, w tym wpisany przez Ciebie adres e-mail i kod rabatowy; oraz połączone aplikacje AI: co mogą, a czego nie mogą czytać, nazwy, które możesz udostępnić i które są przechowywane jako czytelny tekst, logowanie przez Clerk, dostawcę AI, hosting Expo (na Cloudflare) jako nowy podmiot przekazujący żądania, dziennik dostępu i jego 90 dni, wstrzymywanie, odłączanie, eksport i usunięcie; oraz powiadomienia od wsparcia, które włączasz sam: adres push, który wtedy przechowujemy, usługę push Expo i Apple Push Notification service jako sposób ich wysyłania oraz to, kiedy adres jest usuwany. Sekcja o powiadomieniach nie mówi już, że Aplikacja nie żąda tokena push. Wersja 0.14.0 nie została wydana: to, co wpis poniżej opisuje dla niej, pojawia się w wersji 0.15.0, a ta polityka mówi teraz wszędzie „od wersji 0.15.0”.
+
+**Co zmieniło się 26.12.2026:** ta wersja dodaje e-maile: e-mail powitalny dla nowych kont, e-maile promocyjne, które dostajesz tylko wtedy, gdy się zapiszesz, zapis Twojego wyboru, który przechowujemy, oraz Resend jako nowego dostawcę usług, który dostarcza te e-maile.
 
 **Co zmieniło się 25.12.2026, w wersji 0.14.0:** ta wersja dodaje subskrypcję Cadence Pro, z RevenueCat jako nowym dostawcą usług i tym, co otrzymuje; dostęp dla wsparcia, na który pozwalasz na ograniczony czas; oraz raporty dla wsparcia, które wysyłasz samodzielnie. Nic z tego nie dotyczy wcześniejszych wersji Aplikacji.
 

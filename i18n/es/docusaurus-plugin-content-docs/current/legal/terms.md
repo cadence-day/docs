@@ -2,7 +2,7 @@
 
 # Términos y condiciones {#terms--conditions}
 
-_Última actualización: 25.12.2026_
+_Última actualización: 26.12.2026_
 
 ## Aceptación de los términos {#acceptance-of-terms}
 
@@ -18,7 +18,7 @@ Nos reservamos el derecho de modificar estos Términos en cualquier momento y si
 
 ## Propiedad intelectual {#intellectual-property}
 
-Todos los contenidos, funciones y funcionalidades (incluidos los textos, los gráficos, los logotipos y el software) son propiedad exclusiva de Cadence.day y están protegidos por las leyes de propiedad intelectual. Ninguna parte puede copiarse, modificarse, distribuirse ni utilizarse sin consentimiento previo por escrito. La App integra servicios de terceros, entre ellos Clerk (inicio de sesión y gestión de la cuenta), Supabase (base de datos y funciones de servidor), PostHog (analíticas de producto), Sentry (informes de fallos y diagnósticos), Expo (actualizaciones de la app y mediciones de rendimiento) y, a partir de la versión 0.14.0, RevenueCat (estado de la suscripción). El uso de estos servicios está sujeto a sus respectivas políticas de privacidad y condiciones. Nuestra [Política de privacidad](/es/docs/legal/privacy) explica qué recibe cada uno de ellos.
+Todos los contenidos, funciones y funcionalidades (incluidos los textos, los gráficos, los logotipos y el software) son propiedad exclusiva de Cadence.day y están protegidos por las leyes de propiedad intelectual. Ninguna parte puede copiarse, modificarse, distribuirse ni utilizarse sin consentimiento previo por escrito. La App integra servicios de terceros, entre ellos Clerk (inicio de sesión y gestión de la cuenta), Supabase (base de datos y funciones de servidor), PostHog (analíticas de producto), Sentry (informes de fallos y diagnósticos), Expo (actualizaciones de la app y mediciones de rendimiento), Resend (envío de correo electrónico) y, a partir de la versión 0.14.0, RevenueCat (estado de la suscripción). El uso de estos servicios está sujeto a sus respectivas políticas de privacidad y condiciones. Nuestra [Política de privacidad](/es/docs/legal/privacy) explica qué recibe cada uno de ellos.
 
 ## Obligaciones del usuario {#user-obligations}
 

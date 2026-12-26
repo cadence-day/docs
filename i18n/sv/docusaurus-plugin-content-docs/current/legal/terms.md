@@ -2,7 +2,7 @@
 
 # Användarvillkor {#terms--conditions}
 
-_Senast uppdaterad: 25.12.2026_
+_Senast uppdaterad: 26.12.2026_
 
 ## Godkännande av villkoren {#acceptance-of-terms}
 
@@ -18,7 +18,7 @@ Vi förbehåller oss rätten att ändra dessa Villkor när som helst utan föreg
 
 ## Immateriella rättigheter {#intellectual-property}
 
-Allt innehåll, alla funktioner och all funktionalitet (inklusive text, grafik, logotyper och programvara) tillhör uteslutande Cadence.day och skyddas av immaterialrättslig lagstiftning. Ingen del får kopieras, ändras, distribueras eller användas utan föregående skriftligt medgivande. Appen integrerar tredjepartstjänster, däribland Clerk (inloggning och kontohantering), Supabase (databas och serverfunktioner), PostHog (produktanalys), Sentry (kraschrapporter och diagnostik), Expo (appuppdateringar och prestandamätningar) och, från version 0.14.0, RevenueCat (prenumerationsstatus). Användningen av de här tjänsterna omfattas av deras respektive integritetspolicyer och villkor. Vår [Integritetspolicy](/sv/docs/legal/privacy) förklarar vad var och en av dem tar emot.
+Allt innehåll, alla funktioner och all funktionalitet (inklusive text, grafik, logotyper och programvara) tillhör uteslutande Cadence.day och skyddas av immaterialrättslig lagstiftning. Ingen del får kopieras, ändras, distribueras eller användas utan föregående skriftligt medgivande. Appen integrerar tredjepartstjänster, däribland Clerk (inloggning och kontohantering), Supabase (databas och serverfunktioner), PostHog (produktanalys), Sentry (kraschrapporter och diagnostik), Expo (appuppdateringar och prestandamätningar), Resend (e-postutskick) och, från version 0.14.0, RevenueCat (prenumerationsstatus). Användningen av de här tjänsterna omfattas av deras respektive integritetspolicyer och villkor. Vår [Integritetspolicy](/sv/docs/legal/privacy) förklarar vad var och en av dem tar emot.
 
 ## Användarens skyldigheter {#user-obligations}
 
