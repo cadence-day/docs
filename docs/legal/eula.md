@@ -4,7 +4,7 @@ title: End User License Agreement (EULA)
 sidebar_label: EULA
 ---
 # END-USER LICENSE AGREEMENT FOR CADENCE
-_Last Updated: December 25, 2026_
+_Last Updated: December 26, 2026_
 
 IMPORTANT – READ CAREFULLY: This End-User License Agreement ("Agreement" or "EULA") is a legal agreement between you ("End-User" or "you") and Cadence.day ("Company," "we," "us," or "our") for the Cadence Visual Time Tracking mobile application ("Licensed Application" or "App"), which you have downloaded from the Apple App Store.
 By downloading, installing, accessing, or using the Licensed Application, you agree to be bound by the terms of this Agreement. If you do not agree to the terms of this Agreement, do not download, install, access, or use the Licensed Application.
@@ -59,7 +59,7 @@ This section applies from version 0.14.0 of the Licensed Application.
 6.1. You may optionally create an account to access cloud sync features of the Licensed Application.
 6.2. If you create an account, you are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account.
 6.3. You agree to provide accurate, current, and complete information during registration (such as your email address) and to update such information to keep it accurate, current, and complete.
-6.4. Account information such as email addresses is stored in hashed or encrypted form.
+6.4. Account information such as your email address is not hashed or end-to-end encrypted, so it can be read in order to run the service. It is protected by access controls and by encryption in transit and at rest.
 6.5. The Company's collection, use, and disclosure of your personal information is governed by our Privacy Policy, available at docs.cadence.day/legal/privacy, which is incorporated by reference into this Agreement.
 
 ## TIME TRACKING DATA AND PRIVACY
