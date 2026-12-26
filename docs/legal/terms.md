@@ -8,6 +8,8 @@ _Last Updated: 26.12.2026_
 
 By accessing or using our website, application, or services ("Terms"), you agree to be bound by these Terms and Conditions ("Terms"). If you do not agree, do not use our Services.
 
+Cadence.day is run by Oleg Moshkovich, Danziger Str. 2, 10435 Berlin, Germany.
+
 ## Eligibility
 
 You must be at least 16 years old to use our Services. If you are under the age of legal majority where you live, you may use the Services only with the consent of a parent or legal guardian. By using the Services, you represent and warrant that you meet these requirements.
