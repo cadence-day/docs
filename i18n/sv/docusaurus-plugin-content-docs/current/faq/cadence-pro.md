@@ -12,7 +12,7 @@ Loggning, anteckningar, Molnsynk och export är gratis. Utan Cadence Pro gäller
 | Widgetar på en analysflik | 6 (bara Översikt) | 24 |
 | Egna analysflikar | Inga | Upp till 12 |
 | Diagramtyper | Timmar totalt, Anteckningar totalt, Aktiviteter, Timmar per aktivitet, Timmar per dag och enkla modulsiffror som summor och genomsnitt | Alla |
-| Historik | Den här månaden och de 6 månaderna före | Allt |
+| Historik | Den här månaden och de 3 månaderna före | Allt |
 | [Tillägg](/sv/docs/features/extensions) | Inga | Kalender, Apple Hälsa, Plats, Strava, Linear, GitHub och Spotify |
 
 Bilder i anteckningar har [egna gränser](./notes.md#is-there-a-limit-on-pictures).

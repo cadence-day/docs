@@ -12,7 +12,7 @@ Loggen, notities, Cloudsynchronisatie en export zijn gratis. Zonder Cadence Pro 
 | Widgets op een tabblad van Analyse | 6 (alleen Overzicht) | 24 |
 | Je eigen Analyse-tabbladen | Geen | Tot 12 |
 | Grafiektypen | Totaal uren, Totaal notities, Activiteiten, Uren per activiteit, Uren per dag en eenvoudige modulegetallen zoals totalen en gemiddelden | Alle |
-| Geschiedenis | Deze maand en de 6 maanden daarvoor | Alles |
+| Geschiedenis | Deze maand en de 3 maanden daarvoor | Alles |
 | [Extensies](/nl/docs/features/extensions) | Geen | Agenda, Apple Gezondheid, Locatie, Strava, Linear, GitHub en Spotify |
 
 Foto’s in notities hebben [hun eigen limieten](./notes.md#is-there-a-limit-on-pictures).

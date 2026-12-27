@@ -13,7 +13,7 @@ En gäst har flikarna **Logg**, **Kalender** och **Inställningar**, plus en fli
 
 ## Gränser i gratisplanen {#free-limits}
 
-Från version 0.14.0 gäller [gratisplanens gränser](../faq/cadence-pro.md) också för gäster: upp till 9 aktiva aktiviteter, den aktuella månaden och de 6 månaderna före i historiken, och inga tillägg. För att prenumerera på Cadence Pro skapar du först ett konto.
+Från version 0.14.0 gäller [gratisplanens gränser](../faq/cadence-pro.md) också för gäster: upp till 9 aktiva aktiviteter, den aktuella månaden och de 3 månaderna före i historiken, och inga tillägg. För att prenumerera på Cadence Pro skapar du först ett konto.
 
 ## Vad en gäst inte har {#what-a-guest-doesnt-have}
 

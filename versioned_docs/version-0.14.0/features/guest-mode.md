@@ -13,7 +13,7 @@ A guest has the **Log**, **Calendar** and **Settings** tabs, plus an **Analytics
 
 ## Free limits
 
-From version 0.14.0, the [free plan's limits](../faq/cadence-pro.md) apply to guests: up to 9 active activities, the current month and the 6 months before it of history, and no extensions. To subscribe to Cadence Pro, create an account first.
+From version 0.14.0, the [free plan's limits](../faq/cadence-pro.md) apply to guests: up to 9 active activities, the current month and the 3 months before it of history, and no extensions. To subscribe to Cadence Pro, create an account first.
 
 ## What a guest doesn't have
 

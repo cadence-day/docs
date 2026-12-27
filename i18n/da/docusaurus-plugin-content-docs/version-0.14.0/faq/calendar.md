@@ -18,7 +18,7 @@ Cadence registrerer det, der skete, ikke det, der er planlagt. I dag er altid de
 
 ## Hvor langt tilbage kan jeg komme? {#how-far-back-can-i-go}
 
-Rul op for at se ældre uger. Fra version 0.14.0 viser den gratis plan denne måned og de 6 måneder før; ældre dage bliver gemt og vises med [Cadence Pro](./cadence-pro.md). Konti, der allerede fandtes, er undtaget.
+Rul op for at se ældre uger. Fra version 0.14.0 viser den gratis plan denne måned og de 3 måneder før; ældre dage bliver gemt og vises med [Cadence Pro](./cadence-pro.md). Konti, der allerede fandtes, er undtaget.
 
 ## Hvordan kommer jeg tilbage til i dag? {#how-do-i-get-back-to-today}
 

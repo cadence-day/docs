@@ -13,7 +13,7 @@ Una persona invitada tiene las pestañas **Registro**, **Calendario** y **Ajuste
 
 ## Límites gratuitos {#free-limits}
 
-Desde la versión 0.14.0, los [límites del plan gratuito](../faq/cadence-pro.md) se aplican a las personas invitadas: hasta 9 actividades activas, el mes actual y los 6 meses anteriores de historial, y ninguna extensión. Para suscribirte a Cadence Pro, crea primero una cuenta.
+Desde la versión 0.14.0, los [límites del plan gratuito](../faq/cadence-pro.md) se aplican a las personas invitadas: hasta 9 actividades activas, el mes actual y los 3 meses anteriores de historial, y ninguna extensión. Para suscribirte a Cadence Pro, crea primero una cuenta.
 
 ## Lo que una persona invitada no tiene {#what-a-guest-doesnt-have}
 

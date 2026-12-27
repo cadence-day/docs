@@ -34,7 +34,7 @@ Der Tab Kalender zeigt alles, was du eingetragen hast, von Monaten auf einen Bli
 
 ## Durch die Zeit gehen {#moving-through-time}
 
-- Scrolle nach oben, um weiter zurückzugehen. Dein Verlauf reicht so weit zurück, wie du eingetragen hast. Ab Version 0.14.0 zeigt der Gratis-Tarif den aktuellen Monat und die 6 Monate davor; [Cadence Pro](../faq/cadence-pro.md) zeigt alles, und Konten, die schon vorher existierten, sind ausgenommen.
+- Scrolle nach oben, um weiter zurückzugehen. Dein Verlauf reicht so weit zurück, wie du eingetragen hast. Ab Version 0.14.0 zeigt der Gratis-Tarif den aktuellen Monat und die 3 Monate davor; [Cadence Pro](../faq/cadence-pro.md) zeigt alles, und Konten, die schon vorher existierten, sind ausgenommen.
 - Zieh in Tag vom linken oder rechten Bildschirmrand, um zum vorherigen oder nächsten Tag zu gehen.
 - Tippe auf **Heute**, um zurück in die Gegenwart zu springen.
 

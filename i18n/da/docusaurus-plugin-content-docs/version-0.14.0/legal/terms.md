@@ -39,7 +39,7 @@ Du kan bruge appen uden at betale. Uden et abonnement på Cadence Pro gælder di
 - op til 9 aktive aktiviteter;
 - op til 6 widgets i Analyse-oversigten og ingen egne Analyse-faner;
 - et udvalg af graftyperne;
-- historikken for den aktuelle måned og de 6 måneder før;
+- historikken for den aktuelle måned og de 3 måneder før;
 - ingen udvidelser.
 
 **Konti, der allerede fandtes, da disse grænser blev indført, er undtaget fra dem.** Hvis du bruger appen uden en konto, gælder grænserne.

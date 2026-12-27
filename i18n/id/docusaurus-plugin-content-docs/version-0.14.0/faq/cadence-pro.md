@@ -12,7 +12,7 @@ Pencatatan, catatan, Sinkronisasi cloud, dan ekspor gratis. Tanpa Cadence Pro, b
 | Widget di tab Analisis | 6 (hanya Ringkasan) | 24 |
 | Tab Analisis milik Anda sendiri | Tidak ada | Hingga 12 |
 | Jenis grafik | Total jam, Total catatan, Aktivitas, Jam per aktivitas, Jam per hari, dan angka modul sederhana seperti total dan rata-rata | Semuanya |
-| Riwayat | Bulan ini dan 6 bulan sebelumnya | Semuanya |
+| Riwayat | Bulan ini dan 3 bulan sebelumnya | Semuanya |
 | [Ekstensi](/id/docs/features/extensions) | Tidak ada | Kalender, Apple Health, Lokasi, Strava, Linear, GitHub, dan Spotify |
 
 Gambar dalam catatan punya [batasannya sendiri](./notes.md#is-there-a-limit-on-pictures).

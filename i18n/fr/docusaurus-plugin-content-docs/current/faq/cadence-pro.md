@@ -12,7 +12,7 @@ Noter, écrire des notes, la synchronisation cloud et l’export sont gratuits. 
 | Widgets dans un onglet Analyses | 6 (Vue d’ensemble uniquement) | 24 |
 | Vos propres onglets Analyses | Aucun | Jusqu’à 12 |
 | Types de graphiques | Total des heures, Total des notes, Activités, Heures par activité, Heures par jour, et des chiffres de modules simples comme les totaux et les moyennes | Tous |
-| Historique | Ce mois-ci et les 6 mois précédents | Tout |
+| Historique | Ce mois-ci et les 3 mois précédents | Tout |
 | [Extensions](/fr/docs/features/extensions) | Aucune | Calendrier, Apple Santé, Localisation, Strava, Linear, GitHub et Spotify |
 
 Les photos dans les notes ont [leurs propres limites](./notes.md#is-there-a-limit-on-pictures).

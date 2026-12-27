@@ -34,7 +34,7 @@ L’onglet Calendrier montre tout ce que vous avez noté, des mois d’un coup d
 
 ## Se déplacer dans le temps {#moving-through-time}
 
-- Faites défiler vers le haut pour remonter. Votre historique remonte aussi loin que vous avez noté. À partir de la version 0.14.0, le forfait gratuit affiche ce mois-ci et les 6 mois précédents ; [Cadence Pro](../faq/cadence-pro.md) affiche tout, et les comptes déjà existants en sont exemptés.
+- Faites défiler vers le haut pour remonter. Votre historique remonte aussi loin que vous avez noté. À partir de la version 0.14.0, le forfait gratuit affiche ce mois-ci et les 3 mois précédents ; [Cadence Pro](../faq/cadence-pro.md) affiche tout, et les comptes déjà existants en sont exemptés.
 - Dans Jour, faites glisser depuis le bord gauche ou droit de l’écran pour aller au jour précédent ou suivant.
 - Touchez **Aujourd’hui** pour revenir au présent.
 

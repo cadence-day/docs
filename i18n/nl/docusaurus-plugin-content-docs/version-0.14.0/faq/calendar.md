@@ -18,7 +18,7 @@ Cadence legt vast wat er gebeurde, niet wat gepland is. Vandaag is altijd de nie
 
 ## Hoe ver kan ik terug? {#how-far-back-can-i-go}
 
-Scroll omhoog voor oudere weken. Vanaf versie 0.14.0 toont het gratis abonnement deze maand en de 6 maanden daarvoor; oudere dagen blijven bewaard en verschijnen met [Cadence Pro](./cadence-pro.md). Accounts die al bestonden, zijn uitgezonderd.
+Scroll omhoog voor oudere weken. Vanaf versie 0.14.0 toont het gratis abonnement deze maand en de 3 maanden daarvoor; oudere dagen blijven bewaard en verschijnen met [Cadence Pro](./cadence-pro.md). Accounts die al bestonden, zijn uitgezonderd.
 
 ## Hoe kom ik terug bij vandaag? {#how-do-i-get-back-to-today}
 

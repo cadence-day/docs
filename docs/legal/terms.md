@@ -41,7 +41,7 @@ You can use the App without paying. Without a Cadence Pro subscription, these li
 - up to 9 active activities;
 - up to 6 widgets on the Analytics Overview, and no Analytics tabs of your own;
 - a selection of the graph types;
-- the history of the current month and the 6 months before it;
+- the history of the current month and the 3 months before it;
 - no extensions.
 
 **Accounts that already existed when these limits were introduced are exempt from them.** If you use the App without an account, the limits apply.

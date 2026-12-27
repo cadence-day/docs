@@ -12,7 +12,7 @@ Eintragen, Notizen, Cloud-Synchronisierung und Export sind kostenlos. Ohne Caden
 | Widgets in einem Analyse-Tab | 6 (nur Übersicht) | 24 |
 | Eigene Analyse-Tabs | Keine | Bis zu 12 |
 | Diagrammtypen | Stunden gesamt, Notizen gesamt, Aktivitäten, Stunden nach Aktivität, Stunden pro Tag und einfache Modulzahlen wie Summen und Durchschnitte | Alle |
-| Verlauf | Dieser Monat und die 6 Monate davor | Alles |
+| Verlauf | Dieser Monat und die 3 Monate davor | Alles |
 | [Erweiterungen](/de/docs/features/extensions) | Keine | Kalender, Apple Health, Standort, Strava, Linear, GitHub und Spotify |
 
 Bilder in Notizen haben [eigene Grenzen](./notes.md#is-there-a-limit-on-pictures).

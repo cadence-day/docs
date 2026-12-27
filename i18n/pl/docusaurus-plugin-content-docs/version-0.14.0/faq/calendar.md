@@ -18,7 +18,7 @@ Cadence zapisuje to, co się wydarzyło, a nie to, co zaplanowano. Dzisiaj jest 
 
 ## Jak daleko wstecz mogę sięgnąć? {#how-far-back-can-i-go}
 
-Przewiń w górę, aby zobaczyć starsze tygodnie. Od wersji 0.14.0 plan darmowy pokazuje ten miesiąc i 6 miesięcy przed nim; starsze dni są zachowane i widoczne z [Cadence Pro](./cadence-pro.md). Konta, które już istniały, są z tego wyłączone.
+Przewiń w górę, aby zobaczyć starsze tygodnie. Od wersji 0.14.0 plan darmowy pokazuje ten miesiąc i 3 miesiące przed nim; starsze dni są zachowane i widoczne z [Cadence Pro](./cadence-pro.md). Konta, które już istniały, są z tego wyłączone.
 
 ## Jak wrócić do dzisiaj? {#how-do-i-get-back-to-today}
 

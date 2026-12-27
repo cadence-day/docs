@@ -18,7 +18,7 @@ Cadence anota lo que ocurrió, no lo que está planeado. Hoy es siempre el día 
 
 ## ¿Hasta dónde puedo retroceder? {#how-far-back-can-i-go}
 
-Desplázate hacia arriba para ver semanas más antiguas. Desde la versión 0.14.0, el plan gratuito muestra este mes y los 6 meses anteriores; los días más antiguos se conservan y aparecen con [Cadence Pro](./cadence-pro.md). Las cuentas que ya existían están exentas.
+Desplázate hacia arriba para ver semanas más antiguas. Desde la versión 0.14.0, el plan gratuito muestra este mes y los 3 meses anteriores; los días más antiguos se conservan y aparecen con [Cadence Pro](./cadence-pro.md). Las cuentas que ya existían están exentas.
 
 ## ¿Cómo vuelvo a hoy? {#how-do-i-get-back-to-today}
 

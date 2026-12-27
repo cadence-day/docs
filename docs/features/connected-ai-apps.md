@@ -36,7 +36,7 @@ Each app has its own settings. Open it from **Settings → Privacy → Connected
 | **Logged time** | When each thing you logged starts and ends, with a code in place of the activity's name |
 | **Activities** | The colours and icons of your activities, without names |
 | **Activity names** | Only the names you choose to share. See below |
-| **How far back** | 30 days, 90 days, 1 year or everything. On the free plan, at most the last 6 months |
+| **How far back** | 30 days, 90 days, 1 year or everything. On the free plan, at most the last 3 months |
 
 Your activity names are encrypted. **Activity names** is off until you turn it on. Then you pick the activities to share and can reword each name for that app; in Cadence the name stays as it is. A name you share is not encrypted: it is sent to Cadence and kept on its servers as readable text, and the app can read it. Share only names you are fine with others reading. An AI app may have other tools that can pass on what it reads, and Cadence can't stop that. If you rename an activity later, the shared name doesn't change with it.
 

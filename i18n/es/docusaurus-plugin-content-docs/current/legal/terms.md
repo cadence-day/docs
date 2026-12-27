@@ -39,7 +39,7 @@ Puede utilizar la App sin pagar. Sin una suscripción a Cadence Pro, se aplican 
 - hasta 9 actividades activas;
 - hasta 6 widgets en el Resumen de Análisis, y ninguna pestaña de Análisis propia;
 - una selección de los tipos de gráfico;
-- el historial del mes actual y de los 6 meses anteriores;
+- el historial del mes actual y de los 3 meses anteriores;
 - ninguna extensión.
 
 **Las cuentas que ya existían cuando se introdujeron estos límites están exentas de ellos.** Si utiliza la App sin una cuenta, los límites se aplican.

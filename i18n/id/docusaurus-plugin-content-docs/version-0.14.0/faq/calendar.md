@@ -18,7 +18,7 @@ Cadence merekam apa yang sudah terjadi, bukan apa yang direncanakan. Hari ini se
 
 ## Sampai sejauh mana saya bisa melihat ke belakang? {#how-far-back-can-i-go}
 
-Gulir ke atas untuk minggu-minggu yang lebih lama. Mulai versi 0.14.0, paket gratis menampilkan bulan ini dan 6 bulan sebelumnya; hari yang lebih lama tetap disimpan dan tampil dengan [Cadence Pro](./cadence-pro.md). Akun yang sudah ada dikecualikan.
+Gulir ke atas untuk minggu-minggu yang lebih lama. Mulai versi 0.14.0, paket gratis menampilkan bulan ini dan 3 bulan sebelumnya; hari yang lebih lama tetap disimpan dan tampil dengan [Cadence Pro](./cadence-pro.md). Akun yang sudah ada dikecualikan.
 
 ## Bagaimana cara kembali ke hari ini? {#how-do-i-get-back-to-today}
 

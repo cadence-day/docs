@@ -12,7 +12,7 @@ Cadence Pro 是 iPhone App 的可选订阅，**从 0.14.0 版起提供**。你�
 | “分析”标签页上的小组件 | 6（仅限“概览”） | 24 |
 | 你自己的“分析”标签页 | 无 | 最多 12 个 |
 | 图表类型 | 总时长、笔记总数、活动、各活动时长、每天小时数，以及总计和平均值等简单的模块数值 | 全部 |
-| 历史 | 本月和之前的 6 个月 | 全部 |
+| 历史 | 本月和之前的 3 个月 | 全部 |
 | [扩展](/zh/docs/features/extensions) | 无 | 日历、Apple 健康、位置、Strava、Linear、GitHub 和 Spotify |
 
 笔记中的图片有[各自的限制](./notes.md#is-there-a-limit-on-pictures)。

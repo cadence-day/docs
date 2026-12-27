@@ -34,7 +34,7 @@ Fliken Kalender visar allt du har loggat, från månader i överblick ner till e
 
 ## Röra sig genom tiden {#moving-through-time}
 
-- Rulla uppåt för att gå längre bakåt. Din historik går så långt tillbaka som du har loggat. Från version 0.14.0 visar gratisplanen den här månaden och de 6 månaderna före. [Cadence Pro](../faq/cadence-pro.md) visar allt, och konton som redan fanns är undantagna.
+- Rulla uppåt för att gå längre bakåt. Din historik går så långt tillbaka som du har loggat. Från version 0.14.0 visar gratisplanen den här månaden och de 3 månaderna före. [Cadence Pro](../faq/cadence-pro.md) visar allt, och konton som redan fanns är undantagna.
 - I Dag drar du från skärmens vänstra eller högra kant för att gå till föregående eller nästa dag.
 - Tryck på **I dag** för att hoppa tillbaka till nuet.
 

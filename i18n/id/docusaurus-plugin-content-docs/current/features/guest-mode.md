@@ -13,7 +13,7 @@ Tamu punya tab **Catat**, **Kalender**, dan **Pengaturan**, ditambah tab **Anali
 
 ## Batasan gratis {#free-limits}
 
-Mulai versi 0.14.0, [batasan paket gratis](../faq/cadence-pro.md) berlaku untuk tamu: hingga 9 aktivitas aktif, riwayat bulan berjalan dan 6 bulan sebelumnya, dan tanpa ekstensi. Untuk berlangganan Cadence Pro, buat akun terlebih dulu.
+Mulai versi 0.14.0, [batasan paket gratis](../faq/cadence-pro.md) berlaku untuk tamu: hingga 9 aktivitas aktif, riwayat bulan berjalan dan 3 bulan sebelumnya, dan tanpa ekstensi. Untuk berlangganan Cadence Pro, buat akun terlebih dulu.
 
 ## Apa yang tidak dimiliki tamu {#what-a-guest-doesnt-have}
 

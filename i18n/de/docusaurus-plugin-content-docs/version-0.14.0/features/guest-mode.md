@@ -13,7 +13,7 @@ Gäste haben die Tabs **Eintragen**, **Kalender** und **Einstellungen**, dazu ei
 
 ## Gratis-Grenzen {#free-limits}
 
-Ab Version 0.14.0 gelten die [Grenzen des Gratis-Tarifs](../faq/cadence-pro.md) auch für Gäste: bis zu 9 aktive Aktivitäten, der aktuelle Monat und die 6 Monate davor als Verlauf, und keine Erweiterungen. Um Cadence Pro zu abonnieren, erstelle zuerst ein Konto.
+Ab Version 0.14.0 gelten die [Grenzen des Gratis-Tarifs](../faq/cadence-pro.md) auch für Gäste: bis zu 9 aktive Aktivitäten, der aktuelle Monat und die 3 Monate davor als Verlauf, und keine Erweiterungen. Um Cadence Pro zu abonnieren, erstelle zuerst ein Konto.
 
 ## Was Gäste nicht haben {#what-a-guest-doesnt-have}
 

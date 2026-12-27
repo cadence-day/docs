@@ -18,7 +18,7 @@ Cadence hält fest, was war, nicht, was geplant ist. Heute ist immer der neueste
 
 ## Wie weit kann ich zurückgehen? {#how-far-back-can-i-go}
 
-Scrolle nach oben für ältere Wochen. Ab Version 0.14.0 zeigt der Gratis-Tarif den aktuellen Monat und die 6 Monate davor; ältere Tage bleiben erhalten und erscheinen mit [Cadence Pro](./cadence-pro.md). Konten, die schon vorher existierten, sind ausgenommen.
+Scrolle nach oben für ältere Wochen. Ab Version 0.14.0 zeigt der Gratis-Tarif den aktuellen Monat und die 3 Monate davor; ältere Tage bleiben erhalten und erscheinen mit [Cadence Pro](./cadence-pro.md). Konten, die schon vorher existierten, sind ausgenommen.
 
 ## Wie komme ich zurück zu heute? {#how-do-i-get-back-to-today}
 

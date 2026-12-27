@@ -12,7 +12,7 @@ El registro, las notas, la Sincronización en la nube y la exportación son grat
 | Widgets en una pestaña de Análisis | 6 (solo Resumen) | 24 |
 | Tus propias pestañas de Análisis | Ninguna | Hasta 12 |
 | Tipos de gráfico | Total de horas, Total de notas, Actividades, Horas por actividad, Horas por día y números sencillos de módulos, como totales y promedios | Todos |
-| Historial | Este mes y los 6 meses anteriores | Todo |
+| Historial | Este mes y los 3 meses anteriores | Todo |
 | [Extensiones](/es/docs/features/extensions) | Ninguna | Calendario, Apple Salud, Ubicación, Strava, Linear, GitHub y Spotify |
 
 Las imágenes de las notas tienen [sus propios límites](./notes.md#is-there-a-limit-on-pictures).

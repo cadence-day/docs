@@ -12,7 +12,7 @@ Zapisywanie, notatki, synchronizacja w chmurze i eksport są za darmo. Bez Caden
 | Widżety na karcie Analiz | 6 (tylko Przegląd) | 24 |
 | Własne karty Analiz | Brak | Do 12 |
 | Rodzaje wykresów | Godziny łącznie, Liczba notatek, Aktywności, Godziny według aktywności, Godziny dziennie oraz proste liczby z modułów, takie jak sumy i średnie | Wszystkie |
-| Historia | Ten miesiąc i 6 miesięcy przed nim | Cała |
+| Historia | Ten miesiąc i 3 miesiące przed nim | Cała |
 | [Rozszerzenia](/pl/docs/features/extensions) | Brak | Kalendarz, Apple Zdrowie, Lokalizacja, Strava, Linear, GitHub i Spotify |
 
 Zdjęcia w notatkach mają [własne limity](./notes.md#is-there-a-limit-on-pictures).

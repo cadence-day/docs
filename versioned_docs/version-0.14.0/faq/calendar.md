@@ -18,7 +18,7 @@ Cadence records what happened, not what's planned. Today is always the newest da
 
 ## How far back can I go?
 
-Scroll up for older weeks. From version 0.14.0, the free plan shows this month and the 6 months before it; older days are kept and show with [Cadence Pro](./cadence-pro.md). Accounts that already existed are exempt.
+Scroll up for older weeks. From version 0.14.0, the free plan shows this month and the 3 months before it; older days are kept and show with [Cadence Pro](./cadence-pro.md). Accounts that already existed are exempt.
 
 ## How do I get back to today?
 

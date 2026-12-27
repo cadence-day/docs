@@ -18,7 +18,7 @@ Cadence enregistre ce qui s’est passé, pas ce qui est prévu. Aujourd’hui e
 
 ## Jusqu’où puis-je remonter ? {#how-far-back-can-i-go}
 
-Faites défiler vers le haut pour voir les semaines plus anciennes. À partir de la version 0.14.0, le forfait gratuit affiche ce mois-ci et les 6 mois précédents ; les jours plus anciens sont conservés et s’affichent avec [Cadence Pro](./cadence-pro.md). Les comptes déjà existants en sont exemptés.
+Faites défiler vers le haut pour voir les semaines plus anciennes. À partir de la version 0.14.0, le forfait gratuit affiche ce mois-ci et les 3 mois précédents ; les jours plus anciens sont conservés et s’affichent avec [Cadence Pro](./cadence-pro.md). Les comptes déjà existants en sont exemptés.
 
 ## Comment revenir à aujourd’hui ? {#how-do-i-get-back-to-today}
 
