@@ -18,7 +18,7 @@ Cadence skriver ner det som har hänt, inte det som är planerat. I dag är allt
 
 ## Hur långt bakåt kan jag gå? {#how-far-back-can-i-go}
 
-Rulla uppåt för äldre veckor. Från version 0.14.0 visar gratisplanen den här månaden och de 6 månaderna före. Äldre dagar sparas och visas med [Cadence Pro](./cadence-pro.md). Konton som redan fanns är undantagna.
+Rulla uppåt för äldre veckor. Från version 0.14.0 visar gratisplanen den här månaden och de 3 månaderna före. Äldre dagar sparas och visas med [Cadence Pro](./cadence-pro.md). Konton som redan fanns är undantagna.
 
 ## Hur kommer jag tillbaka till i dag? {#how-do-i-get-back-to-today}
 

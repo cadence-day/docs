@@ -34,7 +34,7 @@ Het tabblad Kalender toont alles wat je hebt gelogd, van maanden in één oogops
 
 ## Door de tijd gaan {#moving-through-time}
 
-- Scroll omhoog om verder terug te gaan. Je geschiedenis gaat zo ver terug als je hebt gelogd. Vanaf versie 0.14.0 toont het gratis abonnement deze maand en de 6 maanden daarvoor; [Cadence Pro](../faq/cadence-pro.md) toont alles, en accounts die al bestonden, zijn uitgezonderd.
+- Scroll omhoog om verder terug te gaan. Je geschiedenis gaat zo ver terug als je hebt gelogd. Vanaf versie 0.14.0 toont het gratis abonnement deze maand en de 3 maanden daarvoor; [Cadence Pro](../faq/cadence-pro.md) toont alles, en accounts die al bestonden, zijn uitgezonderd.
 - Sleep in Dag vanaf de linker- of rechterrand van het scherm om naar de vorige of volgende dag te gaan.
 - Tik op **Vandaag** om terug te springen naar het heden.
 

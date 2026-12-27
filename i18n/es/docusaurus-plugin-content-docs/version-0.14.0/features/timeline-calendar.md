@@ -34,7 +34,7 @@ La pestaña Calendario muestra todo lo que has registrado, desde los meses de un
 
 ## Moverte por el tiempo {#moving-through-time}
 
-- Desplázate hacia arriba para ir más atrás. Tu historial llega hasta donde hayas registrado. Desde la versión 0.14.0, el plan gratuito muestra este mes y los 6 meses anteriores; [Cadence Pro](../faq/cadence-pro.md) lo muestra todo, y las cuentas que ya existían están exentas.
+- Desplázate hacia arriba para ir más atrás. Tu historial llega hasta donde hayas registrado. Desde la versión 0.14.0, el plan gratuito muestra este mes y los 3 meses anteriores; [Cadence Pro](../faq/cadence-pro.md) lo muestra todo, y las cuentas que ya existían están exentas.
 - En Día, arrastra desde el borde izquierdo o derecho de la pantalla para ir al día anterior o al siguiente.
 - Toca **Hoy** para volver al presente.
 

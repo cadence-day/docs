@@ -39,7 +39,7 @@ Możesz korzystać z Aplikacji bez płacenia. Bez subskrypcji Cadence Pro obowi�
 - do 9 aktywnych aktywności;
 - do 6 widżetów w Przeglądzie Analiz i brak własnych kart Analiz;
 - wybrane rodzaje wykresów;
-- historia bieżącego miesiąca i 6 miesięcy przed nim;
+- historia bieżącego miesiąca i 3 miesięcy przed nim;
 - brak rozszerzeń.
 
 **Konta, które istniały w chwili wprowadzenia tych limitów, są z nich wyłączone.** Jeśli korzystasz z Aplikacji bez konta, limity obowiązują.

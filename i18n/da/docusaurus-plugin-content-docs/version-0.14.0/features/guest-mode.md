@@ -13,7 +13,7 @@ En gæst har fanerne **Log**, **Kalender** og **Indstillinger** samt en **Analys
 
 ## Gratis grænser {#free-limits}
 
-Fra version 0.14.0 gælder [den gratis plans grænser](../faq/cadence-pro.md) også for gæster: op til 9 aktive aktiviteter, den aktuelle måned og de 6 måneder før i historikken og ingen udvidelser. For at abonnere på Cadence Pro skal du først oprette en konto.
+Fra version 0.14.0 gælder [den gratis plans grænser](../faq/cadence-pro.md) også for gæster: op til 9 aktive aktiviteter, den aktuelle måned og de 3 måneder før i historikken og ingen udvidelser. For at abonnere på Cadence Pro skal du først oprette en konto.
 
 ## Hvad en gæst ikke har {#what-a-guest-doesnt-have}
 

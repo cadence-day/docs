@@ -39,7 +39,7 @@ Je kunt de App gebruiken zonder te betalen. Zonder Cadence Pro-abonnement gelden
 - maximaal 9 actieve activiteiten;
 - maximaal 6 widgets op het Overzicht van Analyse, en geen eigen tabbladen in Analyse;
 - een selectie van de grafiektypen;
-- de geschiedenis van de huidige maand en de 6 maanden daarvoor;
+- de geschiedenis van de huidige maand en de 3 maanden daarvoor;
 - geen extensies.
 
 **Accounts die al bestonden toen deze limieten werden ingevoerd, zijn daarvan uitgezonderd.** Als je de App zonder account gebruikt, gelden de limieten wel.

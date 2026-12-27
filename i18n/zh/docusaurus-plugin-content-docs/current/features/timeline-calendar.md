@@ -34,7 +34,7 @@ import HowItWorksClip from '@site/docs/features/_HowItWorksClip';
 
 ## 在时间中移动 {#moving-through-time}
 
-- 向上滚动可回溯更早的时间。你的历史会追溯到你开始记录的时候。从 0.14.0 版起，免费版会显示本月和之前的 6 个月；[Cadence Pro](../faq/cadence-pro.md) 会显示全部，已有的账户不受此限制。
+- 向上滚动可回溯更早的时间。你的历史会追溯到你开始记录的时候。从 0.14.0 版起，免费版会显示本月和之前的 3 个月；[Cadence Pro](../faq/cadence-pro.md) 会显示全部，已有的账户不受此限制。
 - 在“日”中，从屏幕左侧或右侧边缘拖动，即可前往前一天或后一天。
 - 轻点 **今天** 可跳回当下。
 

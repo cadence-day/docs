@@ -34,7 +34,7 @@ Tab Kalender menampilkan semua yang sudah Anda catat, dari bulan-bulan sekilas p
 
 ## Menelusuri waktu {#moving-through-time}
 
-- Gulir ke atas untuk menuju lebih jauh ke belakang. Riwayat Anda mundur sejauh yang pernah Anda catat. Mulai versi 0.14.0, paket gratis menampilkan bulan ini dan 6 bulan sebelumnya; [Cadence Pro](../faq/cadence-pro.md) menampilkan semuanya, dan akun yang sudah ada dikecualikan.
+- Gulir ke atas untuk menuju lebih jauh ke belakang. Riwayat Anda mundur sejauh yang pernah Anda catat. Mulai versi 0.14.0, paket gratis menampilkan bulan ini dan 3 bulan sebelumnya; [Cadence Pro](../faq/cadence-pro.md) menampilkan semuanya, dan akun yang sudah ada dikecualikan.
 - Di Hari, seret dari tepi kiri atau kanan layar untuk menuju hari sebelumnya atau berikutnya.
 - Ketuk **Hari ini** untuk melompat kembali ke masa kini.
 

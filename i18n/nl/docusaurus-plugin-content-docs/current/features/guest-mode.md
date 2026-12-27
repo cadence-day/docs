@@ -13,7 +13,7 @@ Een gast heeft de tabbladen **Loggen**, **Kalender** en **Instellingen**, plus e
 
 ## Gratis limieten {#free-limits}
 
-Vanaf versie 0.14.0 gelden de [limieten van het gratis abonnement](../faq/cadence-pro.md) ook voor gasten: maximaal 9 actieve activiteiten, de huidige maand en de 6 maanden daarvoor aan geschiedenis, en geen extensies. Om je op Cadence Pro te abonneren maak je eerst een account.
+Vanaf versie 0.14.0 gelden de [limieten van het gratis abonnement](../faq/cadence-pro.md) ook voor gasten: maximaal 9 actieve activiteiten, de huidige maand en de 3 maanden daarvoor aan geschiedenis, en geen extensies. Om je op Cadence Pro te abonneren maak je eerst een account.
 
 ## Wat een gast niet heeft {#what-a-guest-doesnt-have}
 

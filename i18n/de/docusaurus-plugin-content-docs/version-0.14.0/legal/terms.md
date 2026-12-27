@@ -39,7 +39,7 @@ Sie können die App nutzen, ohne zu zahlen. Ohne ein Abo von Cadence Pro gelten 
 - bis zu 9 aktive Aktivitäten;
 - bis zu 6 Widgets in der Übersicht der Analyse und keine eigenen Analyse-Tabs;
 - eine Auswahl der Diagrammtypen;
-- der Verlauf des aktuellen Monats und der 6 Monate davor;
+- der Verlauf des aktuellen Monats und der 3 Monate davor;
 - keine Erweiterungen.
 
 **Konten, die schon existierten, als diese Grenzen eingeführt wurden, sind davon ausgenommen.** Wenn Sie die App ohne Konto nutzen, gelten die Grenzen.

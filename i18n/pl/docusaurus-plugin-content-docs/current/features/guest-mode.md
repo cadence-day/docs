@@ -13,7 +13,7 @@ Gość ma karty **Zapis**, **Kalendarz** i **Ustawienia** oraz kartę **Analizy*
 
 ## Darmowe limity {#free-limits}
 
-Od wersji 0.14.0 do gości stosuje się [limity planu darmowego](../faq/cadence-pro.md): do 9 aktywnych aktywności, bieżący miesiąc i 6 miesięcy przed nim w historii oraz brak rozszerzeń. Aby wykupić Cadence Pro, najpierw załóż konto.
+Od wersji 0.14.0 do gości stosuje się [limity planu darmowego](../faq/cadence-pro.md): do 9 aktywnych aktywności, bieżący miesiąc i 3 miesiące przed nim w historii oraz brak rozszerzeń. Aby wykupić Cadence Pro, najpierw załóż konto.
 
 ## Czego gość nie ma {#what-a-guest-doesnt-have}
 

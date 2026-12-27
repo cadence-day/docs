@@ -13,7 +13,7 @@ Une personne invitée a les onglets **Journée**, **Calendrier** et **Réglages*
 
 ## Limites gratuites {#free-limits}
 
-À partir de la version 0.14.0, les [limites du forfait gratuit](../faq/cadence-pro.md) s’appliquent aux personnes invitées : jusqu’à 9 activités actives, le mois en cours et les 6 mois précédents d’historique, et aucune extension. Pour vous abonner à Cadence Pro, créez d’abord un compte.
+À partir de la version 0.14.0, les [limites du forfait gratuit](../faq/cadence-pro.md) s’appliquent aux personnes invitées : jusqu’à 9 activités actives, le mois en cours et les 3 mois précédents d’historique, et aucune extension. Pour vous abonner à Cadence Pro, créez d’abord un compte.
 
 ## Ce qu’une personne invitée n’a pas {#what-a-guest-doesnt-have}
 

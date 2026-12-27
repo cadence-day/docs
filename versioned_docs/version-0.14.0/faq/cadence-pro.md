@@ -12,7 +12,7 @@ Logging, notes, Cloud sync and export are free. Without Cadence Pro, these limit
 | Widgets on an Analytics tab | 6 (Overview only) | 24 |
 | Your own Analytics tabs | None | Up to 12 |
 | Graph types | Total hours, Total notes, Activities, Hours by activity, Hours per day, and simple module numbers such as totals and averages | All of them |
-| History | This month and the 6 months before it | Everything |
+| History | This month and the 3 months before it | Everything |
 | [Extensions](/docs/features/extensions) | None | Calendar, Apple Health, Location, Strava, Linear, GitHub and Spotify |
 
 Pictures in notes have [their own limits](./notes.md#is-there-a-limit-on-pictures).

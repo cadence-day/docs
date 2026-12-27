@@ -12,7 +12,7 @@ Registrering, noter, synkronisering i skyen og eksport er gratis. Uden Cadence P
 | Widgets i en Analyse-fane | 6 (kun Oversigt) | 24 |
 | Dine egne Analyse-faner | Ingen | Op til 12 |
 | Grafer | Timer i alt, Noter i alt, Aktiviteter, Timer pr. aktivitet, Timer pr. dag og enkle modultal som totaler og gennemsnit | Alle |
-| Historik | Denne måned og de 6 måneder før | Det hele |
+| Historik | Denne måned og de 3 måneder før | Det hele |
 | [Udvidelser](/da/docs/features/extensions) | Ingen | Kalender, Apple Sundhed, Lokation, Strava, Linear, GitHub og Spotify |
 
 Billeder i noter har [deres egne grænser](./notes.md#is-there-a-limit-on-pictures).

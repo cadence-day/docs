@@ -34,7 +34,7 @@ Karta Kalendarz pokazuje wszystko, co zapisano, od miesięcy w jednym spojrzeniu
 
 ## Poruszanie się w czasie {#moving-through-time}
 
-- Przewiń w górę, aby sięgnąć dalej wstecz. Twoja historia sięga tak daleko, jak zapisywano. Od wersji 0.14.0 plan darmowy pokazuje ten miesiąc i 6 miesięcy przed nim; [Cadence Pro](../faq/cadence-pro.md) pokazuje wszystko, a konta, które już istniały, są z tego wyłączone.
+- Przewiń w górę, aby sięgnąć dalej wstecz. Twoja historia sięga tak daleko, jak zapisywano. Od wersji 0.14.0 plan darmowy pokazuje ten miesiąc i 3 miesiące przed nim; [Cadence Pro](../faq/cadence-pro.md) pokazuje wszystko, a konta, które już istniały, są z tego wyłączone.
 - W Dniu przeciągnij od lewej lub prawej krawędzi ekranu, aby przejść do poprzedniego lub następnego dnia.
 - Dotknij **Dzisiaj**, aby wrócić do teraźniejszości.
 

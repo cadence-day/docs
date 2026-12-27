@@ -34,7 +34,7 @@ The Calendar tab shows everything you've logged, from months at a glance down to
 
 ## Moving through time
 
-- Scroll up to go further back. Your history goes back as far as you've logged. From version 0.14.0, the free plan shows this month and the 6 months before it; [Cadence Pro](../faq/cadence-pro.md) shows everything, and accounts that already existed are exempt.
+- Scroll up to go further back. Your history goes back as far as you've logged. From version 0.14.0, the free plan shows this month and the 3 months before it; [Cadence Pro](../faq/cadence-pro.md) shows everything, and accounts that already existed are exempt.
 - In Day, drag from the left or right edge of the screen to go to the previous or next day.
 - Tap **Today** to jump back to the present.
 

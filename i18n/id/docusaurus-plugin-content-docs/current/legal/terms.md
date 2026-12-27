@@ -39,7 +39,7 @@ Anda dapat menggunakan Aplikasi tanpa membayar. Tanpa langganan Cadence Pro, bat
 - hingga 9 aktivitas aktif;
 - hingga 6 widget pada Ringkasan Analisis, dan tidak ada tab Analisis milik Anda sendiri;
 - sebagian jenis grafik;
-- riwayat bulan berjalan dan 6 bulan sebelumnya;
+- riwayat bulan berjalan dan 3 bulan sebelumnya;
 - tanpa ekstensi.
 
 **Akun yang sudah ada ketika batasan ini diberlakukan dikecualikan dari batasan tersebut.** Jika Anda menggunakan Aplikasi tanpa akun, batasan tersebut berlaku.

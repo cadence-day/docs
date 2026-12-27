@@ -34,7 +34,7 @@ Fanen Kalender viser alt, hvad du har registreret, fra månederne i overblik og 
 
 ## Bevæg dig gennem tiden {#moving-through-time}
 
-- Rul op for at gå længere tilbage. Din historik går så langt tilbage, som du har registreret. Fra version 0.14.0 viser den gratis plan denne måned og de 6 måneder før; [Cadence Pro](../faq/cadence-pro.md) viser det hele, og konti, der allerede fandtes, er undtaget.
+- Rul op for at gå længere tilbage. Din historik går så langt tilbage, som du har registreret. Fra version 0.14.0 viser den gratis plan denne måned og de 3 måneder før; [Cadence Pro](../faq/cadence-pro.md) viser det hele, og konti, der allerede fandtes, er undtaget.
 - I Dag kan du trække fra skærmens venstre eller højre kant for at gå til forrige eller næste dag.
 - Tryk på **I dag** for at springe tilbage til nutiden.
 
